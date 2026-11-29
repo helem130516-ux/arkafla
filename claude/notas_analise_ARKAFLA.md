@@ -1097,3 +1097,10 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   scripts/tabela_producao.py [início] [fim] → monitoramento/analises/Producao_Diaria_<início>_a_<fim>.pdf/.xlsx
   (também leite total DairyPlan e comercializado; média do período embaixo). 01–27/11: 1.634 vacas em ordenha,
   42,6 kg/vaca/dia, DairyPlan 66.656 kg/dia, comercializado 67.886 kg/dia.
+
+## 29/11/2026 – rotina diária (relatório de 28/11, sábado)
+- Pesagens normais (1,06 · 1,03 · 1,03 · 1,06 · 1,05 · 1,03 · 1,10); sem correções.
+- Produção 43,3 kg (+0,4); ECM 45,0; DairyPlan 67.626 kg (+1.330). Lactação 1631 (+7); tanque 1582 (+18).
+- 6 partos; 0 saídas. Lote 10: 5 entradas, 16 saídas (15 → lote 6) → 49. Descarte 901 kg.
+- 3 vacas saíram de DNB (DNB → Bred): DNB 54 (−3). Vazias IA > 35 d 80 (+4). Vacas < 20 kg 55 (−7).
+- % fêmeas ÷ partos 7 d: 42% – bezerros dos últimos partos ainda sem cadastro.

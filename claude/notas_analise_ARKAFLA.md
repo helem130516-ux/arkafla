@@ -1104,3 +1104,11 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - 6 partos; 0 saídas. Lote 10: 5 entradas, 16 saídas (15 → lote 6) → 49. Descarte 901 kg.
 - 3 vacas saíram de DNB (DNB → Bred): DNB 54 (−3). Vazias IA > 35 d 80 (+4). Vacas < 20 kg 55 (−7).
 - % fêmeas ÷ partos 7 d: 42% – bezerros dos últimos partos ainda sem cadastro.
+
+## 30/11/2026 – rotina diária (relatório de 29/11, domingo)
+- Pesagens normais (1,06 · 1,03 · 1,04 · 1,07 · 1,02 · 1,03 · 1,09); sem correções.
+- Produção 43,5 kg (+0,2); ECM 45,2; DairyPlan 68.211 kg (+585). Lactação 1636 (+5).
+- 0 partos lançados em 29/11, mas 6 vacas foram do 14 para 1/7 (partos devem entrar depois); 28/11 ficou com 6.
+- Lote 10: 12 entradas, 0 saídas → 61. Nenhuma saída de adultas.
+- Diagnósticos: 16 Bred → Prenha, 33 Bred → Vazia e 9 Prenha → Vazia (perdas de prenhez). Gestantes 1020 (+7).
+  Vazias IA > 35 d 91 (+11); DEL > 150 não gestantes 240 (+5). Vacas < 20 kg 68 (+13).

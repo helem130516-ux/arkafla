@@ -1112,3 +1112,10 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - Lote 10: 12 entradas, 0 saídas → 61. Nenhuma saída de adultas.
 - Diagnósticos: 16 Bred → Prenha, 33 Bred → Vazia e 9 Prenha → Vazia (perdas de prenhez). Gestantes 1020 (+7).
   Vazias IA > 35 d 91 (+11); DEL > 150 não gestantes 240 (+5). Vacas < 20 kg 68 (+13).
+
+## 30/11/2026 – coletas (PDF 30/11 10h58)
+- O PDF tinha um boleto de 7 dígitos (1051582, 29/11 17h00, tanque 1, 34.291 L) que a leitura não pegava (exigia ≥ 8):
+  a soma não batia com o Total Período e o script parou. Regex ajustada para ≥ 6 dígitos.
+- Comercializado (kg): 27/11 67.785 (DP −2,2%) · 28/11 54.305 (DP +24,5%) · 29/11 70.036 (DP −2,6%).
+  28/11: a coleta da tarde (16h59, tanque 4) teve só 17.553 L – coleta parcial; a diferença deve aparecer nos
+  dias seguintes. Média do período (20–29/11): +1,1%.

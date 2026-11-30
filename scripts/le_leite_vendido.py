@@ -28,7 +28,7 @@ JSON = "dados/leite_vendido.json"
 COLETAS = "dados/coletas_leite.json"
 PASTA = "dados/leite_vendido"
 # boleto, data e hora da coleta, temperatura, tanque, placa, sobras, volume (milhar com ponto)
-LINHA = re.compile(r"\b(\d{8,})\s+(\d{2}/\d{2}/\d{4})\s+(\d{2}:\d{2})\s+[\d,]+\s+(\d+)\s+\S+"
+LINHA = re.compile(r"\b(\d{6,})\s+(\d{2}/\d{2}/\d{4})\s+(\d{2}:\d{2})\s+[\d,]+\s+(\d+)\s+\S+"
                    r"\s+\d+\s+([\d.]+)\s*$")
 EMITIDO = re.compile(r"Emitido em\s+(\d{2}/\d{2}/\d{4})\s+as\s+(\d{2}):(\d{2})")
 

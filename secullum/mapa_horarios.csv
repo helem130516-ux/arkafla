@@ -1,0 +1,15 @@
+﻿Setor;Codigo;Horario_planilha;Dias_na_escala;Numero_horario_Secullum
+Conforto e Dejetos;Trab;definir;1032;
+Manejo;Trab;definir;1614;
+Maternidade;M;06:00-14:00;365;
+Maternidade;N;22:00-06:00;365;
+Maternidade;T;14:00-22:00;365;
+Oficina;Trab;definir;527;
+Ordenha;M;03:30-11:30;363;
+Ordenha;N;18:00-02:00;363;
+Ordenha;P1;03:30-14:30;2;
+Ordenha;P2;14:30-01:30;2;
+Ordenha;T;11:00-19:00;363;
+Recria;Bez;definir;1795;
+Recria;Nov;definir;365;
+Trato;Trab;definir;1089;

@@ -442,3 +442,4 @@
   - Volumes somados = produção do mês em mar, abr e nov; fev, mai, jun, set e out com períodos sem análise no mapa. Tanque 5 aparece só em dez/25 (1.372 L).
   - Corrigido gera_pdf_indicadores_equipes.py: média mensal usa todas as análises do mês (antes pegava só o mapa mais recente).
 - Meta CPP alterada para < 10 mil UFC/mL (pedido 01/12/2026); faixas: atenção 10–20, agir > 20. Gráficos com meta 'abaixo de' (CPP, NI, mastite) pintam valor igual à meta como atenção.
+- Ind3 (novas infecções): explicação ampliada e ações pelo protocolo da fazenda (6 passos + destaque lote 10/laranja). Quadro geral sincronizado: CPP < 10 (10–20, > 20), NI < 10, mastite clínica < 5 (5–7, > 7).

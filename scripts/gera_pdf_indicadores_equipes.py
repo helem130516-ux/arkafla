@@ -242,11 +242,18 @@ folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias pegaram m
       texto=f"{c['N']} vacas passaram de &lt; 200 para ≥ 200 mil.<br>Controle anterior ({dbr(p['data'])}): {br(p['taxa_ni'],1)}%."),
       "Evolução no rebanho (% das vacas sadias)", barras([(dl(e["data"]), e["taxa_ni"]) for e in ev], 10, 15, "%", 40, h=210, estrito=True),
       "O que é nova infecção?",
-      "Vaca que estava <b>sadia</b> (CCS abaixo de 200 mil) no controle anterior e passou para <b>200 mil ou mais</b> neste. "
-      "Mostra quantas vacas pegaram mastite no período. Muitas infecções entram pelo teto durante e logo depois da ordenha.",
-      ["Luvas limpas e pré-dipping com tempo de contato antes de secar",
-       "Conjunto alinhado, sem entrada de ar; não deixar a teteira cair no chão",
-       "Pós-dipping cobrindo todo o teto, em todas as vacas"],
+      "É a vaca que estava <b>sadia</b> (CCS abaixo de 200 mil) no controle anterior e passou para <b>200 mil ou mais</b> neste. "
+      "Quase sempre é mastite <b>sem sinal visível</b>: o leite parece normal, mas a vaca produz menos e aumenta a CCS do tanque. "
+      "As bactérias entram pelo canal do teto: mãos e teteiras contaminadas, teto molhado ou sujo, entrada de ar no conjunto "
+      "e vaca deitada logo após a ordenha, com o teto ainda aberto. Muitas viram crônicas.",
+      ["<b>Seguir os protocolos de ordenha:</b>",
+       "1. Luvas limpas; trocar ou lavar quando sujar",
+       "2. Pré-dipping e 3 jatos, depois pré-dipping",
+       "3. Secagem eficiente: teto limpo e seco antes da teteira",
+       "4. Teteira sem entrada de ar; não deixar cair no chão; atenção ao úbere com identificação <b>azul</b> (teto seco)",
+       "5. Pós-dipping com cobertura completa do teto, em todas as vacas",
+       "6. Após a ordenha: vacas com comida fresca no cocho, para ficarem em pé enquanto o teto fecha",
+       "<span class='imp'><b>Importante:</b> vacas do lote 10 (fitas <b>vermelhas</b>) nunca passam pelo carrossel; vaca com sinal de mastite: identificar de <b>laranja</b> e comunicar.</span>"],
       "Controle leiteiro APCBRH. Novas infecções = vacas com CCS &lt; 200 no controle anterior que passaram a ≥ 200 neste, ÷ vacas &lt; 200 no anterior. Jan/26 (15/01) comparado com 13/12/2025; intervalos de 15 a 37 dias.",
       graf2_t=f"Por lote em {dl(c['data'])} (sem o lote 10)", graf2=lotes_svg("ni", 10, 15, "%", 40, estrito=True),
       estrito=True)

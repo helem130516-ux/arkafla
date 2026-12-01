@@ -20,7 +20,8 @@ br = lambda v, k=0: ("–" if v is None else f"{v:.{k}f}".replace(".", ","))  # 
 dbr = lambda s: date.fromisoformat(s).strftime("%d/%m/%Y")  # noqa: E731
 
 # metas de referência: (verde até, amarelo até) — acima = vermelho. Ajustar com o veterinário.
-METAS = dict(el=(20, 30), ni=(10, 15), cr=(10, 15), cl=(3, 5), hq=(20, 30), pp=(15, 25), tq=(200, 300), cpp=(20, 50))
+METAS = dict(el=(20, 30), ni=(10, 15), cr=(10, 15), cl=(5, 7), hq=(20, 30), pp=(15, 25), tq=(200, 300), cpp=(10, 20))
+ESTRITO = {"ni", "cl", "cpp"}  # metas "abaixo de"
 COR = dict(v=("#dff0e4", "#1e6b3a"), a=("#fbf0d4", "#8a5a00"), r=("#f8dcd8", "#9b2a1e"), n=("#eef0ee", "#5e6b63"))
 
 
@@ -28,7 +29,7 @@ def faixa(k, v):
     if v is None:
         return "n"
     g, a = METAS[k]
-    return "v" if v <= g else ("a" if v <= a else "r")
+    return "v" if (v < g if k in ESTRITO else v <= g) else ("a" if v <= a else "r")
 
 
 def lote_stats(ci):
@@ -90,10 +91,10 @@ def card(k, t, v, unid, sub, kk=None):
 
 
 cards = (card("tq", "CCS real do tanque", ccs_real, "mil/mL", f"laticínio · {mes} · meta ≤ {METAS['tq'][0]}") +
-         card("cpp", "CPP real do tanque", cpp_real, "mil UFC/mL", f"laticínio · {mes} · meta ≤ {METAS['cpp'][0]}") +
+         card("cpp", "CPP real do tanque", cpp_real, "mil UFC/mL", f"laticínio · {mes} · meta &lt; {METAS['cpp'][0]}") +
          card("el", "Vacas com CCS ≥ 200", c["pct_el"], "%", f"{c['n_el']} vacas · meta ≤ {METAS['el'][0]}%") +
-         card("ni", "Novas infecções", c["taxa_ni"], "%", f"{c['N']} vacas · meta ≤ {METAS['ni'][0]}%") +
-         card("cl", "Mastite clínica", cl_reb, "", f"casos/100 vacas/30 d · {trat_reb} casos · meta ≤ {METAS['cl'][0]}") +
+         card("ni", "Novas infecções", c["taxa_ni"], "%", f"{c['N']} vacas · meta &lt; {METAS['ni'][0]}%") +
+         card("cl", "Mastite clínica", cl_reb, "", f"casos/100 vacas/30 d · {trat_reb} casos · meta &lt; {METAS['cl'][0]}") +
          card("pp", "Pós-parto com CCS ≥ 200", pp_reb, "%", f"1º controle · {c['PE']} de {pp_reb_n} · meta ≤ {METAS['pp'][0]}%"))
 
 
@@ -145,7 +146,7 @@ for i, e in enumerate(ev):
 g += "</svg>"
 
 metas = "".join(
-    f'<tr><td>{t}</td><td class="mv">≤ {METAS[k][0]}{u}</td><td class="ma">{METAS[k][0]}–{METAS[k][1]}{u}</td><td class="mr">&gt; {METAS[k][1]}{u}</td></tr>'
+    f'<tr><td>{t}</td><td class="mv">{"&lt;" if k in ESTRITO else "≤"} {METAS[k][0]}{u}</td><td class="ma">{METAS[k][0]}–{METAS[k][1]}{u}</td><td class="mr">&gt; {METAS[k][1]}{u}</td></tr>'
     for k, t, u in (("el", "Vacas com CCS ≥ 200", "%"), ("ni", "Novas infecções", "%"), ("cr", "Crônicas", "%"),
                     ("cl", "Mastite clínica /100 vacas/30 d", ""), ("pp", "Pós-parto ≥ 200 no 1º controle", "%"),
                     ("hq", "Tetos com hiperqueratose 3–4", "%"), ("tq", "CCS real do tanque", ""), ("cpp", "CPP real do tanque", "")))

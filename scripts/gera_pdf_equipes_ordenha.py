@@ -24,10 +24,12 @@ def equipes(m):
     return sorted(k for k in M[m] if k.startswith("equipe"))
 
 
-def faixa(v, meta, alerta):
+def faixa(v, meta, alerta, menor_melhor=True):
     if meta is None or v is None:
         return NEUT
-    return VERDE if v < meta else (AMAR if v <= alerta else VERM)
+    if menor_melhor:
+        return VERDE if v < meta else (AMAR if v <= alerta else VERM)
+    return VERDE if v >= meta else (AMAR if v >= alerta else VERM)
 
 
 def grafico(chave, top, meta, dec, h=300, w=660, base=0):
@@ -69,7 +71,7 @@ def folha(n, nome, titulo, chave, unid, dec, top, meta, alerta, menor_melhor, ex
     cards = ""
     for j, e in enumerate(eqs):
         v, va = M[ult][e][chave], M[ant].get(e, {}).get(chave)
-        bg, fg = faixa(v, meta, alerta) if menor_melhor else NEUT
+        bg, fg = faixa(v, meta, alerta, menor_melhor)
         d = (v - va) if (v is not None and va is not None) else None
         melhorou = d is not None and ((d < 0) == menor_melhor) and abs(d) >= (0.5 if dec else 3)
         piorou = d is not None and ((d > 0) == menor_melhor) and abs(d) >= (0.5 if dec else 3)
@@ -82,11 +84,15 @@ def folha(n, nome, titulo, chave, unid, dec, top, meta, alerta, menor_melhor, ex
                   f'<div class="cn">{M[ult][e]["n_bimodal" if chave == "bimodal" else "n_vh"]} ordenhas no mês</div></div>')
     reb = M[ult]["rebanho"][chave]
     if meta is not None:
-        meta_html = (f'<div class="meta"><div class="ml">Meta</div><div class="mv">&lt; {br(meta, 0)}{unid}</div>'
-                     f'<div class="fx"><span style="background:{VERDE[0]};color:{VERDE[1]}">Bom &lt; {br(meta, 0)}{unid}</span>'
-                     f'<span style="background:{AMAR[0]};color:{AMAR[1]}">Atenção {br(meta, 0)}–{br(alerta, 0)}{unid}</span>'
-                     f'<span style="background:{VERM[0]};color:{VERM[1]}">Agir &gt; {br(alerta, 0)}{unid}</span></div>'
-                     f'<div class="mr">Média das equipes: <b>{br(reb, dec)}{unid}</b></div></div>')
+        if menor_melhor:
+            mv, bom, at, ag = f"&lt; {br(meta, 0)}", f"Bom &lt; {br(meta, 0)}{unid}", f"Atenção {br(meta, 0)}–{br(alerta, 0)}{unid}", f"Agir &gt; {br(alerta, 0)}{unid}"
+        else:
+            mv, bom, at, ag = f"≥ {br(meta, 0)}", f"Bom ≥ {br(meta, 0)}", f"Atenção {br(alerta, 0)}–{br(meta - 1, 0)}", f"Agir &lt; {br(alerta, 0)}"
+        meta_html = (f'<div class="meta"><div class="ml">Meta</div><div class="mv">{mv}{unid if menor_melhor else ""}<small style="font-size:16px"> {"" if menor_melhor else unid}</small></div>'
+                     f'<div class="fx"><span style="background:{VERDE[0]};color:{VERDE[1]}">{bom}</span>'
+                     f'<span style="background:{AMAR[0]};color:{AMAR[1]}">{at}</span>'
+                     f'<span style="background:{VERM[0]};color:{VERM[1]}">{ag}</span></div>'
+                     f'<div class="mr">Média das equipes: <b>{br(reb, dec)} {unid}</b></div></div>')
     else:
         meta_html = (f'<div class="meta"><div class="ml">Meta</div><div class="mv" style="font-size:30px">a definir</div>'
                      f'<div class="mr">Média das equipes: <b>{br(reb, dec)} {unid}</b></div></div>')
@@ -94,7 +100,7 @@ def folha(n, nome, titulo, chave, unid, dec, top, meta, alerta, menor_melhor, ex
     leg = "".join(f'<span><i style="background:{CORES[j]}"></i>Equipe {e[6:]}</span>' for j, e in enumerate(eqs_all))
     leg += '<span><i style="background:none;border-top:2px dashed #1d2621;height:0;width:18px"></i>média das equipes</span>'
     if meta is not None:
-        leg += f'<span style="color:#1e6b3a;font-weight:700">– – – meta &lt; {br(meta, 0)}{unid}</span>'
+        leg += f'<span style="color:#1e6b3a;font-weight:700">– – – meta {"&lt;" if menor_melhor else "≥"} {br(meta, 0)}{unid if menor_melhor else ""}</span>'
     li = "".join(f"<li>{a}</li>" for a in acoes)
     html = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{titulo}</title><style>
 @page{{size:A4 landscape;margin:9mm 11mm}} *{{box-sizing:border-box}}
@@ -146,7 +152,7 @@ folha(5, "Bimodal", "Ordenha bimodal", "bimodal", "%", 1, 12, 8, 10, True,
        "Não colocar a teteira antes da hora, mesmo com o carrossel cheio"],
       "% bimodal = média das ordenhas do mês de cada equipe (% das vacas com curva de fluxo bimodal na ordenha). Jan–jun estavam em fração na planilha e foram convertidos para %.")
 
-folha(6, "Vacas_hora", "Vacas por hora", "vacas_hora", "vacas/h", 0, 340, None, None, False,
+folha(6, "Vacas_hora", "Vacas por hora", "vacas_hora", "vacas/h", 0, 340, 300, 280, False,
       "O que é vacas por hora?",
       "É o <b>ritmo do carrossel</b>: quantas vacas a equipe ordenha em uma hora. Mostra a organização da equipe na plataforma. "
       "Deve ser lido <b>junto com a ordenha bimodal</b>: ganhar velocidade pulando o preparo aumenta a bimodal e o risco de mastite. "

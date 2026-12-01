@@ -8,7 +8,12 @@ import csv
 import json
 import os
 from collections import Counter, defaultdict
+import glob
+import sys
 from datetime import date
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from processa_controles import classifica, le_relatorio, resumo  # noqa: E402
 
 LOGO = 'data:image/svg+xml;base64,' + base64.b64encode(open('assets/logo_arcafla.svg', 'rb').read()).decode()
 R = list(csv.DictReader(open("saida/registros.csv")))
@@ -69,12 +74,23 @@ def tanque_mensal(campo):
 
 
 TQ_CCS, TQ_CPP = tanque_mensal("CCS"), tanque_mensal("CPP")
+MESES = [f"{m:02d}/2026" for m in range(1, int(TQ_CCS[-1][0][:2]) + 1)]
+
+
+def jan_nov(serie):
+    d = {m: x for m, x, _ in serie}
+    return [(m, d.get(m)) for m in MESES]
+
+
+_ct = [le_relatorio(f) for f in ["dados/apcbrh_2025/R22_2025-12-13.xlsx", "dados/apcbrh_2025/R22_2026-01-15.xlsx"]
+       + sorted(glob.glob("dados/apcbrh/R22_*.xlsx"))]
+CE = [r for r in resumo(_ct, classifica(_ct)) if r["data"] >= "2026-01-01"]  # controles 2026, com jan/26
 
 
 def clinica_mensal():
     cnt = Counter(t["ini"][:7] for t in F["tratamentos_2026"])
     vacas = {}
-    for x in C:
+    for x in CE:
         vacas[x["data"][:7]] = x["n_lin"]
     ult = max(t["ini"] for t in F["tratamentos_2026"])
     out = []
@@ -102,13 +118,19 @@ def barras(serie, meta, alerta, unid, top, w=640, h=315, rotulo=lambda s: s):
     for i in range(5):
         t = top * i / 4
         g += f'<line x1="{ml}" x2="{w-10}" y1="{sy(t):.1f}" y2="{sy(t):.1f}" stroke="#e3e7e3"/><text x="{ml-5}" y="{sy(t)+4:.1f}" text-anchor="end" font-size="11" fill="#5e6b63">{br(t)}</text>'
+    fs = 13 if len(serie) <= 10 else 11
     for i, (lab, v) in enumerate(serie):
-        bg, fg = cor(v, meta, alerta)
         x = ml + bw * i + bw * .17
         bwid = bw * .66
+        if v is None:
+            g += f'<rect x="{x:.1f}" y="{mt+ih-26:.1f}" width="{bwid:.1f}" height="26" fill="none" stroke="#b8c0bb" stroke-dasharray="3 3" rx="2"/>'
+            g += f'<text x="{x+bwid/2:.1f}" y="{mt+ih-9:.1f}" text-anchor="middle" font-size="9.5" fill="#8a948e">s/ dado</text>'
+            g += f'<text x="{x+bwid/2:.1f}" y="{h-mb+17:.1f}" text-anchor="middle" font-size="{fs-1}" fill="#8a948e">{rotulo(lab)}</text>'
+            continue
+        bg, fg = cor(v, meta, alerta)
         g += f'<rect x="{x:.1f}" y="{sy(v):.1f}" width="{bwid:.1f}" height="{mt+ih-sy(v):.1f}" fill="{fg}" opacity="{1 if i == len(serie)-1 else 0.55}" rx="2"/>'
-        g += f'<text x="{x+bwid/2:.1f}" y="{sy(v)-5:.1f}" text-anchor="middle" font-size="13" font-weight="700" fill="{fg}">{br(v, 1 if top <= 20 else 0)}</text>'
-        g += f'<text x="{x+bwid/2:.1f}" y="{h-mb+17:.1f}" text-anchor="middle" font-size="12" fill="#1d2621">{rotulo(lab)}</text>'
+        g += f'<text x="{x+bwid/2:.1f}" y="{sy(v)-5:.1f}" text-anchor="middle" font-size="{fs}" font-weight="700" fill="{fg}">{br(v, 1 if top <= 20 else 0)}</text>'
+        g += f'<text x="{x+bwid/2:.1f}" y="{h-mb+17:.1f}" text-anchor="middle" font-size="{fs}" fill="#1d2621">{rotulo(lab)}</text>'
     g += f'<line x1="{ml}" x2="{w-10}" y1="{sy(meta):.1f}" y2="{sy(meta):.1f}" stroke="#1e6b3a" stroke-width="2" stroke-dasharray="6 4"/>'
     g += '</svg>'
     return g
@@ -184,7 +206,7 @@ mes, v, rr = TQ_CCS[-1]
 folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o leite que entregamos ao laticínio?",
       v, "", 200, 300, dict(quando=f"{mesl(mes)} (laticínio)", unid="mil/mL", dec=0,
       texto=f"Média das {len(rr)} análises do mês, ponderada pelo volume.<br>Mês anterior: {br(TQ_CCS[-2][1])} mil/mL."),
-      "CCS real do tanque por mês (mil células/mL)", barras([(mesl(m), x) for m, x, _ in TQ_CCS], 200, 300, "", 400, h=360),
+      "CCS real do tanque por mês (mil células/mL)", barras([(mesl(m), x) for m, x in jan_nov(TQ_CCS)], 200, 300, "", 400, h=360),
       "O que é CCS?",
       "<b>Contagem de Células Somáticas.</b> São principalmente células de defesa da vaca, que passam para o leite quando o úbere "
       "tem infecção (mastite). Quanto mais alta a CCS do tanque, mais vacas com mastite, muitas sem nenhum sinal visível. "
@@ -196,14 +218,14 @@ folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o lei
        "4. Secagem eficiente, retirando todo o excesso de sujidade da cobertura do teto",
        "5. Colocação da teteira: ficar atento aos animais com identificação <b>azul</b> no úbere, que significa animal com teto seco",
        "<span class='imp'><b>Importante:</b> vacas do lote 10, identificadas com fitas <b>vermelhas</b>, estão em carência de tratamento. Nunca passam pelo carrossel.</span>"],
-      "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade.")
+      "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade. Jan a jun/26: sem mapa de fornecimento na base (s/ dado).")
 
 # 2. CPP
 mes, v, rr = TQ_CPP[-1]
 folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (bactérias no leite)",
       v, "", 20, 50, dict(quando=f"{mesl(mes)} (laticínio)", unid="mil UFC/mL", dec=0,
       texto=f"Média das {len(rr)} análises com CPP no mês, ponderada pelo volume.<br>Maior análise do mês: {br(max(r['CPP'] for r in rr))} mil UFC/mL."),
-      "CPP real do tanque por mês (mil UFC/mL)", barras([(mesl(m), x) for m, x, _ in TQ_CPP], 20, 50, "", 60, h=210),
+      "CPP real do tanque por mês (mil UFC/mL)", barras([(mesl(m), x) for m, x in jan_nov(TQ_CPP)], 20, 50, "", 60, h=210),
       "O que é CPP?",
       "<b>Contagem Padrão em Placas.</b> É a quantidade de bactérias no leite do tanque (UFC = unidades formadoras de colônia). "
       "Vem principalmente de tetos sujos, equipamento mal lavado e leite mal resfriado. CPP alta estraga o leite mais rápido e reduz o pagamento.",
@@ -211,12 +233,12 @@ folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (b
        "Lavar o equipamento logo após cada ordenha, seguindo o procedimento",
        "Conferir a temperatura do tanque e avisar se passar do normal",
        "<b>Cuidados do amostrador:</b> sempre manter limpos a geladeira e os copos de amostra de leite do tirador de amostras"],
-      "Contagem padrão em placas (CPP) medida pelo laticínio, média das análises do mês ponderada pelo volume. Mostra higiene da ordenha, limpeza do equipamento e resfriamento do leite.",
+      "Contagem padrão em placas (CPP) medida pelo laticínio, média das análises do mês ponderada pelo volume. Mostra higiene da ordenha, limpeza do equipamento e resfriamento do leite. Jan a jun/26: sem mapa de fornecimento na base (s/ dado).",
       graf2_t=f"Análises de {mesl(mes)} (tanque · período)",
       graf2=barras([(f"T{r['tanque']}·{r['periodo']}", r["CPP"]) for r in sorted(rr, key=lambda r: (r["tanque"], r["periodo"]))], 20, 50, "", 60, h=190))
 
 # 3. Novas infecções
-ev = C[1:]
+ev = CE
 folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias pegaram mastite entre um controle e outro?",
       c["taxa_ni"], "%", 10, 15, dict(quando=f"controle {ULT}", unid="%",
       texto=f"{c['N']} vacas passaram de &lt; 200 para ≥ 200 mil.<br>Controle anterior ({dbr(p['data'])}): {br(p['taxa_ni'],1)}%."),
@@ -227,7 +249,7 @@ folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias pegaram m
       ["Luvas limpas e pré-dipping com tempo de contato antes de secar",
        "Conjunto alinhado, sem entrada de ar; não deixar a teteira cair no chão",
        "Pós-dipping cobrindo todo o teto, em todas as vacas"],
-      "Controle leiteiro APCBRH. Novas infecções = vacas com CCS &lt; 200 no controle anterior que passaram a ≥ 200 neste, ÷ vacas &lt; 200 no anterior.",
+      "Controle leiteiro APCBRH. Novas infecções = vacas com CCS &lt; 200 no controle anterior que passaram a ≥ 200 neste, ÷ vacas &lt; 200 no anterior. Jan/26 (15/01) comparado com 13/12/2025; intervalos de 15 a 37 dias.",
       graf2_t=f"Por lote em {dl(c['data'])} (sem o lote 10)", graf2=lotes_svg("ni", 10, 15, "%", 40),
       estrito=True)
 

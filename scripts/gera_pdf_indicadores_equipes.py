@@ -126,7 +126,9 @@ def folha(n, nome, titulo, pergunta, valor, unid, meta, alerta, sub, graf_t, gra
     ok = valor < meta if estrito else valor <= meta
     bg, fg = VERDE if ok else (AMAR if valor <= alerta else VERM)
     status = "Na meta" if ok else ("Atenção" if valor <= alerta else "Fora da meta")
-    acoes_html = "".join(f"<li>{a}</li>" for a in acoes)
+    numerada = any(a[:1].isdigit() for a in acoes)
+    li = '<li style="list-style:none;margin-left:-14px">' if numerada else "<li>"
+    acoes_html = "".join(f"{li}{a}</li>" for a in acoes)
     meta_txt = f"abaixo de {br(meta)}{unid}" if estrito else f"até {br(meta)}{unid}"
     bom_txt = f"Bom &lt; {br(meta)}{unid}" if estrito else f"Bom ≤ {br(meta)}{unid}"
     lm = f'<span class="lm">– – – meta {br(meta)}{unid}</span>'
@@ -152,7 +154,9 @@ svg{{width:100%;height:auto}} .lm{{font-size:12px;font-weight:700;color:#1e6b3a;
 .ex{{background:#f6f4ee;border-left:5px solid #8a5a00;border-radius:6px;padding:7px 12px;margin-bottom:8px}}
 .ex h2{{color:#6b4600;margin-top:0;border:0;padding:0;font-size:18px}} .ex p{{margin:3px 0 0;font-size:12.5px;line-height:1.45}}
 .ac{{background:#eef3f8;border-left:5px solid #1B3A6B;border-radius:6px;padding:7px 12px}}
-.ac h2{{color:#1B3A6B;margin-top:0;border:0;padding:0;font-size:18px}} .ac ul{{margin:3px 0 0 18px;padding:0;font-size:12.5px;line-height:1.45}}
+.ac h2{{color:#1B3A6B;margin-top:0;border:0;padding:0;font-size:18px}}
+.imp{{display:block;background:#f8dcd8;color:#7a1f14;border-radius:5px;padding:5px 8px;margin:5px 0 0 0;font-size:13px}}
+.ac li:has(.imp){{list-style:none}} .ac ul{{margin:3px 0 0 18px;padding:0;font-size:12.5px;line-height:1.45}}
 footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:9.6px;color:#3e4a43;line-height:1.38}}
 </style></head><body><div class="sheet">
 <header><div class="brand"><img class="logo" src="{LOGO}" alt="ARCAFLA – Castro, Paraná"><div><div class="num">Indicador {n} · equipes de ordenha</div><h1>{titulo}</h1></div></div>
@@ -185,9 +189,13 @@ folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o lei
       "<b>Contagem de Células Somáticas.</b> São principalmente células de defesa da vaca, que passam para o leite quando o úbere "
       "tem infecção (mastite). Quanto mais alta a CCS do tanque, mais vacas com mastite, muitas sem nenhum sinal visível. "
       "CCS alta significa menos leite produzido, leite de pior qualidade e menor pagamento.",
-      ["Seguir a rotina de ordenha em todas as vacas: 3 jatos, pré-dipping, secagem e pós-dipping",
-       "Achou grumo nos 3 jatos: avisar, separar o leite e anotar",
-       "Vacas do lote 10 e em carência: leite nunca vai para o tanque"],
+      ["<b>Seguir os protocolos de ordenha:</b>",
+       "1. Aplicação do pré-dipping",
+       "2. 3 jatos: identificar mastite clínica e auxiliar a estimulação do animal na ordenha",
+       "3. Aplicação do pré-dipping",
+       "4. Secagem eficiente, retirando todo o excesso de sujidade da cobertura do teto",
+       "5. Colocação da teteira: ficar atento aos animais com identificação <b>azul</b> no úbere, que significa animal com teto seco",
+       "<span class='imp'><b>Importante:</b> vacas do lote 10, identificadas com fitas <b>vermelhas</b>, estão em carência de tratamento. Nunca passam pelo carrossel.</span>"],
       "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade.")
 
 # 2. CPP

@@ -382,3 +382,12 @@
   - Mais casos nos lotes 5 (22), 3 (19), 6 (13) e 2 (13).
   - Esses tratamentos entram no indicador do próximo controle.
 - Vacas com 3 ou mais tratamentos em 2026: 96 (eram 83).
+
+## Secagem com/sem Benzafort (planilha Benzafort_Arkafla.xlsx, recebida 01/12/2026)
+- Arquivo: dados/secagem/Benzafort_Arkafla.xlsx (aba Planilha2; Planilha1 parece lista auxiliar desalinhada, não usada).
+- Scripts: scripts/compara_secagem_benzafort.py → saida/secagem_benzafort.json; scripts/gera_pdf_benzafort_modelo.py → relatorios/ARCAFLA_Secagem_Benzafort_16-10-2026.pdf.
+- 614 secagens (mai–dez/2025): 350 com Benzafort, 264 sem; bisnagas Ciprolac VS, Intrasec VS, Rilexine 500, Mamyzin-A; todas com Sellat.
+- Seleção: infectadas à secagem 49% (com) × 6% (sem) → cura só descritível no grupo com Benzafort (64% no 1º controle, n=172; sem n=17).
+- Sadias à secagem, nova infecção 1º controle: planilha 7% (com, n=178) × 22% (sem, n=247); APCBRH 28% (n=46) × 21% (n=90) → fontes discordam.
+- Inconsistências: DATA PARTO com 15 datas (386 × 27/02/2026, 131 × 17/01/2026), bate com APCBRH em 7/202; 35 partos antes da secagem; 4472 duplicado; 67 vacas fora da base; CCS PARTO 1 = 1º controle APCBRH em 43/202, PARTO 2 = 2º em 98/193.
+- Pendente: perguntar à fazenda a origem de CCS PARTO 1/2 e DATA PARTO; controles APCBRH de 2025 para conferir CCS SECAGEM.

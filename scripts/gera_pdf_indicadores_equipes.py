@@ -238,13 +238,13 @@ folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (b
 
 # 3. Novas infecções
 ev = CE
-folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias pegaram mastite entre um controle e outro?",
+folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias tiveram mastite entre um controle e outro?",
       c["taxa_ni"], "%", 10, 15, dict(quando=f"controle {ULT}", unid="%",
       texto=f"{c['N']} vacas passaram de &lt; 200 para ≥ 200 mil.<br>Controle anterior ({dbr(p['data'])}): {br(p['taxa_ni'],1)}%."),
       "Evolução no rebanho (% das vacas sadias)", barras([(dl(e["data"]), e["taxa_ni"]) for e in ev], 10, 15, "%", 40, h=210, estrito=True),
       "O que é nova infecção?",
       "É a vaca que estava <b>sadia</b> (CCS abaixo de 200 mil) e passou para <b>200 mil ou mais</b> de um controle para o outro. "
-      "Ou seja: são as vacas que <b>pegaram mastite</b> no período, quase sempre sem nenhum sinal visível no leite. "
+      "Ou seja: são as vacas que <b>tiveram mastite</b> no período, quase sempre sem nenhum sinal visível no leite. "
       "Quanto maior esse número, mais mastite nova está entrando no rebanho.",
       [],
       "Controle leiteiro APCBRH. Novas infecções = vacas com CCS &lt; 200 no controle anterior que passaram a ≥ 200 neste, ÷ vacas &lt; 200 no anterior. Jan/26 (15/01) comparado com 13/12/2025; intervalos de 15 a 37 dias.",

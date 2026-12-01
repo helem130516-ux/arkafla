@@ -136,7 +136,7 @@ footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:9.
     print(out)
 
 
-folha(5, "Bimodal", "Ordenha bimodal", "bimodal", "%", 1, 12, 10, 12, True,
+folha(5, "Bimodal", "Ordenha bimodal", "bimodal", "%", 1, 12, 8, 10, True,
       "O que é ordenha bimodal?",
       "É quando o leite desce <b>em duas etapas</b>: sai primeiro o leite que já está no teto, o fluxo cai e só depois vem o resto do úbere. "
       "Acontece quando a teteira é colocada <b>antes de a vaca liberar o leite</b>, por estímulo fraco ou tempo errado entre o preparo e a colocação. "

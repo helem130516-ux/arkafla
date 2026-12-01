@@ -155,7 +155,7 @@ svg{{width:100%;height:auto}} .lm{{font-size:12px;font-weight:700;color:#1e6b3a;
 .ac h2{{color:#1B3A6B;margin-top:0;border:0;padding:0;font-size:18px}} .ac ul{{margin:3px 0 0 18px;padding:0;font-size:12.5px;line-height:1.45}}
 footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:9.6px;color:#3e4a43;line-height:1.38}}
 </style></head><body><div class="sheet">
-<header><div class="brand"><img class="logo" src="{LOGO}" alt="ARCAFLA – Castro, Paraná"><div><div class="num">Indicador {n} · equipes de ordenha</div><h1>{titulo}</h1><div class="q">{pergunta}</div></div></div>
+<header><div class="brand"><img class="logo" src="{LOGO}" alt="ARCAFLA – Castro, Paraná"><div><div class="num">Indicador {n} · equipes de ordenha</div><h1>{titulo}</h1></div></div>
 <div class="rt">Resultado de <b>{sub["quando"]}</b><br>Rebanho 70105</div></header>
 <div class="top"><div class="big"><div class="bv">{br(valor, sub.get("dec", 1))}<small>{sub["unid"]}</small></div><div><div class="st">{status}</div><div class="bs">{sub["texto"]}</div></div></div>
 <div class="meta"><div class="ml">Meta</div><div class="mv">{meta_txt}</div>

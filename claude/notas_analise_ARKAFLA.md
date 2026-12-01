@@ -443,3 +443,7 @@
   - Corrigido gera_pdf_indicadores_equipes.py: média mensal usa todas as análises do mês (antes pegava só o mapa mais recente).
 - Meta CPP alterada para < 10 mil UFC/mL (pedido 01/12/2026); faixas: atenção 10–20, agir > 20. Gráficos com meta 'abaixo de' (CPP, NI, mastite) pintam valor igual à meta como atenção.
 - Ind3 (novas infecções): explicação ampliada e ações pelo protocolo da fazenda (6 passos + destaque lote 10/laranja). Quadro geral sincronizado: CPP < 10 (10–20, > 20), NI < 10, mastite clínica < 5 (5–7, > 7).
+- Indicadores por equipe (INDICADORES_AGOSTO.xlsx, recebido 01/12/2026; abas jan–out/26) → dados/equipes/INDICADORES_ordenha_2026.xlsx; scripts/le_equipes_ordenha.py → dados/equipes_ordenha.json; scripts/gera_pdf_equipes_ordenha.py → Ind5 Bimodal e Ind6 Vacas/hora (out/26).
+  - 3 equipes até nov/26; 4 a partir de dez/26 (script lê o número de equipes dos dados). Equipes revezam turnos. Volume de leite desconsiderado (pedido).
+  - Correções: bimodal jan–jun em fração (×100); aba maio com ano 2025 em todas as datas e junho com 1 data 2025 (usado o mês da aba); set com datas em texto, 14 ordenhas sem % bimodal e 3 linhas vazias (dia 31); ago 31 noite e out 25 noite sem bimodal; cabeçalho vacas/hora de jan = "0".
+  - Out/26: bimodal E1 6,8 · E2 5,2 · E3 6,9 (média 6,3%; meta sugerida < 10%, atenção 10–12); vacas/h E1 326 · E2 317 · E3 319 (meta a definir). Tendência no ano: bimodal ~10% (jan, fev, mai) → 6,3%; vacas/h 291 → 320.

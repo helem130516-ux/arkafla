@@ -1,0 +1,8678 @@
+{
+ "meses": {
+  "2026-01": {
+   "equipe1": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 9.65,
+    "vacas_hora": 292.8,
+    "bimodal_max": 12.8
+   },
+   "equipe2": {
+    "ordenhas": 32,
+    "n_bimodal": 32,
+    "n_vh": 32,
+    "bimodal": 9.55,
+    "vacas_hora": 288.1,
+    "bimodal_max": 12.7
+   },
+   "equipe3": {
+    "ordenhas": 31,
+    "n_bimodal": 31,
+    "n_vh": 31,
+    "bimodal": 10.61,
+    "vacas_hora": 292.6,
+    "bimodal_max": 18.4
+   },
+   "rebanho": {
+    "ordenhas": 93,
+    "n_bimodal": 93,
+    "n_vh": 93,
+    "bimodal": 9.94,
+    "vacas_hora": 291.1,
+    "bimodal_max": 18.4
+   }
+  },
+  "2026-02": {
+   "equipe1": {
+    "ordenhas": 29,
+    "n_bimodal": 29,
+    "n_vh": 29,
+    "bimodal": 9.41,
+    "vacas_hora": 297.3,
+    "bimodal_max": 15.5
+   },
+   "equipe2": {
+    "ordenhas": 27,
+    "n_bimodal": 27,
+    "n_vh": 27,
+    "bimodal": 9.96,
+    "vacas_hora": 289.9,
+    "bimodal_max": 19.1
+   },
+   "equipe3": {
+    "ordenhas": 28,
+    "n_bimodal": 28,
+    "n_vh": 28,
+    "bimodal": 9.5,
+    "vacas_hora": 290.2,
+    "bimodal_max": 13.900000000000002
+   },
+   "rebanho": {
+    "ordenhas": 84,
+    "n_bimodal": 84,
+    "n_vh": 84,
+    "bimodal": 9.62,
+    "vacas_hora": 292.5,
+    "bimodal_max": 19.1
+   }
+  },
+  "2026-03": {
+   "equipe1": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 6.3,
+    "vacas_hora": 293.4,
+    "bimodal_max": 10.100000000000001
+   },
+   "equipe2": {
+    "ordenhas": 32,
+    "n_bimodal": 32,
+    "n_vh": 32,
+    "bimodal": 6.38,
+    "vacas_hora": 294.5,
+    "bimodal_max": 10.6
+   },
+   "equipe3": {
+    "ordenhas": 31,
+    "n_bimodal": 31,
+    "n_vh": 31,
+    "bimodal": 6.88,
+    "vacas_hora": 291.6,
+    "bimodal_max": 10.0
+   },
+   "rebanho": {
+    "ordenhas": 93,
+    "n_bimodal": 93,
+    "n_vh": 93,
+    "bimodal": 6.52,
+    "vacas_hora": 293.2,
+    "bimodal_max": 10.6
+   }
+  },
+  "2026-04": {
+   "equipe1": {
+    "ordenhas": 31,
+    "n_bimodal": 31,
+    "n_vh": 31,
+    "bimodal": 5.38,
+    "vacas_hora": 287.3,
+    "bimodal_max": 7.8
+   },
+   "equipe2": {
+    "ordenhas": 29,
+    "n_bimodal": 29,
+    "n_vh": 29,
+    "bimodal": 5.96,
+    "vacas_hora": 293.4,
+    "bimodal_max": 10.0
+   },
+   "equipe3": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 5.39,
+    "vacas_hora": 297.9,
+    "bimodal_max": 10.0
+   },
+   "rebanho": {
+    "ordenhas": 90,
+    "n_bimodal": 90,
+    "n_vh": 90,
+    "bimodal": 5.57,
+    "vacas_hora": 292.8,
+    "bimodal_max": 10.0
+   }
+  },
+  "2026-05": {
+   "equipe1": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 10.14,
+    "vacas_hora": 289.2,
+    "bimodal_max": 14.6
+   },
+   "equipe2": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 10.04,
+    "vacas_hora": 297.8,
+    "bimodal_max": 14.000000000000002
+   },
+   "equipe3": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 9.7,
+    "vacas_hora": 286.4,
+    "bimodal_max": 18.4
+   },
+   "rebanho": {
+    "ordenhas": 90,
+    "n_bimodal": 90,
+    "n_vh": 90,
+    "bimodal": 9.96,
+    "vacas_hora": 291.2,
+    "bimodal_max": 18.4
+   }
+  },
+  "2026-06": {
+   "equipe1": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 6.9,
+    "vacas_hora": 305.1,
+    "bimodal_max": 10.0
+   },
+   "equipe2": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 6.67,
+    "vacas_hora": 303.8,
+    "bimodal_max": 10.6
+   },
+   "equipe3": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 7.57,
+    "vacas_hora": 302.7,
+    "bimodal_max": 10.2
+   },
+   "rebanho": {
+    "ordenhas": 90,
+    "n_bimodal": 90,
+    "n_vh": 90,
+    "bimodal": 7.05,
+    "vacas_hora": 303.9,
+    "bimodal_max": 10.6
+   }
+  },
+  "2026-07": {
+   "equipe1": {
+    "ordenhas": 31,
+    "n_bimodal": 31,
+    "n_vh": 31,
+    "bimodal": 8.03,
+    "vacas_hora": 319.4,
+    "bimodal_max": 10.8
+   },
+   "equipe2": {
+    "ordenhas": 32,
+    "n_bimodal": 32,
+    "n_vh": 32,
+    "bimodal": 7.58,
+    "vacas_hora": 309.8,
+    "bimodal_max": 9.7
+   },
+   "equipe3": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 9.11,
+    "vacas_hora": 309.4,
+    "bimodal_max": 14.3
+   },
+   "rebanho": {
+    "ordenhas": 93,
+    "n_bimodal": 93,
+    "n_vh": 93,
+    "bimodal": 8.22,
+    "vacas_hora": 312.9,
+    "bimodal_max": 14.3
+   }
+  },
+  "2026-08": {
+   "equipe1": {
+    "ordenhas": 31,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 7.95,
+    "vacas_hora": 316.7,
+    "bimodal_max": 11
+   },
+   "equipe2": {
+    "ordenhas": 30,
+    "n_bimodal": 30,
+    "n_vh": 30,
+    "bimodal": 7.38,
+    "vacas_hora": 312.9,
+    "bimodal_max": 10
+   },
+   "equipe3": {
+    "ordenhas": 32,
+    "n_bimodal": 32,
+    "n_vh": 32,
+    "bimodal": 8.32,
+    "vacas_hora": 304.8,
+    "bimodal_max": 11.6
+   },
+   "rebanho": {
+    "ordenhas": 93,
+    "n_bimodal": 92,
+    "n_vh": 92,
+    "bimodal": 7.9,
+    "vacas_hora": 311.3,
+    "bimodal_max": 11.6
+   }
+  },
+  "2026-09": {
+   "equipe1": {
+    "ordenhas": 30,
+    "n_bimodal": 23,
+    "n_vh": 30,
+    "bimodal": 7.06,
+    "vacas_hora": 311.8,
+    "bimodal_max": 9.4
+   },
+   "equipe2": {
+    "ordenhas": 31,
+    "n_bimodal": 27,
+    "n_vh": 31,
+    "bimodal": 5.85,
+    "vacas_hora": 307.1,
+    "bimodal_max": 8.7
+   },
+   "equipe3": {
+    "ordenhas": 29,
+    "n_bimodal": 26,
+    "n_vh": 29,
+    "bimodal": 8.15,
+    "vacas_hora": 299.5,
+    "bimodal_max": 13.3
+   },
+   "rebanho": {
+    "ordenhas": 93,
+    "n_bimodal": 76,
+    "n_vh": 90,
+    "bimodal": 7.0,
+    "vacas_hora": 306.2,
+    "bimodal_max": 13.3
+   }
+  },
+  "2026-10": {
+   "equipe1": {
+    "ordenhas": 30,
+    "n_bimodal": 29,
+    "n_vh": 30,
+    "bimodal": 6.85,
+    "vacas_hora": 325.5,
+    "bimodal_max": 10.1
+   },
+   "equipe2": {
+    "ordenhas": 31,
+    "n_bimodal": 31,
+    "n_vh": 31,
+    "bimodal": 5.25,
+    "vacas_hora": 316.7,
+    "bimodal_max": 7
+   },
+   "equipe3": {
+    "ordenhas": 32,
+    "n_bimodal": 32,
+    "n_vh": 32,
+    "bimodal": 6.87,
+    "vacas_hora": 318.6,
+    "bimodal_max": 10.5
+   },
+   "rebanho": {
+    "ordenhas": 93,
+    "n_bimodal": 92,
+    "n_vh": 93,
+    "bimodal": 6.32,
+    "vacas_hora": 320.2,
+    "bimodal_max": 10.5
+   }
+  }
+ },
+ "problemas": [
+  "maio linha 2: data 2025-05-01 fora do mês da aba (usado 2026-05)",
+  "maio linha 3: data 2025-05-01 fora do mês da aba (usado 2026-05)",
+  "maio linha 4: data 2025-05-01 fora do mês da aba (usado 2026-05)",
+  "maio linha 5: data 2025-05-02 fora do mês da aba (usado 2026-05)",
+  "maio linha 6: data 2025-05-02 fora do mês da aba (usado 2026-05)",
+  "maio linha 7: data 2025-05-02 fora do mês da aba (usado 2026-05)",
+  "maio linha 8: data 2025-05-03 fora do mês da aba (usado 2026-05)",
+  "maio linha 9: data 2025-05-03 fora do mês da aba (usado 2026-05)",
+  "maio linha 10: data 2025-05-03 fora do mês da aba (usado 2026-05)",
+  "maio linha 11: data 2025-05-04 fora do mês da aba (usado 2026-05)",
+  "maio linha 12: data 2025-05-04 fora do mês da aba (usado 2026-05)",
+  "maio linha 13: data 2025-05-04 fora do mês da aba (usado 2026-05)",
+  "maio linha 14: data 2025-05-05 fora do mês da aba (usado 2026-05)",
+  "maio linha 15: data 2025-05-05 fora do mês da aba (usado 2026-05)",
+  "maio linha 16: data 2025-05-05 fora do mês da aba (usado 2026-05)",
+  "maio linha 17: data 2025-05-06 fora do mês da aba (usado 2026-05)",
+  "maio linha 18: data 2025-05-06 fora do mês da aba (usado 2026-05)",
+  "maio linha 19: data 2025-05-06 fora do mês da aba (usado 2026-05)",
+  "maio linha 20: data 2025-05-07 fora do mês da aba (usado 2026-05)",
+  "maio linha 21: data 2025-05-07 fora do mês da aba (usado 2026-05)",
+  "maio linha 22: data 2025-05-07 fora do mês da aba (usado 2026-05)",
+  "maio linha 23: data 2025-05-08 fora do mês da aba (usado 2026-05)",
+  "maio linha 24: data 2025-05-08 fora do mês da aba (usado 2026-05)",
+  "maio linha 25: data 2025-05-08 fora do mês da aba (usado 2026-05)",
+  "maio linha 26: data 2025-05-09 fora do mês da aba (usado 2026-05)",
+  "maio linha 27: data 2025-05-09 fora do mês da aba (usado 2026-05)",
+  "maio linha 28: data 2025-05-09 fora do mês da aba (usado 2026-05)",
+  "maio linha 29: data 2025-05-10 fora do mês da aba (usado 2026-05)",
+  "maio linha 30: data 2025-05-10 fora do mês da aba (usado 2026-05)",
+  "maio linha 31: data 2025-05-10 fora do mês da aba (usado 2026-05)",
+  "maio linha 32: data 2025-05-11 fora do mês da aba (usado 2026-05)",
+  "maio linha 33: data 2025-05-11 fora do mês da aba (usado 2026-05)",
+  "maio linha 34: data 2025-05-11 fora do mês da aba (usado 2026-05)",
+  "maio linha 35: data 2025-05-12 fora do mês da aba (usado 2026-05)",
+  "maio linha 36: data 2025-05-12 fora do mês da aba (usado 2026-05)",
+  "maio linha 37: data 2025-05-12 fora do mês da aba (usado 2026-05)",
+  "maio linha 38: data 2025-05-13 fora do mês da aba (usado 2026-05)",
+  "maio linha 39: data 2025-05-13 fora do mês da aba (usado 2026-05)",
+  "maio linha 40: data 2025-05-13 fora do mês da aba (usado 2026-05)",
+  "maio linha 41: data 2025-05-14 fora do mês da aba (usado 2026-05)",
+  "maio linha 42: data 2025-05-14 fora do mês da aba (usado 2026-05)",
+  "maio linha 43: data 2025-05-14 fora do mês da aba (usado 2026-05)",
+  "maio linha 44: data 2025-05-15 fora do mês da aba (usado 2026-05)",
+  "maio linha 45: data 2025-05-15 fora do mês da aba (usado 2026-05)",
+  "maio linha 46: data 2025-05-15 fora do mês da aba (usado 2026-05)",
+  "maio linha 47: data 2025-05-16 fora do mês da aba (usado 2026-05)",
+  "maio linha 48: data 2025-05-16 fora do mês da aba (usado 2026-05)",
+  "maio linha 49: data 2025-05-16 fora do mês da aba (usado 2026-05)",
+  "maio linha 50: data 2025-05-17 fora do mês da aba (usado 2026-05)",
+  "maio linha 51: data 2025-05-17 fora do mês da aba (usado 2026-05)",
+  "maio linha 52: data 2025-05-17 fora do mês da aba (usado 2026-05)",
+  "maio linha 53: data 2025-05-18 fora do mês da aba (usado 2026-05)",
+  "maio linha 54: data 2025-05-18 fora do mês da aba (usado 2026-05)",
+  "maio linha 55: data 2025-05-18 fora do mês da aba (usado 2026-05)",
+  "maio linha 56: data 2025-05-19 fora do mês da aba (usado 2026-05)",
+  "maio linha 57: data 2025-05-19 fora do mês da aba (usado 2026-05)",
+  "maio linha 58: data 2025-05-19 fora do mês da aba (usado 2026-05)",
+  "maio linha 59: data 2025-05-20 fora do mês da aba (usado 2026-05)",
+  "maio linha 60: data 2025-05-20 fora do mês da aba (usado 2026-05)",
+  "maio linha 61: data 2025-05-20 fora do mês da aba (usado 2026-05)",
+  "maio linha 62: data 2025-05-21 fora do mês da aba (usado 2026-05)",
+  "maio linha 63: data 2025-05-21 fora do mês da aba (usado 2026-05)",
+  "maio linha 64: data 2025-05-21 fora do mês da aba (usado 2026-05)",
+  "maio linha 65: data 2025-05-22 fora do mês da aba (usado 2026-05)",
+  "maio linha 66: data 2025-05-22 fora do mês da aba (usado 2026-05)",
+  "maio linha 67: data 2025-05-22 fora do mês da aba (usado 2026-05)",
+  "maio linha 68: data 2025-05-23 fora do mês da aba (usado 2026-05)",
+  "maio linha 69: data 2025-05-23 fora do mês da aba (usado 2026-05)",
+  "maio linha 70: data 2025-05-23 fora do mês da aba (usado 2026-05)",
+  "maio linha 71: data 2025-05-24 fora do mês da aba (usado 2026-05)",
+  "maio linha 72: data 2025-05-24 fora do mês da aba (usado 2026-05)",
+  "maio linha 73: data 2025-05-24 fora do mês da aba (usado 2026-05)",
+  "maio linha 74: data 2025-05-25 fora do mês da aba (usado 2026-05)",
+  "maio linha 75: data 2025-05-25 fora do mês da aba (usado 2026-05)",
+  "maio linha 76: data 2025-05-25 fora do mês da aba (usado 2026-05)",
+  "maio linha 77: data 2025-05-26 fora do mês da aba (usado 2026-05)",
+  "maio linha 78: data 2025-05-26 fora do mês da aba (usado 2026-05)",
+  "maio linha 79: data 2025-05-26 fora do mês da aba (usado 2026-05)",
+  "maio linha 80: data 2025-05-27 fora do mês da aba (usado 2026-05)",
+  "maio linha 81: data 2025-05-27 fora do mês da aba (usado 2026-05)",
+  "maio linha 82: data 2025-05-27 fora do mês da aba (usado 2026-05)",
+  "maio linha 83: data 2025-05-28 fora do mês da aba (usado 2026-05)",
+  "maio linha 84: data 2025-05-28 fora do mês da aba (usado 2026-05)",
+  "maio linha 85: data 2025-05-28 fora do mês da aba (usado 2026-05)",
+  "maio linha 86: data 2025-05-29 fora do mês da aba (usado 2026-05)",
+  "maio linha 87: data 2025-05-29 fora do mês da aba (usado 2026-05)",
+  "maio linha 88: data 2025-05-29 fora do mês da aba (usado 2026-05)",
+  "maio linha 89: data 2025-05-30 fora do mês da aba (usado 2026-05)",
+  "maio linha 90: data 2025-05-30 fora do mês da aba (usado 2026-05)",
+  "maio linha 91: data 2025-05-30 fora do mês da aba (usado 2026-05)",
+  "junho linha 50: data 2025-06-17 fora do mês da aba (usado 2026-06)",
+  "agosto linha 94: sem % bimodal",
+  "agosto linha 94: sem vacas/hora",
+  "setembro linha 2: sem % bimodal",
+  "setembro linha 3: sem % bimodal",
+  "setembro linha 4: sem % bimodal",
+  "setembro linha 8: data em texto '03/0903/09'",
+  "setembro linha 10: data em texto '03/09/22026'",
+  "setembro linha 24: sem % bimodal",
+  "setembro linha 35: sem % bimodal",
+  "setembro linha 37: sem % bimodal",
+  "setembro linha 38: sem % bimodal",
+  "setembro linha 40: sem % bimodal",
+  "setembro linha 41: sem % bimodal",
+  "setembro linha 44: sem % bimodal",
+  "setembro linha 56: sem % bimodal",
+  "setembro linha 83: sem % bimodal",
+  "setembro linha 85: sem % bimodal",
+  "setembro linha 87: sem % bimodal",
+  "setembro linha 92: data em texto 'None'",
+  "setembro linha 92: sem equipe",
+  "setembro linha 92: sem % bimodal",
+  "setembro linha 92: sem vacas/hora",
+  "setembro linha 93: data em texto 'None'",
+  "setembro linha 93: sem equipe",
+  "setembro linha 93: sem % bimodal",
+  "setembro linha 93: sem vacas/hora",
+  "setembro linha 94: data em texto 'None'",
+  "setembro linha 94: sem equipe",
+  "setembro linha 94: sem % bimodal",
+  "setembro linha 94: sem vacas/hora",
+  "outubro linha 76: sem % bimodal"
+ ],
+ "linhas": [
+  {
+   "mes": "2026-01",
+   "data": "2026-01-01",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 18.4,
+   "vacas_hora": 330,
+   "volume": 21237
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-01",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 10.299999999999999,
+   "vacas_hora": 289,
+   "volume": 21007
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-01",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 9.9,
+   "vacas_hora": 322,
+   "volume": 20413
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-02",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 12.7,
+   "vacas_hora": 281,
+   "volume": 21892
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-02",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 289,
+   "volume": 19505
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-02",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.000000000000001,
+   "vacas_hora": 308,
+   "volume": 20368
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-03",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 13.8,
+   "vacas_hora": 298,
+   "volume": 21652
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-03",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 11.899999999999999,
+   "vacas_hora": 285,
+   "volume": 20536
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-03",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 11.3,
+   "vacas_hora": 305,
+   "volume": 20226
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-04",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.100000000000001,
+   "vacas_hora": 320,
+   "volume": 21256
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-04",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 9.5,
+   "vacas_hora": 289,
+   "volume": 20682
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-04",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.1,
+   "vacas_hora": 315,
+   "volume": 21151
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-05",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.5,
+   "vacas_hora": 296,
+   "volume": 21539
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-05",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 9.9,
+   "vacas_hora": 309,
+   "volume": 21000
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-05",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.7,
+   "vacas_hora": 313,
+   "volume": 21108
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-06",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.6,
+   "vacas_hora": 298,
+   "volume": 22579
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-06",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.000000000000001,
+   "vacas_hora": 301,
+   "volume": 21459
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-06",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 11.200000000000001,
+   "vacas_hora": 304,
+   "volume": 21842
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-07",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.9,
+   "vacas_hora": 282,
+   "volume": 23655
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-07",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 12.7,
+   "vacas_hora": 315,
+   "volume": 20270
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-07",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.4,
+   "vacas_hora": 292,
+   "volume": 22349
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-08",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 281,
+   "volume": 22453
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-08",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.3999999999999995,
+   "vacas_hora": 217,
+   "volume": 20964
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-08",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 298,
+   "volume": 20976
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-09",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 12.3,
+   "vacas_hora": 311,
+   "volume": 21391
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-09",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.0,
+   "vacas_hora": 291,
+   "volume": 21351
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-09",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.5,
+   "vacas_hora": 324,
+   "volume": 20938
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-10",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.1,
+   "vacas_hora": 296,
+   "volume": 22613
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-10",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 9.700000000000001,
+   "vacas_hora": 299,
+   "volume": 20688
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-10",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.700000000000001,
+   "vacas_hora": 303,
+   "volume": 21259
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-11",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.8,
+   "vacas_hora": 285,
+   "volume": 22673
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-11",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 11.0,
+   "vacas_hora": 295,
+   "volume": 20745
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-11",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.6,
+   "vacas_hora": 293,
+   "volume": 21623
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-12",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11.4,
+   "vacas_hora": 292,
+   "volume": 22224
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-12",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 290,
+   "volume": 21648
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-12",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 10.6,
+   "vacas_hora": 303,
+   "volume": 21389
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-13",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.6,
+   "vacas_hora": 251,
+   "volume": 23101
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-13",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.5,
+   "vacas_hora": 260,
+   "volume": 21432
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-13",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 299,
+   "volume": 20707
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-14",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.6,
+   "vacas_hora": 294,
+   "volume": 21910
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-14",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.4,
+   "vacas_hora": 296,
+   "volume": 21594
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-14",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.5,
+   "vacas_hora": 285,
+   "volume": 21437
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-15",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 9.1,
+   "vacas_hora": 285,
+   "volume": 21437
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-15",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.0,
+   "vacas_hora": 272,
+   "volume": 21392
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-15",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.9,
+   "vacas_hora": 301,
+   "volume": 20922
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-16",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.7,
+   "vacas_hora": 265,
+   "volume": 22196
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-16",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 11.0,
+   "vacas_hora": 263,
+   "volume": 21356
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-16",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.7,
+   "vacas_hora": 301,
+   "volume": 21454
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-17",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 11.200000000000001,
+   "vacas_hora": 300,
+   "volume": 21915
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-17",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.0,
+   "vacas_hora": 314,
+   "volume": 21718
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-17",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 10.2,
+   "vacas_hora": 305,
+   "volume": 21968
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-18",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 11.200000000000001,
+   "vacas_hora": 291,
+   "volume": 22082
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-18",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.6,
+   "vacas_hora": 300,
+   "volume": 20723
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-18",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 11.600000000000001,
+   "vacas_hora": 298,
+   "volume": 20917
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-19",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.8,
+   "vacas_hora": 285,
+   "volume": 21992
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-19",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.9,
+   "vacas_hora": 279,
+   "volume": 21107
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-19",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 11.600000000000001,
+   "vacas_hora": 298,
+   "volume": 20885
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-20",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11.4,
+   "vacas_hora": 286,
+   "volume": 22250
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-20",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.9,
+   "vacas_hora": 303,
+   "volume": 19802
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-20",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.0,
+   "vacas_hora": 302,
+   "volume": 21315
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-21",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.4,
+   "vacas_hora": 247,
+   "volume": 23281
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-21",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 312,
+   "volume": 20034
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-21",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 9.2,
+   "vacas_hora": 308,
+   "volume": 21977
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-22",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 12.3,
+   "vacas_hora": 301,
+   "volume": 22449
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-22",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.4,
+   "vacas_hora": 293,
+   "volume": 21844
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-22",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.200000000000001,
+   "vacas_hora": 297,
+   "volume": 21897
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-23",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 12.0,
+   "vacas_hora": 283,
+   "volume": 23062
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-23",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 9.9,
+   "vacas_hora": 308,
+   "volume": 21166
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-23",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 11.899999999999999,
+   "vacas_hora": 300,
+   "volume": 22040
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-24",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.6,
+   "vacas_hora": 285,
+   "volume": 23113
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-24",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 9.5,
+   "vacas_hora": 313,
+   "volume": 21010
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-24",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 10.2,
+   "vacas_hora": 309,
+   "volume": 22297
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-25",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.299999999999999,
+   "vacas_hora": 296,
+   "volume": 22897
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-25",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.0,
+   "vacas_hora": 300,
+   "volume": 21964
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-25",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.3,
+   "vacas_hora": 301,
+   "volume": 22101
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-26",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 11.0,
+   "vacas_hora": 293,
+   "volume": 22616
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-26",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.199999999999999,
+   "vacas_hora": 283,
+   "volume": 21863
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-26",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.3,
+   "vacas_hora": 284,
+   "volume": 21478
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-27",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.1,
+   "vacas_hora": 290,
+   "volume": 22594
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-27",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.9,
+   "vacas_hora": 209,
+   "volume": 21029
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-27",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.8,
+   "vacas_hora": 289,
+   "volume": 21683
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-28",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.4,
+   "vacas_hora": 212,
+   "volume": 18882
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-28",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 11.700000000000001,
+   "vacas_hora": 299,
+   "volume": 19907
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-28",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.299999999999999,
+   "vacas_hora": 300,
+   "volume": 21353
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-29",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.4,
+   "vacas_hora": 280,
+   "volume": 21826
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-29",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.5,
+   "vacas_hora": 194,
+   "volume": 19916
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-29",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 11.600000000000001,
+   "vacas_hora": 290,
+   "volume": 21316
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-30",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 298,
+   "volume": 21634
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-30",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.9,
+   "vacas_hora": 297,
+   "volume": 20528
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-30",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 13.900000000000002,
+   "vacas_hora": 300,
+   "volume": 20538
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-31",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 12.8,
+   "vacas_hora": 291,
+   "volume": 21667
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-31",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 9.0,
+   "vacas_hora": 284,
+   "volume": 20882
+  },
+  {
+   "mes": "2026-01",
+   "data": "2026-01-31",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 14.6,
+   "vacas_hora": 278,
+   "volume": 20331
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-01",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 13.600000000000001,
+   "vacas_hora": 307,
+   "volume": 21720
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-01",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 11.3,
+   "vacas_hora": 308,
+   "volume": 20833
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-01",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 10.100000000000001,
+   "vacas_hora": 300,
+   "volume": 21642
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-02",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 12.0,
+   "vacas_hora": 312,
+   "volume": 21455
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-02",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 12.2,
+   "vacas_hora": 306,
+   "volume": 20941
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-02",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 10.100000000000001,
+   "vacas_hora": 286,
+   "volume": 21557
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-03",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 19.1,
+   "vacas_hora": 288,
+   "volume": 21304
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-03",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 10.2,
+   "vacas_hora": 283,
+   "volume": 19051
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-03",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.9,
+   "vacas_hora": 280,
+   "volume": 20000
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-04",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.9,
+   "vacas_hora": 280,
+   "volume": 20000
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-04",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 9.1,
+   "vacas_hora": 253,
+   "volume": 21242
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-04",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 15.5,
+   "vacas_hora": 319,
+   "volume": 19118
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-05",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 11.4,
+   "vacas_hora": 287,
+   "volume": 22113
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-05",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.9,
+   "vacas_hora": 312,
+   "volume": 20453
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-05",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.2,
+   "vacas_hora": 307,
+   "volume": 21525
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-06",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 12.7,
+   "vacas_hora": 296,
+   "volume": 21543
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-06",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.4,
+   "vacas_hora": 290,
+   "volume": 21312
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-06",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.7,
+   "vacas_hora": 299,
+   "volume": 19808
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-07",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.7,
+   "vacas_hora": 285,
+   "volume": 21566
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-07",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.4,
+   "vacas_hora": 278,
+   "volume": 20399
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-07",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 10.8,
+   "vacas_hora": 295,
+   "volume": 20900
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-08",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 12.9,
+   "vacas_hora": 307,
+   "volume": 20769
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-08",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 298,
+   "volume": 20256
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-08",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 11.3,
+   "vacas_hora": 294,
+   "volume": 20158
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-09",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 282,
+   "volume": 22342
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-09",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.7,
+   "vacas_hora": 286,
+   "volume": 19910
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-09",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 10.4,
+   "vacas_hora": 309,
+   "volume": 19877
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-10",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 12.8,
+   "vacas_hora": 296,
+   "volume": 21235
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-10",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.1,
+   "vacas_hora": 283,
+   "volume": 20787
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-10",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 9.8,
+   "vacas_hora": 280,
+   "volume": 20695
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-11",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.4,
+   "vacas_hora": 280,
+   "volume": 20695
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-11",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.9,
+   "vacas_hora": 298,
+   "volume": 20338
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-11",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 12.0,
+   "vacas_hora": 289,
+   "volume": 19658
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-12",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 12.9,
+   "vacas_hora": 269,
+   "volume": 22329
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-12",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.200000000000001,
+   "vacas_hora": 296,
+   "volume": 19792
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-12",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 9.9,
+   "vacas_hora": 291,
+   "volume": 20479
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-13",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 13.900000000000002,
+   "vacas_hora": 287,
+   "volume": 21077
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-13",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.7,
+   "vacas_hora": 297,
+   "volume": 20144
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-13",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 9.5,
+   "vacas_hora": 292,
+   "volume": 20063
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-14",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11.3,
+   "vacas_hora": 272,
+   "volume": 20356
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-14",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 11.0,
+   "vacas_hora": 288,
+   "volume": 19220
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-14",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 12.0,
+   "vacas_hora": 291,
+   "volume": 21347
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-15",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 12.0,
+   "vacas_hora": 301,
+   "volume": 19528
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-15",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.9,
+   "vacas_hora": 278,
+   "volume": 21024
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-15",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 10.100000000000001,
+   "vacas_hora": 301,
+   "volume": 21087
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-16",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 12.1,
+   "vacas_hora": 283,
+   "volume": 21724
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-16",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.0,
+   "vacas_hora": 277,
+   "volume": 21258
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-16",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.0,
+   "vacas_hora": 298,
+   "volume": 20700
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-17",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 308,
+   "volume": 20926
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-17",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.3,
+   "vacas_hora": 282,
+   "volume": 20739
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-17",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.3,
+   "vacas_hora": 278,
+   "volume": 20625
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-18",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 11.700000000000001,
+   "vacas_hora": 297,
+   "volume": 21039
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-18",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 10.0,
+   "vacas_hora": 299,
+   "volume": 20072
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-18",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 291,
+   "volume": 21148
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-19",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.7,
+   "vacas_hora": 301,
+   "volume": 20034
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-19",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.2,
+   "vacas_hora": 283,
+   "volume": 20650
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-19",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 11.4,
+   "vacas_hora": 289,
+   "volume": 18902
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-20",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.200000000000001,
+   "vacas_hora": 282,
+   "volume": 19787
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-20",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 10.4,
+   "vacas_hora": 294,
+   "volume": 18537
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-20",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.6,
+   "vacas_hora": 309,
+   "volume": 19828
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-21",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.9,
+   "vacas_hora": 301,
+   "volume": 20942
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-21",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.1,
+   "vacas_hora": 290,
+   "volume": 18555
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-21",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.199999999999999,
+   "vacas_hora": 290,
+   "volume": 18555
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-22",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 293,
+   "volume": 21356
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-22",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 9.5,
+   "vacas_hora": 321,
+   "volume": 20336
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-22",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.800000000000001,
+   "vacas_hora": 269,
+   "volume": 22371
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-23",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 13.8,
+   "vacas_hora": 298,
+   "volume": 20621
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-23",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.4,
+   "vacas_hora": 287,
+   "volume": 20097
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-23",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 10.299999999999999,
+   "vacas_hora": 287,
+   "volume": 19956
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-24",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.3,
+   "vacas_hora": 282,
+   "volume": 21308
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-24",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.8,
+   "vacas_hora": 275,
+   "volume": 20413
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-24",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.1,
+   "vacas_hora": 294,
+   "volume": 20258
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-25",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.4,
+   "vacas_hora": 290,
+   "volume": 21064
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-25",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.3999999999999995,
+   "vacas_hora": 289,
+   "volume": 20389
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-25",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.9,
+   "vacas_hora": 287,
+   "volume": 19571
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-26",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.9,
+   "vacas_hora": 286,
+   "volume": 20976
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-26",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.1,
+   "vacas_hora": 295,
+   "volume": 19475
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-26",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.4,
+   "vacas_hora": 297,
+   "volume": 19711
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-27",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.7,
+   "vacas_hora": 301,
+   "volume": 20812
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-27",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.7,
+   "vacas_hora": 294,
+   "volume": 19272
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-27",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 301,
+   "volume": 20403
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-28",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.6,
+   "vacas_hora": 297,
+   "volume": 21139
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-28",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.7,
+   "vacas_hora": 321,
+   "volume": 20211
+  },
+  {
+   "mes": "2026-02",
+   "data": "2026-02-28",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.6000000000000005,
+   "vacas_hora": 320,
+   "volume": 20352
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-01",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.9,
+   "vacas_hora": 295,
+   "volume": 22516
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-01",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.3999999999999995,
+   "vacas_hora": 306,
+   "volume": 20518
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-01",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.7,
+   "vacas_hora": 300,
+   "volume": 21322
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-02",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.1,
+   "vacas_hora": 291,
+   "volume": 21838
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-02",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.3,
+   "vacas_hora": 286,
+   "volume": 21714
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-02",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 297,
+   "volume": 21514
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-03",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 301,
+   "volume": 21426
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-03",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 3.9,
+   "vacas_hora": 284,
+   "volume": 21804
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-03",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 10.6,
+   "vacas_hora": 298,
+   "volume": 20312
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-04",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.800000000000001,
+   "vacas_hora": 259,
+   "volume": 22683
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-04",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.7,
+   "vacas_hora": 308,
+   "volume": 19365
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-04",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.0,
+   "vacas_hora": 290,
+   "volume": 21486
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-05",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 290,
+   "volume": 24186
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-05",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.1,
+   "vacas_hora": 295,
+   "volume": 21202
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-05",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.199999999999999,
+   "vacas_hora": 290,
+   "volume": 20855
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-06",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.3,
+   "vacas_hora": 323,
+   "volume": 20981
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-06",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.5,
+   "vacas_hora": 294,
+   "volume": 21564
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-06",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.2,
+   "vacas_hora": 304,
+   "volume": 21636
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-07",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.9,
+   "vacas_hora": 308,
+   "volume": 21239
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-07",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.7,
+   "vacas_hora": 295,
+   "volume": 22006
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-07",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.7,
+   "vacas_hora": 290,
+   "volume": 21415
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-08",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.6,
+   "vacas_hora": 290,
+   "volume": 21415
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-08",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.6000000000000005,
+   "vacas_hora": 281,
+   "volume": 19667
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-08",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.5,
+   "vacas_hora": 295,
+   "volume": 20510
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-09",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.6,
+   "vacas_hora": 295,
+   "volume": 20722
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-09",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.2,
+   "vacas_hora": 297,
+   "volume": 19728
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-09",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.5,
+   "vacas_hora": 281,
+   "volume": 20136
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-10",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.100000000000001,
+   "vacas_hora": 300,
+   "volume": 21005
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-10",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.3,
+   "vacas_hora": 316,
+   "volume": 19804
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-10",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.199999999999999,
+   "vacas_hora": 290,
+   "volume": 21652
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-11",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6.9,
+   "vacas_hora": 290,
+   "volume": 21652
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-11",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.4,
+   "vacas_hora": 289,
+   "volume": 20570
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-11",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.9,
+   "vacas_hora": 300,
+   "volume": 19502
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-12",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.5,
+   "vacas_hora": 288,
+   "volume": 22169
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-12",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 3.6999999999999997,
+   "vacas_hora": 263,
+   "volume": 20676
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-12",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.2,
+   "vacas_hora": 284,
+   "volume": 21343
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-13",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 290,
+   "volume": 22583
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-13",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 290,
+   "volume": 21334
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-13",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.0,
+   "vacas_hora": 295,
+   "volume": 21581
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-14",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.3,
+   "vacas_hora": 298,
+   "volume": 21766
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-14",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.6,
+   "vacas_hora": 288,
+   "volume": 20903
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-14",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.5,
+   "vacas_hora": 290,
+   "volume": 19847
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-15",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 290,
+   "volume": 19847
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-15",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6.0,
+   "vacas_hora": 290,
+   "volume": 21249
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-15",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.0,
+   "vacas_hora": 290,
+   "volume": 21659
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-16",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.3,
+   "vacas_hora": 290,
+   "volume": 19516
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-16",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.9,
+   "vacas_hora": 290,
+   "volume": 23753
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-16",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.9,
+   "vacas_hora": 300,
+   "volume": 20810
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-17",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.000000000000001,
+   "vacas_hora": 304,
+   "volume": 21031
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-17",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.200000000000001,
+   "vacas_hora": 292,
+   "volume": 20395
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-17",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.5,
+   "vacas_hora": 283,
+   "volume": 20113
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-18",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.0,
+   "vacas_hora": 291,
+   "volume": 20533
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-18",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.6,
+   "vacas_hora": 304,
+   "volume": 20405
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-18",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.6,
+   "vacas_hora": 299,
+   "volume": 20187
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-19",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.1,
+   "vacas_hora": 300,
+   "volume": 20516
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-19",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.3,
+   "vacas_hora": 280,
+   "volume": 18942
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-19",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.3999999999999995,
+   "vacas_hora": 266,
+   "volume": 20079
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-20",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.0,
+   "vacas_hora": 290,
+   "volume": 17029
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-20",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.7,
+   "vacas_hora": 284,
+   "volume": 19129
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-20",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.1,
+   "vacas_hora": 295,
+   "volume": 20612
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-21",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.0,
+   "vacas_hora": 301,
+   "volume": 20533
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-21",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.8,
+   "vacas_hora": 296,
+   "volume": 19604
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-21",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 4.6,
+   "vacas_hora": 299,
+   "volume": 21669
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-22",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.5,
+   "vacas_hora": 293,
+   "volume": 21416
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-22",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.7,
+   "vacas_hora": 300,
+   "volume": 19983
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-22",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.7,
+   "vacas_hora": 315,
+   "volume": 20575
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-23",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6.4,
+   "vacas_hora": 297,
+   "volume": 21864
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-23",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.7,
+   "vacas_hora": 285,
+   "volume": 20850
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-23",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.1,
+   "vacas_hora": 294,
+   "volume": 19234
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-24",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.7,
+   "vacas_hora": 289,
+   "volume": 21322
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-24",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 307,
+   "volume": 20729
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-24",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.8,
+   "vacas_hora": 290,
+   "volume": 21147
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-25",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.000000000000001,
+   "vacas_hora": 290,
+   "volume": 21147
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-25",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 285,
+   "volume": 19812
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-25",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.6,
+   "vacas_hora": 280,
+   "volume": 19741
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-26",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.000000000000001,
+   "vacas_hora": 294,
+   "volume": 21609
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-26",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.2,
+   "vacas_hora": 308,
+   "volume": 20527
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-26",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.5,
+   "vacas_hora": 299,
+   "volume": 20960
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-27",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.9,
+   "vacas_hora": 304,
+   "volume": 20755
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-27",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 3.3000000000000003,
+   "vacas_hora": 293,
+   "volume": 21197
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-27",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.2,
+   "vacas_hora": 283,
+   "volume": 20922
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-28",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 283,
+   "volume": 20922
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-28",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.3999999999999995,
+   "vacas_hora": 296,
+   "volume": 20399
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-28",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.6,
+   "vacas_hora": 311,
+   "volume": 20682
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-29",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.9,
+   "vacas_hora": 280,
+   "volume": 20643
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-29",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 2.7,
+   "vacas_hora": 280,
+   "volume": 20643
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-29",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.2,
+   "vacas_hora": 311,
+   "volume": 19909
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-30",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.2,
+   "vacas_hora": 300,
+   "volume": 21022
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-30",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.0,
+   "vacas_hora": 302,
+   "volume": 20313
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-30",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.1000000000000005,
+   "vacas_hora": 291,
+   "volume": 20962
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-31",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 4.8,
+   "vacas_hora": 285,
+   "volume": 21042
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-31",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.5,
+   "vacas_hora": 287,
+   "volume": 20283
+  },
+  {
+   "mes": "2026-03",
+   "data": "2026-03-31",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.3999999999999995,
+   "vacas_hora": 285,
+   "volume": 21757
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-01",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.199999999999999,
+   "vacas_hora": 282,
+   "volume": 21458
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-01",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.5,
+   "vacas_hora": 295,
+   "volume": 20858
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-01",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.2,
+   "vacas_hora": 282,
+   "volume": 20774
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-02",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6.0,
+   "vacas_hora": 294,
+   "volume": 21822
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-02",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.8,
+   "vacas_hora": 288,
+   "volume": 20951
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-02",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.6,
+   "vacas_hora": 301,
+   "volume": 21234
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-03",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.4,
+   "vacas_hora": 300,
+   "volume": 22103
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-03",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.0,
+   "vacas_hora": 319,
+   "volume": 20332
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-03",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 286,
+   "volume": 21149
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-04",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 4.7,
+   "vacas_hora": 277,
+   "volume": 21359
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-04",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.0,
+   "vacas_hora": 307,
+   "volume": 20345
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-04",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.8,
+   "vacas_hora": 274,
+   "volume": 21465
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-05",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.8999999999999995,
+   "vacas_hora": 301,
+   "volume": 20861
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-05",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.2,
+   "vacas_hora": 306,
+   "volume": 20597
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-05",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.3,
+   "vacas_hora": 287,
+   "volume": 21938
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-06",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 310,
+   "volume": 20732
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-06",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 3.4000000000000004,
+   "vacas_hora": 278,
+   "volume": 21692
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-06",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.8,
+   "vacas_hora": 296,
+   "volume": 20781
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-07",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 300,
+   "volume": 21578
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-07",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 288,
+   "volume": 19905
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-07",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 280,
+   "volume": 19582
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-08",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.5,
+   "vacas_hora": 294,
+   "volume": 21137
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-08",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.800000000000001,
+   "vacas_hora": 307,
+   "volume": 19927
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-08",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.3999999999999995,
+   "vacas_hora": 281,
+   "volume": 20408
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-09",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.0,
+   "vacas_hora": 279,
+   "volume": 20104
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-09",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.7,
+   "vacas_hora": 290,
+   "volume": 18912
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-09",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 3.8,
+   "vacas_hora": 290,
+   "volume": 18912
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-10",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.5,
+   "vacas_hora": 304,
+   "volume": 20366
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-10",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.1,
+   "vacas_hora": 336,
+   "volume": 18914
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-10",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 4.1000000000000005,
+   "vacas_hora": 306,
+   "volume": 21351
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-11",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.5,
+   "vacas_hora": 316,
+   "volume": 21384
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-11",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 337,
+   "volume": 20283
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-11",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 4.1000000000000005,
+   "vacas_hora": 291,
+   "volume": 22641
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-12",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.3999999999999995,
+   "vacas_hora": 298,
+   "volume": 22142
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-12",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.7,
+   "vacas_hora": 314,
+   "volume": 20868
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-12",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.3999999999999995,
+   "vacas_hora": 316,
+   "volume": 21865
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-13",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.8999999999999995,
+   "vacas_hora": 283,
+   "volume": 23495
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-13",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.9,
+   "vacas_hora": 290,
+   "volume": 21495
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-13",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.9,
+   "vacas_hora": 308,
+   "volume": 21710
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-14",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.7,
+   "vacas_hora": 298,
+   "volume": 21164
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-14",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 3.9,
+   "vacas_hora": 290,
+   "volume": 21598
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-14",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.5,
+   "vacas_hora": 290,
+   "volume": 20045
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-15",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.1,
+   "vacas_hora": 256,
+   "volume": 22291
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-15",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 288,
+   "volume": 19902
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-15",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.7,
+   "vacas_hora": 301,
+   "volume": 21921
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-16",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.1,
+   "vacas_hora": 309,
+   "volume": 21932
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-16",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 3.1,
+   "vacas_hora": 287,
+   "volume": 22345
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-16",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.2,
+   "vacas_hora": 290,
+   "volume": 22515
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-17",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 4.9,
+   "vacas_hora": 290,
+   "volume": 22515
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-17",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.7,
+   "vacas_hora": 282,
+   "volume": 20570
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-17",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.1,
+   "vacas_hora": 279,
+   "volume": 20898
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-18",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.6000000000000005,
+   "vacas_hora": 312,
+   "volume": 21412
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-18",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.6,
+   "vacas_hora": 292,
+   "volume": 21763
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-18",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.0,
+   "vacas_hora": 300,
+   "volume": 21434
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-19",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.7,
+   "vacas_hora": 317,
+   "volume": 20872
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-19",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 3.0,
+   "vacas_hora": 309,
+   "volume": 21175
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-19",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 4.7,
+   "vacas_hora": 284,
+   "volume": 21696
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-20",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.1,
+   "vacas_hora": 281,
+   "volume": 21398
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-20",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.7,
+   "vacas_hora": 302,
+   "volume": 20713
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-20",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.5,
+   "vacas_hora": 312,
+   "volume": 20588
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-21",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6.800000000000001,
+   "vacas_hora": 290,
+   "volume": 22460
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-21",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 291,
+   "volume": 21197
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-21",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.0,
+   "vacas_hora": 316,
+   "volume": 21285
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-22",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.7,
+   "vacas_hora": 277,
+   "volume": 22742
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-22",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.0,
+   "vacas_hora": 300,
+   "volume": 21277
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-22",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 316,
+   "volume": 20389
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-23",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6.5,
+   "vacas_hora": 279,
+   "volume": 22201
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-23",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.2,
+   "vacas_hora": 278,
+   "volume": 18883
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-23",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.3,
+   "vacas_hora": 317,
+   "volume": 21055
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-24",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.3,
+   "vacas_hora": 298,
+   "volume": 22480
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-24",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 294,
+   "volume": 21497
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-24",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.8,
+   "vacas_hora": 300,
+   "volume": 20572
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-25",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 287,
+   "volume": 22168
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-25",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 3.6999999999999997,
+   "vacas_hora": 296,
+   "volume": 20884
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-25",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 3.9,
+   "vacas_hora": 300,
+   "volume": 20964
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-26",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.4,
+   "vacas_hora": 254,
+   "volume": 21617
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-26",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 3.5999999999999996,
+   "vacas_hora": 296,
+   "volume": 20664
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-26",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.7,
+   "vacas_hora": 306,
+   "volume": 20638
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-27",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 298,
+   "volume": 21541
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-27",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 2.1999999999999997,
+   "vacas_hora": 280,
+   "volume": 22161
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-27",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.3,
+   "vacas_hora": 279,
+   "volume": 20686
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-28",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.800000000000001,
+   "vacas_hora": 283,
+   "volume": 20851
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-28",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.0,
+   "vacas_hora": 269,
+   "volume": 20584
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-28",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 3.6999999999999997,
+   "vacas_hora": 261,
+   "volume": 22565
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-29",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.0,
+   "vacas_hora": 214,
+   "volume": 19495
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-29",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 3.5000000000000004,
+   "vacas_hora": 268,
+   "volume": 20296
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-29",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.9,
+   "vacas_hora": 291,
+   "volume": 20228
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-30",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.9,
+   "vacas_hora": 295,
+   "volume": 21918
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-30",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 3.3000000000000003,
+   "vacas_hora": 266,
+   "volume": 20900
+  },
+  {
+   "mes": "2026-04",
+   "data": "2026-04-30",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 4.9,
+   "vacas_hora": 293,
+   "volume": 20242
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-01",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11.1,
+   "vacas_hora": 268,
+   "volume": 21737
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-01",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.5,
+   "vacas_hora": 280,
+   "volume": 20747
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-01",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 14.6,
+   "vacas_hora": 315,
+   "volume": 19858
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-02",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.3,
+   "vacas_hora": 306,
+   "volume": 21937
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-02",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.2,
+   "vacas_hora": 281,
+   "volume": 21713
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-02",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 13.0,
+   "vacas_hora": 310,
+   "volume": 20342
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-03",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 11.5,
+   "vacas_hora": 293,
+   "volume": 21530
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-03",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.6,
+   "vacas_hora": 309,
+   "volume": 20223
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-03",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 291,
+   "volume": 21350
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-04",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.100000000000001,
+   "vacas_hora": 294,
+   "volume": 20997
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-04",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.3,
+   "vacas_hora": 296,
+   "volume": 20113
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-04",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 11.799999999999999,
+   "vacas_hora": 296,
+   "volume": 20681
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-05",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 11.4,
+   "vacas_hora": 290,
+   "volume": 20974
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-05",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 281,
+   "volume": 21339
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-05",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 12.2,
+   "vacas_hora": 289,
+   "volume": 20311
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-06",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.9,
+   "vacas_hora": 302,
+   "volume": 21657
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-06",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.5,
+   "vacas_hora": 272,
+   "volume": 20665
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-06",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.8,
+   "vacas_hora": 306,
+   "volume": 21240
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-07",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 282,
+   "volume": 22674
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-07",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.7,
+   "vacas_hora": 287,
+   "volume": 20536
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-07",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.299999999999999,
+   "vacas_hora": 308,
+   "volume": 20013
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-08",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 271,
+   "volume": 22777
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-08",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.3,
+   "vacas_hora": 262,
+   "volume": 22811
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-08",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 11.899999999999999,
+   "vacas_hora": 304,
+   "volume": 19992
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-09",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11.899999999999999,
+   "vacas_hora": 283,
+   "volume": 21912
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-09",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.1,
+   "vacas_hora": 281,
+   "volume": 21923
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-09",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 10.8,
+   "vacas_hora": 309,
+   "volume": 20489
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-10",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 269,
+   "volume": 22761
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-10",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 9.3,
+   "vacas_hora": 287,
+   "volume": 21054
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-10",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 10.100000000000001,
+   "vacas_hora": 285,
+   "volume": 21851
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-11",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 13.600000000000001,
+   "vacas_hora": 287,
+   "volume": 21978
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-11",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 285,
+   "volume": 21419
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-11",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.5,
+   "vacas_hora": 299,
+   "volume": 21646
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-12",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.800000000000001,
+   "vacas_hora": 250,
+   "volume": 23112
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-12",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.9,
+   "vacas_hora": 295,
+   "volume": 20489
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-12",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 9.8,
+   "vacas_hora": 293,
+   "volume": 20624
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-13",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 5.5,
+   "vacas_hora": 231,
+   "volume": 25043
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-13",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 13.5,
+   "vacas_hora": 216,
+   "volume": 19117
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-13",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.6,
+   "vacas_hora": 296,
+   "volume": 21056
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-14",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 285,
+   "volume": 22140
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-14",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.000000000000001,
+   "vacas_hora": 292,
+   "volume": 21188
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-14",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 277,
+   "volume": 22179
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-15",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 11.799999999999999,
+   "vacas_hora": 281,
+   "volume": 21739
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-15",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.0,
+   "vacas_hora": 278,
+   "volume": 21725
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-15",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.7,
+   "vacas_hora": 267,
+   "volume": 21656
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-16",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 12.1,
+   "vacas_hora": 280,
+   "volume": 20825
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-16",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.1,
+   "vacas_hora": 293,
+   "volume": 21691
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-16",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.6,
+   "vacas_hora": 290,
+   "volume": 21990
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-17",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 285,
+   "volume": 22205
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-17",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 293,
+   "volume": 22477
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-17",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 285,
+   "volume": 19777
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-18",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 285,
+   "volume": 19977
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-18",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 11.700000000000001,
+   "vacas_hora": 285,
+   "volume": 19777
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-18",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 11.5,
+   "vacas_hora": 279,
+   "volume": 21036
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-19",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.9,
+   "vacas_hora": 280,
+   "volume": 22054
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-19",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.3,
+   "vacas_hora": 292,
+   "volume": 20645
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-19",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.8,
+   "vacas_hora": 298,
+   "volume": 21955
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-20",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 12.7,
+   "vacas_hora": 297,
+   "volume": 21920
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-20",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 10.0,
+   "vacas_hora": 356,
+   "volume": 20058
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-20",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.6,
+   "vacas_hora": 315,
+   "volume": 24805
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-21",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 313,
+   "volume": 21072
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-21",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.2,
+   "vacas_hora": 291,
+   "volume": 22266
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-21",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 11.700000000000001,
+   "vacas_hora": 313,
+   "volume": 22231
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-22",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 13.4,
+   "vacas_hora": 304,
+   "volume": 22630
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-22",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 9.3,
+   "vacas_hora": 288,
+   "volume": 22745
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-22",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 293,
+   "volume": 22240
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-23",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 11.600000000000001,
+   "vacas_hora": 286,
+   "volume": 21651
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-23",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.200000000000001,
+   "vacas_hora": 291,
+   "volume": 21573
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-23",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.8,
+   "vacas_hora": 305,
+   "volume": 21394
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-24",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.7,
+   "vacas_hora": 293,
+   "volume": 22102
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-24",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 10.299999999999999,
+   "vacas_hora": 280,
+   "volume": 21887
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-24",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 13.100000000000001,
+   "vacas_hora": 299,
+   "volume": 20281
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-25",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 14.000000000000002,
+   "vacas_hora": 320,
+   "volume": 21051
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-25",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 18.4,
+   "vacas_hora": 326,
+   "volume": 20415
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-25",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.3,
+   "vacas_hora": 288,
+   "volume": 23120
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-26",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 11.4,
+   "vacas_hora": 288,
+   "volume": 21401
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-26",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 281,
+   "volume": 20766
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-26",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 13.200000000000001,
+   "vacas_hora": 300,
+   "volume": 21225
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-27",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 12.4,
+   "vacas_hora": 308,
+   "volume": 21418
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-27",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 283,
+   "volume": 21306
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-27",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 303,
+   "volume": 21018
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-28",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.100000000000001,
+   "vacas_hora": 302,
+   "volume": 21840
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-28",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 13.700000000000001,
+   "vacas_hora": 293,
+   "volume": 20092
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-28",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.3,
+   "vacas_hora": 305,
+   "volume": 21442
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-29",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 11.899999999999999,
+   "vacas_hora": 293,
+   "volume": 22079
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-29",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 10.7,
+   "vacas_hora": 290,
+   "volume": 21375
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-29",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 302,
+   "volume": 20875
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-30",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.6,
+   "vacas_hora": 308,
+   "volume": 21790
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-30",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 11.3,
+   "vacas_hora": 294,
+   "volume": 20740
+  },
+  {
+   "mes": "2026-05",
+   "data": "2025-05-30",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 10.6,
+   "vacas_hora": 312,
+   "volume": 20365
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-01",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.9,
+   "vacas_hora": 290,
+   "volume": 24390
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-01",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.3,
+   "vacas_hora": 280,
+   "volume": 23927
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-01",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.1,
+   "vacas_hora": 307,
+   "volume": 22208
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-02",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.4,
+   "vacas_hora": 291,
+   "volume": 24006
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-02",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.8,
+   "vacas_hora": 255,
+   "volume": 23705
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-02",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.1,
+   "vacas_hora": 302,
+   "volume": 22615
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-03",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 288,
+   "volume": 23921
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-03",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.9,
+   "vacas_hora": 288,
+   "volume": 23352
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-03",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.6,
+   "vacas_hora": 291,
+   "volume": 22452
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-04",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 288,
+   "volume": 24255
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-04",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.2,
+   "vacas_hora": 276,
+   "volume": 23912
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-04",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 298,
+   "volume": 22772
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-05",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.1,
+   "vacas_hora": 303,
+   "volume": 23763
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-05",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.8,
+   "vacas_hora": 286,
+   "volume": 24078
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-05",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.7,
+   "vacas_hora": 258,
+   "volume": 24940
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-06",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 289,
+   "volume": 23000
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-06",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.1,
+   "vacas_hora": 281,
+   "volume": 23059
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-06",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.5,
+   "vacas_hora": 271,
+   "volume": 23090
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-07",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.5,
+   "vacas_hora": 296,
+   "volume": 23786
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-07",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.4,
+   "vacas_hora": 293,
+   "volume": 22004
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-07",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.7,
+   "vacas_hora": 290,
+   "volume": 22699
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-08",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.1,
+   "vacas_hora": 284,
+   "volume": 23783
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-08",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.2,
+   "vacas_hora": 291,
+   "volume": 22016
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-08",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.2,
+   "vacas_hora": 307,
+   "volume": 21571
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-09",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.800000000000001,
+   "vacas_hora": 305,
+   "volume": 24092
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-09",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 9.6,
+   "vacas_hora": 320,
+   "volume": 21075
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-09",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.3999999999999995,
+   "vacas_hora": 324,
+   "volume": 23128
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-10",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.1,
+   "vacas_hora": 307,
+   "volume": 23867
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-10",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 329,
+   "volume": 21943
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-10",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 302,
+   "volume": 23452
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-11",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.2,
+   "vacas_hora": 328,
+   "volume": 22361
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-11",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.199999999999999,
+   "vacas_hora": 317,
+   "volume": 21789
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-11",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.4,
+   "vacas_hora": 318,
+   "volume": 22170
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-12",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.1,
+   "vacas_hora": 318,
+   "volume": 23551
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-12",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.9,
+   "vacas_hora": 300,
+   "volume": 21484
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-12",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.5,
+   "vacas_hora": 316,
+   "volume": 22476
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-13",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.299999999999999,
+   "vacas_hora": 316,
+   "volume": 24290
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-13",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.1,
+   "vacas_hora": 300,
+   "volume": 20457
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-13",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.3,
+   "vacas_hora": 311,
+   "volume": 21827
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-14",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10.6,
+   "vacas_hora": 311,
+   "volume": 22650
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-14",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 10.0,
+   "vacas_hora": 297,
+   "volume": 22933
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-14",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.9,
+   "vacas_hora": 303,
+   "volume": 22077
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-15",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6.6000000000000005,
+   "vacas_hora": 301,
+   "volume": 23466
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-15",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.5,
+   "vacas_hora": 312,
+   "volume": 22934
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-15",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.1,
+   "vacas_hora": 316,
+   "volume": 22485
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-16",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.2,
+   "vacas_hora": 322,
+   "volume": 24059
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-16",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.800000000000001,
+   "vacas_hora": 335,
+   "volume": 23731
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-16",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.8,
+   "vacas_hora": 313,
+   "volume": 23967
+  },
+  {
+   "mes": "2026-06",
+   "data": "2025-06-17",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.7,
+   "vacas_hora": 303,
+   "volume": 24175
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-17",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.5,
+   "vacas_hora": 333,
+   "volume": 22919
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-17",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 309,
+   "volume": 23927
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-18",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.0,
+   "vacas_hora": 299,
+   "volume": 24253
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-18",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.4,
+   "vacas_hora": 287,
+   "volume": 22407
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-18",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.1,
+   "vacas_hora": 311,
+   "volume": 22813
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-19",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.0,
+   "vacas_hora": 319,
+   "volume": 23017
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-19",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.0,
+   "vacas_hora": 305,
+   "volume": 23114
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-19",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 9.2,
+   "vacas_hora": 330,
+   "volume": 21571
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-20",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.2,
+   "vacas_hora": 323,
+   "volume": 23061
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-20",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.799999999999999,
+   "vacas_hora": 292,
+   "volume": 21999
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-20",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.0,
+   "vacas_hora": 326,
+   "volume": 22609
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-21",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.9,
+   "vacas_hora": 303,
+   "volume": 23579
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-21",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.6,
+   "vacas_hora": 319,
+   "volume": 23737
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-21",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.1,
+   "vacas_hora": 256,
+   "volume": 23197
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-22",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.3,
+   "vacas_hora": 314,
+   "volume": 24051
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-22",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.3999999999999995,
+   "vacas_hora": 316,
+   "volume": 23043
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-22",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.8999999999999995,
+   "vacas_hora": 273,
+   "volume": 22583
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-23",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.0,
+   "vacas_hora": 320,
+   "volume": 22783
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-23",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 3.9,
+   "vacas_hora": 307,
+   "volume": 23761
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-23",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.200000000000001,
+   "vacas_hora": 303,
+   "volume": 22004
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-24",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 305,
+   "volume": 24543
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-24",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.7,
+   "vacas_hora": 313,
+   "volume": 22953
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-24",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.000000000000001,
+   "vacas_hora": 322,
+   "volume": 23087
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-25",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.3,
+   "vacas_hora": 321,
+   "volume": 24018
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-25",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.6000000000000005,
+   "vacas_hora": 290,
+   "volume": 23971
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-25",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.3,
+   "vacas_hora": 330,
+   "volume": 22690
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-26",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.800000000000001,
+   "vacas_hora": 323,
+   "volume": 24924
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-26",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.7,
+   "vacas_hora": 316,
+   "volume": 24165
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-26",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.8999999999999995,
+   "vacas_hora": 329,
+   "volume": 23523
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-27",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.0,
+   "vacas_hora": 297,
+   "volume": 25238
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-27",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.6000000000000005,
+   "vacas_hora": 311,
+   "volume": 22649
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-27",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.4,
+   "vacas_hora": 312,
+   "volume": 22481
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-28",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.7,
+   "vacas_hora": 310,
+   "volume": 24018
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-28",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.1000000000000005,
+   "vacas_hora": 306,
+   "volume": 23117
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-28",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 3.8,
+   "vacas_hora": 302,
+   "volume": 23120
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-29",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.66,
+   "vacas_hora": 304,
+   "volume": 22874
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-29",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.0,
+   "vacas_hora": 261,
+   "volume": 22079
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-29",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.0,
+   "vacas_hora": 311,
+   "volume": 22160
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-30",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.6000000000000005,
+   "vacas_hora": 312,
+   "volume": 23226
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-30",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.4,
+   "vacas_hora": 289,
+   "volume": 22517
+  },
+  {
+   "mes": "2026-06",
+   "data": "2026-06-30",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.5,
+   "vacas_hora": 312,
+   "volume": 22637
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-01",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.4,
+   "vacas_hora": 291,
+   "volume": 24266
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-01",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.8,
+   "vacas_hora": 314,
+   "volume": 22225
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-01",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.1,
+   "vacas_hora": 298,
+   "volume": 23412
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-02",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.6,
+   "vacas_hora": 312,
+   "volume": 23523
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-02",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.5,
+   "vacas_hora": 267,
+   "volume": 20974
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-02",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.5,
+   "vacas_hora": 304,
+   "volume": 23179
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-03",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8,
+   "vacas_hora": 293,
+   "volume": 24713
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-03",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.9,
+   "vacas_hora": 319,
+   "volume": 23117
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-03",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.9,
+   "vacas_hora": 334,
+   "volume": 24142
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-04",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.4,
+   "vacas_hora": 317,
+   "volume": 25187
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-04",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.4,
+   "vacas_hora": 318,
+   "volume": 23330
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-04",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.1,
+   "vacas_hora": 333,
+   "volume": 23880
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-05",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.7,
+   "vacas_hora": 316,
+   "volume": 25195
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-05",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.8,
+   "vacas_hora": 322,
+   "volume": 23362
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-05",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.6,
+   "vacas_hora": 321,
+   "volume": 24000
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-06",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.8,
+   "vacas_hora": 323,
+   "volume": 24564
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-06",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.9,
+   "vacas_hora": 328,
+   "volume": 24531
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-06",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6,
+   "vacas_hora": 297,
+   "volume": 25744
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-07",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.7,
+   "vacas_hora": 308,
+   "volume": 23414
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-07",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.4,
+   "vacas_hora": 326,
+   "volume": 23961
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-07",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.7,
+   "vacas_hora": 325,
+   "volume": 24019
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-08",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 306,
+   "volume": 24161
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-08",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7,
+   "vacas_hora": 305,
+   "volume": 23455
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-08",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.6,
+   "vacas_hora": 239,
+   "volume": 25841
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-09",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 14.3,
+   "vacas_hora": 317,
+   "volume": 21188
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-09",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 305,
+   "volume": 22495
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-09",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.5,
+   "vacas_hora": 292,
+   "volume": 23392
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-10",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.6,
+   "vacas_hora": 310,
+   "volume": 22505
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-10",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.3,
+   "vacas_hora": 298,
+   "volume": 22651
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-10",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.1,
+   "vacas_hora": 269,
+   "volume": 23612
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-11",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 292,
+   "volume": 22613
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-11",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 10.6,
+   "vacas_hora": 306,
+   "volume": 21463
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-11",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.5,
+   "vacas_hora": 318,
+   "volume": 23829
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-12",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.9,
+   "vacas_hora": 308,
+   "volume": 24150
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-12",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.9,
+   "vacas_hora": 290,
+   "volume": 22979
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-12",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.6,
+   "vacas_hora": 305,
+   "volume": 22385
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-13",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.3,
+   "vacas_hora": 317,
+   "volume": 23435
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-13",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.7,
+   "vacas_hora": 301,
+   "volume": 22846
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-13",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.2,
+   "vacas_hora": 326,
+   "volume": 23316
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-14",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10,
+   "vacas_hora": 327,
+   "volume": 24382
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-14",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.6,
+   "vacas_hora": 270,
+   "volume": 23902
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-14",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.4,
+   "vacas_hora": 271,
+   "volume": 23057
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-15",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.8,
+   "vacas_hora": 286,
+   "volume": 24061
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-15",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.9,
+   "vacas_hora": 317,
+   "volume": 22236
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-15",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.5,
+   "vacas_hora": 305,
+   "volume": 22786
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-16",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9,
+   "vacas_hora": 312,
+   "volume": 24270
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-16",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.3,
+   "vacas_hora": 290,
+   "volume": 22990
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-16",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9,
+   "vacas_hora": 290,
+   "volume": 22990
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-17",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.8,
+   "vacas_hora": 305,
+   "volume": 24478
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-17",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8,
+   "vacas_hora": 305,
+   "volume": 24166
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-17",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8,
+   "vacas_hora": 328,
+   "volume": 23434
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-18",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8,
+   "vacas_hora": 331,
+   "volume": 24468
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-18",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.8,
+   "vacas_hora": 308,
+   "volume": 24326
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-18",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9,
+   "vacas_hora": 308,
+   "volume": 23789
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-19",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.8,
+   "vacas_hora": 331,
+   "volume": 24081
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-19",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.1,
+   "vacas_hora": 335,
+   "volume": 23383
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-19",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.5,
+   "vacas_hora": 336,
+   "volume": 23633
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-20",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.5,
+   "vacas_hora": 318,
+   "volume": 23696
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-20",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.8,
+   "vacas_hora": 330,
+   "volume": 23202
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-20",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.4,
+   "vacas_hora": 334,
+   "volume": 23668
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-21",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9,
+   "vacas_hora": 334,
+   "volume": 24365
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-21",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.4,
+   "vacas_hora": 325,
+   "volume": 23782
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-21",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.6,
+   "vacas_hora": 337,
+   "volume": 23731
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-22",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.4,
+   "vacas_hora": 325,
+   "volume": 24730
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-22",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.2,
+   "vacas_hora": 316,
+   "volume": 22201
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-22",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8,
+   "vacas_hora": 331,
+   "volume": 23056
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-23",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.3,
+   "vacas_hora": 313,
+   "volume": 25287
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-23",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.4,
+   "vacas_hora": 312,
+   "volume": 22874
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-23",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.7,
+   "vacas_hora": 335,
+   "volume": 23536
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-24",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.2,
+   "vacas_hora": 325,
+   "volume": 24533
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-24",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.4,
+   "vacas_hora": 295,
+   "volume": 23819
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-24",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 10.7,
+   "vacas_hora": 327,
+   "volume": 22164
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-25",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.9,
+   "vacas_hora": 324,
+   "volume": 24501
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-25",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8,
+   "vacas_hora": 322,
+   "volume": 23865
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-25",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.3,
+   "vacas_hora": 315,
+   "volume": 24188
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-26",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.6,
+   "vacas_hora": 323,
+   "volume": 24161
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-26",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7,
+   "vacas_hora": 321,
+   "volume": 23900
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-26",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.7,
+   "vacas_hora": 324,
+   "volume": 23490
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-27",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.9,
+   "vacas_hora": 316,
+   "volume": 24651
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-27",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.7,
+   "vacas_hora": 329,
+   "volume": 23532
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-27",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.6,
+   "vacas_hora": 326,
+   "volume": 24223
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-28",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.6,
+   "vacas_hora": 334,
+   "volume": 23807
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-28",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.8,
+   "vacas_hora": 327,
+   "volume": 23906
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-28",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 9.3,
+   "vacas_hora": 335,
+   "volume": 23559
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-29",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9,
+   "vacas_hora": 275,
+   "volume": 25209
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-29",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 9.9,
+   "vacas_hora": 309,
+   "volume": 19982
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-29",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.6,
+   "vacas_hora": 301,
+   "volume": 24281
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-30",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 12.8,
+   "vacas_hora": 331,
+   "volume": 22882
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-30",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.9,
+   "vacas_hora": 320,
+   "volume": 22867
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-30",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8,
+   "vacas_hora": 323,
+   "volume": 23232
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-31",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11.9,
+   "vacas_hora": 302,
+   "volume": 23958
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-31",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.8,
+   "vacas_hora": 329,
+   "volume": 23912
+  },
+  {
+   "mes": "2026-07",
+   "data": "2026-07-31",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.1,
+   "vacas_hora": 328,
+   "volume": 24611
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-01",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11.1,
+   "vacas_hora": 320,
+   "volume": 25118
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-01",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.2,
+   "vacas_hora": 327,
+   "volume": 24112
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-01",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.2,
+   "vacas_hora": 332,
+   "volume": 24381
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-02",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.7,
+   "vacas_hora": 308,
+   "volume": 25774
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-02",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.8,
+   "vacas_hora": 317,
+   "volume": 23125
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-02",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.8,
+   "vacas_hora": 308,
+   "volume": 23452
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-03",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 9.2,
+   "vacas_hora": 296,
+   "volume": 23141
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-03",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6,
+   "vacas_hora": 303,
+   "volume": 23063
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-03",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.4,
+   "vacas_hora": 290,
+   "volume": 22512
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-04",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.6,
+   "vacas_hora": 313,
+   "volume": 22992
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-04",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.4,
+   "vacas_hora": 302,
+   "volume": 22991
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-04",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.3,
+   "vacas_hora": 302,
+   "volume": 22632
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-05",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.3,
+   "vacas_hora": 302,
+   "volume": 23077
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-05",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.5,
+   "vacas_hora": 315,
+   "volume": 22310
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-05",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6,
+   "vacas_hora": 256,
+   "volume": 23394
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-06",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10,
+   "vacas_hora": 313,
+   "volume": 21738
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-06",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 8.1,
+   "vacas_hora": 307,
+   "volume": 22193
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-06",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.9,
+   "vacas_hora": 288,
+   "volume": 22355
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-07",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10,
+   "vacas_hora": 335,
+   "volume": 23792
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-07",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.2,
+   "vacas_hora": 299,
+   "volume": 24245
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-07",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.7,
+   "vacas_hora": 324,
+   "volume": 22491
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-08",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.3,
+   "vacas_hora": 333,
+   "volume": 23833
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-08",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.6,
+   "vacas_hora": 328,
+   "volume": 23281
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-08",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.7,
+   "vacas_hora": 311,
+   "volume": 22029
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-09",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 11,
+   "vacas_hora": 334,
+   "volume": 23383
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-09",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.1,
+   "vacas_hora": 313,
+   "volume": 22622
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-09",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7,
+   "vacas_hora": 310,
+   "volume": 21482
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-10",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 303,
+   "volume": 22633
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-10",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.9,
+   "vacas_hora": 308,
+   "volume": 21489
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-10",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.4,
+   "vacas_hora": 361,
+   "volume": 19817
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-11",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.2,
+   "vacas_hora": 322,
+   "volume": 23734
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-11",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.8,
+   "vacas_hora": 307,
+   "volume": 22479
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-11",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7,
+   "vacas_hora": 319,
+   "volume": 21676
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-12",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.6,
+   "vacas_hora": 273,
+   "volume": 24631
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-12",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 314,
+   "volume": 21064
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-12",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.3,
+   "vacas_hora": 316,
+   "volume": 22405
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-13",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10,
+   "vacas_hora": 300,
+   "volume": 23141
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-13",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.7,
+   "vacas_hora": 300,
+   "volume": 23134
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-13",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.1,
+   "vacas_hora": 313,
+   "volume": 24615
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-14",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.3,
+   "vacas_hora": 288,
+   "volume": 24206
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-14",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.4,
+   "vacas_hora": 303,
+   "volume": 22458
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-14",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.8,
+   "vacas_hora": 323,
+   "volume": 23386
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-15",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 10,
+   "vacas_hora": 310,
+   "volume": 23677
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-15",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.6,
+   "vacas_hora": 315,
+   "volume": 23197
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-15",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 338,
+   "volume": 22594
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-16",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.2,
+   "vacas_hora": 320,
+   "volume": 24273
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-16",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.3,
+   "vacas_hora": 322,
+   "volume": 22992
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-16",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.5,
+   "vacas_hora": 315,
+   "volume": 23167
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-17",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10,
+   "vacas_hora": 330,
+   "volume": 23123
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-17",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5,
+   "vacas_hora": 320,
+   "volume": 23370
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-17",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.9,
+   "vacas_hora": 314,
+   "volume": 24259
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-18",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 286,
+   "volume": 21590
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-18",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7.1,
+   "vacas_hora": 296,
+   "volume": 22694
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-18",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.3,
+   "vacas_hora": 303,
+   "volume": 22735
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-19",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11,
+   "vacas_hora": 298,
+   "volume": 22692
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-19",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.3,
+   "vacas_hora": 318,
+   "volume": 21370
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-19",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.6,
+   "vacas_hora": 333,
+   "volume": 21783
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-20",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.1,
+   "vacas_hora": 320,
+   "volume": 22957
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-20",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.3,
+   "vacas_hora": 325,
+   "volume": 21889
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-20",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.4,
+   "vacas_hora": 325,
+   "volume": 22429
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-21",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 323,
+   "volume": 22912
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-21",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.4,
+   "vacas_hora": 330,
+   "volume": 22598
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-21",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 8.5,
+   "vacas_hora": 339,
+   "volume": 22574
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-22",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.3,
+   "vacas_hora": 314,
+   "volume": 23713
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-22",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.1,
+   "vacas_hora": 339,
+   "volume": 22791
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-22",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.2,
+   "vacas_hora": 323,
+   "volume": 23952
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-23",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.8,
+   "vacas_hora": 316,
+   "volume": 23663
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-23",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6,
+   "vacas_hora": 300,
+   "volume": 22757
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-23",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 319,
+   "volume": 22025
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-24",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.6,
+   "vacas_hora": 320,
+   "volume": 24122
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-24",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 10,
+   "vacas_hora": 308,
+   "volume": 22626
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-24",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 310,
+   "volume": 23302
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-25",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10,
+   "vacas_hora": 329,
+   "volume": 23244
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-25",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.6,
+   "vacas_hora": 298,
+   "volume": 23150
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-25",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.2,
+   "vacas_hora": 270,
+   "volume": 24581
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-26",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8,
+   "vacas_hora": 265,
+   "volume": 23572
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-26",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.8,
+   "vacas_hora": 305,
+   "volume": 21869
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-26",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 279,
+   "volume": 23479
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-27",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.4,
+   "vacas_hora": 310,
+   "volume": 22848
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-27",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.9,
+   "vacas_hora": 322,
+   "volume": 23115
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-27",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7,
+   "vacas_hora": 302,
+   "volume": 22364
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-28",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6.7,
+   "vacas_hora": 319,
+   "volume": 24304
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-28",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7,
+   "vacas_hora": 324,
+   "volume": 23385
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-28",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.4,
+   "vacas_hora": 289,
+   "volume": 23218
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-29",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7,
+   "vacas_hora": 304,
+   "volume": 23309
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-29",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 10,
+   "vacas_hora": 319,
+   "volume": 23210
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-29",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.3,
+   "vacas_hora": 325,
+   "volume": 22325
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-30",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.9,
+   "vacas_hora": 311,
+   "volume": 22707
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-30",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.4,
+   "vacas_hora": 239,
+   "volume": 20280
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-30",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.9,
+   "vacas_hora": 327,
+   "volume": 24424
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-31",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11.6,
+   "vacas_hora": 320,
+   "volume": 23254
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-31",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.2,
+   "vacas_hora": 321,
+   "volume": 22092
+  },
+  {
+   "mes": "2026-08",
+   "data": "2026-08-31",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": null,
+   "volume": null
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-01",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": null,
+   "vacas_hora": 260,
+   "volume": 22802
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-01",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": null,
+   "vacas_hora": 270,
+   "volume": 21400
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-01",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": 306,
+   "volume": 22944
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-02",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 8.7,
+   "vacas_hora": 315,
+   "volume": 24079
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-02",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.4,
+   "vacas_hora": 289,
+   "volume": 22666
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-02",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.7,
+   "vacas_hora": 327,
+   "volume": 21423
+  },
+  {
+   "mes": "2026-09",
+   "data": null,
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.6,
+   "vacas_hora": 319,
+   "volume": 24358
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-03",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.2,
+   "vacas_hora": 315,
+   "volume": 22298
+  },
+  {
+   "mes": "2026-09",
+   "data": null,
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.7,
+   "vacas_hora": 330,
+   "volume": 22287
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-04",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.7,
+   "vacas_hora": 302,
+   "volume": 23554
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-04",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 13.3,
+   "vacas_hora": 327,
+   "volume": 21705
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-04",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 7.2,
+   "vacas_hora": 329,
+   "volume": 21970
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-05",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.6,
+   "vacas_hora": 299,
+   "volume": 24088
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-05",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.3,
+   "vacas_hora": 310,
+   "volume": 21202
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-05",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.7,
+   "vacas_hora": 339,
+   "volume": 23089
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-06",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7,
+   "vacas_hora": 333,
+   "volume": 24460
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-06",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.4,
+   "vacas_hora": 334,
+   "volume": 23528
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-06",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.4,
+   "vacas_hora": 326,
+   "volume": 21763
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-07",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.9,
+   "vacas_hora": 310,
+   "volume": 24263
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-07",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.8,
+   "vacas_hora": 323,
+   "volume": 22508
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-07",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6,
+   "vacas_hora": 324,
+   "volume": 23115
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-08",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.7,
+   "vacas_hora": 324,
+   "volume": 24341
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-08",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": 327,
+   "volume": 23541
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-08",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6.3,
+   "vacas_hora": 320,
+   "volume": 23327
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-09",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.3,
+   "vacas_hora": 299,
+   "volume": 24790
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-09",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.3,
+   "vacas_hora": 312,
+   "volume": 22617
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-09",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6,
+   "vacas_hora": 316,
+   "volume": 22698
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-10",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 9.4,
+   "vacas_hora": 296,
+   "volume": 24189
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-10",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.5,
+   "vacas_hora": 304,
+   "volume": 23043
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-10",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5,
+   "vacas_hora": 307,
+   "volume": 23321
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-11",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.1,
+   "vacas_hora": 297,
+   "volume": 24644
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-11",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.2,
+   "vacas_hora": 291,
+   "volume": 23861
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-11",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 7.5,
+   "vacas_hora": 287,
+   "volume": 22584
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-12",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": null,
+   "vacas_hora": 294,
+   "volume": 24880
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-12",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.1,
+   "vacas_hora": 315,
+   "volume": 22902
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-12",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": null,
+   "vacas_hora": 307,
+   "volume": 24561
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-13",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": null,
+   "vacas_hora": 309,
+   "volume": 24594
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-13",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 278,
+   "volume": 23454
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-13",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": null,
+   "vacas_hora": 321,
+   "volume": 22923
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-14",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": 311,
+   "volume": 25651
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-14",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.7,
+   "vacas_hora": 299,
+   "volume": 24582
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-14",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.6,
+   "vacas_hora": 303,
+   "volume": 23572
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-15",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": 299,
+   "volume": 23581
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-15",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.7,
+   "vacas_hora": 319,
+   "volume": 24544
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-15",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6,
+   "vacas_hora": 287,
+   "volume": 26015
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-16",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 282,
+   "volume": 24295
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-16",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4,
+   "vacas_hora": 299,
+   "volume": 24301
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-16",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.9,
+   "vacas_hora": 310,
+   "volume": 24266
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-17",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.4,
+   "vacas_hora": 328,
+   "volume": 23895
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-17",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.5,
+   "vacas_hora": 302,
+   "volume": 24835
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-17",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.5,
+   "vacas_hora": 295,
+   "volume": 23795
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-18",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 271,
+   "volume": 25526
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-18",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 7.9,
+   "vacas_hora": 298,
+   "volume": 22722
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-18",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10.3,
+   "vacas_hora": 292,
+   "volume": 23341
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-19",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": 295,
+   "volume": 23915
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-19",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.6,
+   "vacas_hora": 302,
+   "volume": 22656
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-19",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 8.6,
+   "vacas_hora": 283,
+   "volume": 22440
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-20",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 307,
+   "volume": 23250
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-20",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.2,
+   "vacas_hora": 309,
+   "volume": 23568
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-20",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.3,
+   "vacas_hora": 296,
+   "volume": 24611
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-21",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 11,
+   "vacas_hora": 292,
+   "volume": 23378
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-21",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.4,
+   "vacas_hora": 297,
+   "volume": 23033
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-21",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.2,
+   "vacas_hora": 297,
+   "volume": 23302
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-22",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7,
+   "vacas_hora": 290,
+   "volume": 23756
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-22",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.6,
+   "vacas_hora": 284,
+   "volume": 22844
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-22",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.3,
+   "vacas_hora": 296,
+   "volume": 22275
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-23",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7.1,
+   "vacas_hora": 303,
+   "volume": 24368
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-23",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.8,
+   "vacas_hora": 304,
+   "volume": 24207
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-23",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.2,
+   "vacas_hora": 315,
+   "volume": 23264
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-24",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.6,
+   "vacas_hora": 314,
+   "volume": 24524
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-24",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6.6,
+   "vacas_hora": 312,
+   "volume": 23216
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-24",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.3,
+   "vacas_hora": 312,
+   "volume": 24537
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-25",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 4.2,
+   "vacas_hora": 306,
+   "volume": 25039
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-25",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.3,
+   "vacas_hora": 324,
+   "volume": 22768
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-25",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6.3,
+   "vacas_hora": 319,
+   "volume": 23935
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-26",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.2,
+   "vacas_hora": 287,
+   "volume": 23448
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-26",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5,
+   "vacas_hora": 240,
+   "volume": 26318
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-26",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8,
+   "vacas_hora": 324,
+   "volume": 23987
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-27",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.5,
+   "vacas_hora": 324,
+   "volume": 23987
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-27",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.1,
+   "vacas_hora": 300,
+   "volume": 23988
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-27",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.9,
+   "vacas_hora": 302,
+   "volume": 24260
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-28",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": 309,
+   "volume": 23817
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-28",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.3,
+   "vacas_hora": 304,
+   "volume": 23297
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-28",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": null,
+   "vacas_hora": 319,
+   "volume": 23354
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-29",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.9,
+   "vacas_hora": 312,
+   "volume": 24018
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-29",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": 328,
+   "volume": 22392
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-29",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.4,
+   "vacas_hora": 314,
+   "volume": 23299
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-30",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 12.4,
+   "vacas_hora": 303,
+   "volume": 22863
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-30",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 8.3,
+   "vacas_hora": 336,
+   "volume": 22442
+  },
+  {
+   "mes": "2026-09",
+   "data": "2026-09-30",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.3,
+   "vacas_hora": 315,
+   "volume": 23753
+  },
+  {
+   "mes": "2026-09",
+   "data": null,
+   "turno": "MANHÃ",
+   "equipe": null,
+   "bimodal": null,
+   "vacas_hora": null,
+   "volume": null
+  },
+  {
+   "mes": "2026-09",
+   "data": null,
+   "turno": "TARDE",
+   "equipe": null,
+   "bimodal": null,
+   "vacas_hora": null,
+   "volume": null
+  },
+  {
+   "mes": "2026-09",
+   "data": null,
+   "turno": "NOITE",
+   "equipe": null,
+   "bimodal": null,
+   "vacas_hora": null,
+   "volume": null
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-01",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.4,
+   "vacas_hora": 300,
+   "volume": 22786
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-01",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 4.5,
+   "vacas_hora": 327,
+   "volume": 22510
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-01",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.5,
+   "vacas_hora": 323,
+   "volume": 23263
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-02",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8.9,
+   "vacas_hora": 302,
+   "volume": 24775
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-02",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7,
+   "vacas_hora": 347,
+   "volume": 22739
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-02",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.1,
+   "vacas_hora": 303,
+   "volume": 22969
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-03",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 10.5,
+   "vacas_hora": 321,
+   "volume": 22792
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-03",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6,
+   "vacas_hora": 326,
+   "volume": 22610
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-03",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 6,
+   "vacas_hora": 309,
+   "volume": 23127
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-04",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6,
+   "vacas_hora": 277,
+   "volume": 23244
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-04",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.6,
+   "vacas_hora": 324,
+   "volume": 22286
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-04",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.4,
+   "vacas_hora": 325,
+   "volume": 22963
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-05",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 6.2,
+   "vacas_hora": 286,
+   "volume": 23442
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-05",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5,
+   "vacas_hora": 311,
+   "volume": 22638
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-05",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.7,
+   "vacas_hora": 296,
+   "volume": 23736
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-06",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.3,
+   "vacas_hora": 319,
+   "volume": 23048
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-06",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 3.2,
+   "vacas_hora": 315,
+   "volume": 25098
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-06",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.5,
+   "vacas_hora": 322,
+   "volume": 23983
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-07",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 5.7,
+   "vacas_hora": 324,
+   "volume": 24268
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-07",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5,
+   "vacas_hora": 322,
+   "volume": 23572
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-07",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.2,
+   "vacas_hora": 309,
+   "volume": 25483
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-08",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.7,
+   "vacas_hora": 327,
+   "volume": 22355
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-08",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5,
+   "vacas_hora": 308,
+   "volume": 24045
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-08",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.7,
+   "vacas_hora": 331,
+   "volume": 23531
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-09",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 6,
+   "vacas_hora": 231,
+   "volume": 23705
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-09",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.2,
+   "vacas_hora": 331,
+   "volume": 22891
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-09",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 10,
+   "vacas_hora": 350,
+   "volume": 22054
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-10",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.7,
+   "vacas_hora": 337,
+   "volume": 22860
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-10",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.4,
+   "vacas_hora": 333,
+   "volume": 21404
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-10",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.3,
+   "vacas_hora": 341,
+   "volume": 22591
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-11",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.2,
+   "vacas_hora": 306,
+   "volume": 22588
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-11",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.1,
+   "vacas_hora": 311,
+   "volume": 21640
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-11",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.6,
+   "vacas_hora": 307,
+   "volume": 21591
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-12",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.9,
+   "vacas_hora": 315,
+   "volume": 22368
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-12",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.1,
+   "vacas_hora": 326,
+   "volume": 21909
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-12",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.1,
+   "vacas_hora": 291,
+   "volume": 21845
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-13",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.4,
+   "vacas_hora": 303,
+   "volume": 23628
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-13",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.4,
+   "vacas_hora": 334,
+   "volume": 21772
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-13",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6,
+   "vacas_hora": 340,
+   "volume": 22253
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-14",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7,
+   "vacas_hora": 306,
+   "volume": 23607
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-14",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 8.1,
+   "vacas_hora": 319,
+   "volume": 21406
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-14",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 6,
+   "vacas_hora": 326,
+   "volume": 21628
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-15",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5,
+   "vacas_hora": 302,
+   "volume": 23506
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-15",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 5.8,
+   "vacas_hora": 324,
+   "volume": 22076
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-15",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.4,
+   "vacas_hora": 328,
+   "volume": 22475
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-16",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 4.2,
+   "vacas_hora": 299,
+   "volume": 23326
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-16",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 6,
+   "vacas_hora": 276,
+   "volume": 23672
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-16",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 8.3,
+   "vacas_hora": 346,
+   "volume": 21195
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-17",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.4,
+   "vacas_hora": 313,
+   "volume": 23104
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-17",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 4.8,
+   "vacas_hora": 362,
+   "volume": 23088
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-17",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": 5.6,
+   "vacas_hora": 300,
+   "volume": 23074
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-18",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 5.4,
+   "vacas_hora": 300,
+   "volume": 23074
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-18",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.8,
+   "vacas_hora": 336,
+   "volume": 23263
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-18",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 6.6,
+   "vacas_hora": 348,
+   "volume": 23281
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-19",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7.6,
+   "vacas_hora": 330,
+   "volume": 23701
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-19",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.1,
+   "vacas_hora": 349,
+   "volume": 23129
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-19",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.7,
+   "vacas_hora": 342,
+   "volume": 23221
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-20",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 8,
+   "vacas_hora": 340,
+   "volume": 23666
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-20",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7,
+   "vacas_hora": 343,
+   "volume": 22322
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-20",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.9,
+   "vacas_hora": 331,
+   "volume": 23906
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-21",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.2,
+   "vacas_hora": 320,
+   "volume": 23591
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-21",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.3,
+   "vacas_hora": 330,
+   "volume": 22334
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-21",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.3,
+   "vacas_hora": 324,
+   "volume": 22208
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-22",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 6.6,
+   "vacas_hora": 315,
+   "volume": 23218
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-22",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 5.8,
+   "vacas_hora": 332,
+   "volume": 21980
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-22",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.7,
+   "vacas_hora": 317,
+   "volume": 22916
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-23",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 5.9,
+   "vacas_hora": 302,
+   "volume": 25161
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-23",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 6.7,
+   "vacas_hora": 336,
+   "volume": 22824
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-23",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 5.5,
+   "vacas_hora": 330,
+   "volume": 23907
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-24",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.4,
+   "vacas_hora": 310,
+   "volume": 24999
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-24",
+   "turno": "TARDE",
+   "equipe": 1,
+   "bimodal": 7,
+   "vacas_hora": 290,
+   "volume": 22627
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-24",
+   "turno": "NOITE",
+   "equipe": 2,
+   "bimodal": 4.6,
+   "vacas_hora": 290,
+   "volume": 22627
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-25",
+   "turno": "MANHÃ",
+   "equipe": 3,
+   "bimodal": 7.8,
+   "vacas_hora": 343,
+   "volume": 25632
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-25",
+   "turno": "TARDE",
+   "equipe": 3,
+   "bimodal": 7.1,
+   "vacas_hora": 281,
+   "volume": 23597
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-25",
+   "turno": "NOITE",
+   "equipe": 1,
+   "bimodal": null,
+   "vacas_hora": 368,
+   "volume": 22424
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-26",
+   "turno": "MANHÃ",
+   "equipe": 2,
+   "bimodal": 7,
+   "vacas_hora": 319,
+   "volume": 25175
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-26",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 3.8,
+   "vacas_hora": 324,
+   "volume": 24127
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-26",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.1,
+   "vacas_hora": 306,
+   "volume": 24409
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-27",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.1,
+   "vacas_hora": 341,
+   "volume": 23584
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-27",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 4.1,
+   "vacas_hora": 329,
+   "volume": 24412
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-27",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 7.8,
+   "vacas_hora": 341,
+   "volume": 23500
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-28",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 7,
+   "vacas_hora": 326,
+   "volume": 23587
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-28",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 3.6,
+   "vacas_hora": 322,
+   "volume": 24117
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-28",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 9.3,
+   "vacas_hora": 325,
+   "volume": 22977
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-29",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 8.2,
+   "vacas_hora": 336,
+   "volume": 23519
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-29",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 6.6,
+   "vacas_hora": 335,
+   "volume": 23711
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-29",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.3,
+   "vacas_hora": 333,
+   "volume": 23548
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-30",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 9.8,
+   "vacas_hora": 347,
+   "volume": 22972
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-30",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5.5,
+   "vacas_hora": 322,
+   "volume": 23342
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-30",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 5.4,
+   "vacas_hora": 303,
+   "volume": 23305
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-31",
+   "turno": "MANHÃ",
+   "equipe": 1,
+   "bimodal": 10.1,
+   "vacas_hora": 326,
+   "volume": 21834
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-31",
+   "turno": "TARDE",
+   "equipe": 2,
+   "bimodal": 5,
+   "vacas_hora": 326,
+   "volume": 23495
+  },
+  {
+   "mes": "2026-10",
+   "data": "2026-10-31",
+   "turno": "NOITE",
+   "equipe": 3,
+   "bimodal": 4.5,
+   "vacas_hora": 300,
+   "volume": 25951
+  }
+ ]
+}

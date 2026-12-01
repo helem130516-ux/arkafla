@@ -205,7 +205,7 @@ mes, v, rr = TQ_CCS[-1]
 folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o leite que entregamos ao laticínio?",
       v, "", 200, 300, dict(quando=f"{mesl(mes)} (laticínio)", unid="mil/mL", dec=0,
       texto=f"Média das {len(rr)} análises do mês, ponderada pelo volume.<br>Mês anterior: {br(TQ_CCS[-2][1])} mil/mL."),
-      "CCS real do tanque por mês (mil células/mL)", barras([(mesl(m), x) for m, x in jan_nov(TQ_CCS)], 200, 300, "", 400, h=360),
+      "CCS real do tanque por mês (mil células/mL)", barras([(mesl(m), x) for m, x in jan_nov(TQ_CCS)], 200, 300, "", 400, h=360, estrito=True),
       "O que é CCS?",
       "<b>Contagem de Células Somáticas.</b> São principalmente células de defesa da vaca, que passam para o leite quando o úbere "
       "tem infecção (mastite). Quanto mais alta a CCS do tanque, mais vacas com mastite, muitas sem nenhum sinal visível. "
@@ -217,7 +217,7 @@ folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o lei
        "4. Secagem eficiente, retirando todo o excesso de sujidade da cobertura do teto",
        "5. Colocação da teteira: ficar atento aos animais com identificação <b>azul</b> no úbere, que significa animal com teto seco",
        "<span class='imp'><b>Importante:</b> vacas do lote 10, identificadas com fitas <b>vermelhas</b>, estão em carência de tratamento. Nunca passam pelo carrossel.</span>"],
-      "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade. ")
+      "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade.", estrito=True)
 
 # 2. CPP
 mes, v, rr = TQ_CPP[-1]

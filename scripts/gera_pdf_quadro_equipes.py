@@ -21,7 +21,7 @@ dbr = lambda s: date.fromisoformat(s).strftime("%d/%m/%Y")  # noqa: E731
 
 # metas de referência: (verde até, amarelo até) — acima = vermelho. Ajustar com o veterinário.
 METAS = dict(el=(20, 30), ni=(10, 15), cr=(10, 15), cl=(5, 7), hq=(20, 30), pp=(15, 25), tq=(200, 300), cpp=(10, 20))
-ESTRITO = {"ni", "cl", "cpp"}  # metas "abaixo de"
+ESTRITO = {"ni", "cl", "cpp", "tq"}  # metas "abaixo de"
 COR = dict(v=("#dff0e4", "#1e6b3a"), a=("#fbf0d4", "#8a5a00"), r=("#f8dcd8", "#9b2a1e"), n=("#eef0ee", "#5e6b63"))
 
 
@@ -90,7 +90,7 @@ def card(k, t, v, unid, sub, kk=None):
             f'<div class="cv" style="color:{fg}">{br(v, 1 if unid in ("%", "") else 0)}<small>{unid}</small></div><div class="cc">{sub}</div></div>')
 
 
-cards = (card("tq", "CCS real do tanque", ccs_real, "mil/mL", f"laticínio · {mes} · meta ≤ {METAS['tq'][0]}") +
+cards = (card("tq", "CCS real do tanque", ccs_real, "mil/mL", f"laticínio · {mes} · meta &lt; {METAS['tq'][0]}") +
          card("cpp", "CPP real do tanque", cpp_real, "mil UFC/mL", f"laticínio · {mes} · meta &lt; {METAS['cpp'][0]}") +
          card("el", "Vacas com CCS ≥ 200", c["pct_el"], "%", f"{c['n_el']} vacas · meta ≤ {METAS['el'][0]}%") +
          card("ni", "Novas infecções", c["taxa_ni"], "%", f"{c['N']} vacas · meta &lt; {METAS['ni'][0]}%") +

@@ -451,3 +451,4 @@
 - Meta vacas/hora no carrossel: ≥ 300 (atenção 280–299, agir < 280). Jan–mai/26 todas as equipes abaixo de 300; desde jun/26 acima (exceto E3 em set = 299,5).
 - Faixas Bom/Atenção/Agir retiradas do quadro de metas de todas as folhas (Ind1–Ind6) e do quadro geral (pedido 01/12/2026); cores continuam indicando a situação.
 - Painel: nova aba fixa 'Indicadores ordenha' (2ª aba) com as folhas Ind1–Ind6 embutidas (iframe srcdoc, escala à largura, botão Imprimir). scripts/patch_painel_ordenha.py; monta_painel.py agora gera as folhas antes de aplicar os patches.
+- Meta CCS do tanque passa a '< 200' (folha Ind1, quadro geral e aba do painel).

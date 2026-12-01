@@ -93,7 +93,7 @@ footer{{border-top:1px solid #9aa39d;margin-top:6px;padding-top:5px;font-size:10
 Taxa de cura = curadas ÷ infectadas à secagem; infectadas pós-parto = novas infecções ÷ secas sadias. Novilhas = 1ª lactação (idade ao parto até 30 meses), % com CCS ≥ 200 no 1º controle, agrupadas pelo mês do parto.{ex_txt}
 {("*" + ", ".join(ml_(r["mes"]) for r in parc) + f" parcial: só vacas que já pariram e tiveram controle até {ult} (meses com menos de {MIN_N} vacas); ¹ médias e variações sem os meses parciais. ") if parc else ""}{X.get("sem parto depois da secagem",0)} vacas ainda secas (sem parto) não entram.
 Fora da análise: {X.get("secagem antes dos controles disponíveis",0)} secagens antes de fev/26 (sem controle nos 60 dias antes), {X.get("período seco fora de 20–120 dias",0)} com período seco fora de 20–120 dias, {X.get("sem controle nos 60 dias antes da secagem",0)} sem controle antes e {X.get("sem controle depois do parto (ainda)",0)} ainda sem controle pós-parto.
-Fontes: aba SECAGEM do registro da fazenda (MASTITE_2026.xlsx), exportação do rebanho com a última secagem e o último parto de cada vaca (secagens_2026-10-27.xlsx) e APCBRH – Relatório 2.2 (controles de 02/02 a {ult}).</footer>
+Fontes: aba SECAGEM do registro da fazenda (MASTITE_2026.xlsx), exportação do rebanho com a última secagem e o último parto de cada vaca (secagens_2026-10-27.xlsx e vacas secas em 01/12/2026) e APCBRH – Relatório 2.2 (controles de 02/02 a {ult}).</footer>
 </div></body></html>'''
 os.makedirs("relatorios", exist_ok=True)
 out = f"relatorios/ARCAFLA_Eficiencia_Secagem_{ult.replace('/','-')}.html"

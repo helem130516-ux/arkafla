@@ -24790,7 +24790,8 @@
 "data": "2023-06-09",
 "status": "Sold",
 "parto": "2023-08-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2708,
@@ -24801,7 +24802,8 @@
 "data": "2023-06-16",
 "status": "Sold",
 "parto": "2023-08-13",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 1170,
@@ -24812,7 +24814,8 @@
 "data": "2023-08-11",
 "status": "Sold",
 "parto": "2023-10-06",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3272,
@@ -24823,7 +24826,8 @@
 "data": "2023-08-25",
 "status": "Sold",
 "parto": "2023-10-19",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 873,
@@ -24834,7 +24838,8 @@
 "data": "2023-10-13",
 "status": "Sold",
 "parto": "2023-12-11",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2676,
@@ -24845,7 +24850,8 @@
 "data": "2023-10-13",
 "status": "Sold",
 "parto": "2024-01-29",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3032,
@@ -24856,7 +24862,8 @@
 "data": "2023-10-27",
 "status": "Sold",
 "parto": "2023-12-20",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3372,
@@ -24867,7 +24874,8 @@
 "data": "2023-11-17",
 "status": "Sold",
 "parto": "2024-01-13",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3285,
@@ -24878,7 +24886,8 @@
 "data": "2023-11-24",
 "status": "Sold",
 "parto": "2024-01-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 154,
@@ -24889,7 +24898,8 @@
 "data": "2023-12-22",
 "status": "Sold",
 "parto": "2024-02-12",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3399,
@@ -24900,7 +24910,8 @@
 "data": "2023-12-29",
 "status": "Sold",
 "parto": "2024-02-27",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 186,
@@ -24911,7 +24922,8 @@
 "data": "2024-02-03",
 "status": "Sold",
 "parto": "2024-04-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2575,
@@ -24922,7 +24934,8 @@
 "data": "2024-02-03",
 "status": "DNB",
 "parto": "2024-07-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3304,
@@ -24933,7 +24946,8 @@
 "data": "2024-02-16",
 "status": "Sold",
 "parto": "2024-04-11",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 1036,
@@ -24944,7 +24958,8 @@
 "data": "2024-03-29",
 "status": "Sold",
 "parto": "2024-10-15",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2984,
@@ -24955,7 +24970,8 @@
 "data": "2024-04-05",
 "status": "Sold",
 "parto": "2024-06-14",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3494,
@@ -25032,7 +25048,8 @@
 "data": "2024-07-04",
 "status": "Sold",
 "parto": "2024-07-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2020,
@@ -25098,7 +25115,8 @@
 "data": "2024-07-25",
 "status": "Sold",
 "parto": "2024-10-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2767,
@@ -25120,7 +25138,8 @@
 "data": "2024-08-01",
 "status": "Sold",
 "parto": "2024-10-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3796,
@@ -25505,7 +25524,8 @@
 "data": "2024-11-07",
 "status": "Sold",
 "parto": "2025-01-06",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3854,
@@ -25516,7 +25536,8 @@
 "data": "2024-11-07",
 "status": "Sold",
 "parto": "2024-12-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3934,
@@ -25527,7 +25548,8 @@
 "data": "2024-11-07",
 "status": "Sold",
 "parto": "2025-01-10",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3953,
@@ -25549,7 +25571,8 @@
 "data": "2024-11-07",
 "status": "Sold",
 "parto": "2025-01-07",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 301,
@@ -25725,7 +25748,8 @@
 "data": "2024-11-28",
 "status": "Sold",
 "parto": "2025-01-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3232,
@@ -25769,7 +25793,8 @@
 "data": "2024-11-28",
 "status": "Sold",
 "parto": "2025-02-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2814,
@@ -26492,7 +26517,8 @@
 "data": "2025-02-20",
 "status": "Sold",
 "parto": "2025-03-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3730,
@@ -27071,7 +27097,8 @@
 "data": "2025-04-10",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3334,
@@ -27417,7 +27444,8 @@
 "data": "2025-05-01",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3034,
@@ -27809,7 +27837,8 @@
 "data": "2025-06-05",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2612,
@@ -27820,7 +27849,8 @@
 "data": "2025-06-05",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3253,
@@ -27842,7 +27872,8 @@
 "data": "2025-06-05",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3464,
@@ -28306,7 +28337,8 @@
 "data": "2025-06-30",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3173,
@@ -28481,7 +28513,8 @@
 "data": "2025-07-09",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3651,
@@ -28629,7 +28662,8 @@
 "data": "2025-07-16",
 "status": "Sold",
 "parto": "2025-07-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3512,
@@ -28662,7 +28696,8 @@
 "data": "2025-07-16",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4236,
@@ -28901,7 +28936,8 @@
 "data": "2025-07-30",
 "status": "Fresca",
 "parto": "2026-09-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3586,
@@ -29095,7 +29131,8 @@
 "data": "2025-08-06",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4120,
@@ -29169,7 +29206,8 @@
 "data": "2025-08-13",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2787,
@@ -29180,7 +29218,8 @@
 "data": "2025-08-13",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2880,
@@ -29191,7 +29230,8 @@
 "data": "2025-08-13",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3066,
@@ -29298,7 +29338,8 @@
 "data": "2025-08-13",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2995,
@@ -29309,7 +29350,8 @@
 "data": "2025-08-14",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3728,
@@ -29557,7 +29599,8 @@
 "data": "2025-08-20",
 "status": "Sold",
 "parto": "2025-09-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4369,
@@ -29579,7 +29622,8 @@
 "data": "2025-08-20",
 "status": "Prenha",
 "parto": "2025-08-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4740,
@@ -29742,7 +29786,8 @@
 "data": "2025-08-27",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4345,
@@ -29786,7 +29831,8 @@
 "data": "2025-09-03",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2799,
@@ -29797,7 +29843,8 @@
 "data": "2025-09-03",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2912,
@@ -29808,7 +29855,8 @@
 "data": "2025-09-03",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3562,
@@ -29850,7 +29898,8 @@
 "data": "2025-09-03",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4024,
@@ -30120,7 +30169,8 @@
 "data": "2025-09-17",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2279,
@@ -30239,7 +30289,8 @@
 "data": "2025-09-24",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2493,
@@ -30304,7 +30355,8 @@
 "data": "2025-09-24",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4045,
@@ -30573,7 +30625,8 @@
 "data": "2025-10-02",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4428,
@@ -31129,7 +31182,8 @@
 "data": "2025-10-15",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4510,
@@ -31173,7 +31227,8 @@
 "data": "2025-10-22",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3227,
@@ -31184,7 +31239,8 @@
 "data": "2025-10-22",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3384,
@@ -31281,7 +31337,8 @@
 "data": "2025-10-22",
 "status": "Sold",
 "parto": "2025-11-10",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4359,
@@ -31412,7 +31469,8 @@
 "data": "2025-10-29",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3658,
@@ -31520,7 +31578,8 @@
 "data": "2025-11-05",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2362,
@@ -31834,7 +31893,8 @@
 "data": "2025-11-12",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2761,
@@ -32107,7 +32167,8 @@
 "data": "2025-11-21",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4386,
@@ -32216,7 +32277,8 @@
 "data": "2025-11-26",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2935,
@@ -32540,7 +32602,8 @@
 "data": "2025-12-09",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4192,
@@ -32672,7 +32735,8 @@
 "data": "2025-12-10",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3049,
@@ -33243,7 +33307,8 @@
 "data": "2025-12-24",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3176,
@@ -33276,7 +33341,8 @@
 "data": "2025-12-24",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 657,
@@ -33606,7 +33672,8 @@
 "data": "2026-01-07",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3065,
@@ -33628,7 +33695,8 @@
 "data": "2026-01-07",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3153,
@@ -34199,7 +34267,8 @@
 "data": "2026-01-21",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2581,
@@ -34276,7 +34345,8 @@
 "data": "2026-01-21",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3515,
@@ -34364,7 +34434,8 @@
 "data": "2026-01-21",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4144,
@@ -34484,7 +34555,8 @@
 "data": "2026-01-21",
 "status": "Prenha",
 "parto": "2026-01-29",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3459,
@@ -34506,7 +34578,8 @@
 "data": "2026-01-26",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 1571,
@@ -34561,7 +34634,8 @@
 "data": "2026-01-28",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3164,
@@ -34605,7 +34679,8 @@
 "data": "2026-01-28",
 "status": "Sold",
 "parto": "2026-02-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3533,
@@ -34942,7 +35017,8 @@
 "data": "2026-02-04",
 "status": "Bred",
 "parto": "2026-03-07",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3567,
@@ -35239,7 +35315,8 @@
 "data": "2026-02-10",
 "status": "Sold",
 "parto": "2026-09-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3199,
@@ -35371,7 +35448,8 @@
 "data": "2026-02-10",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3964,
@@ -35679,7 +35757,8 @@
 "data": "2026-02-10",
 "status": "Prenha",
 "parto": "2026-02-15",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3284,
@@ -35701,7 +35780,8 @@
 "data": "2026-02-18",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3646,
@@ -35756,7 +35836,8 @@
 "data": "2026-02-18",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3895,
@@ -35800,7 +35881,8 @@
 "data": "2026-02-18",
 "status": "Sold",
 "parto": "2026-02-23",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4050,
@@ -35822,7 +35904,8 @@
 "data": "2026-02-18",
 "status": "Fresca",
 "parto": "2026-09-05",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4353,
@@ -35844,7 +35927,8 @@
 "data": "2026-02-18",
 "status": "Prenha",
 "parto": "2026-03-12",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4574,
@@ -35866,7 +35950,8 @@
 "data": "2026-02-18",
 "status": "Prenha",
 "parto": "2026-03-01",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4643,
@@ -36107,7 +36192,8 @@
 "data": "2026-02-25",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4293,
@@ -36261,7 +36347,8 @@
 "data": "2026-02-25",
 "status": "Prenha",
 "parto": "2026-03-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4905,
@@ -36558,7 +36645,8 @@
 "data": "2026-03-05",
 "status": "Vazia",
 "parto": "2026-04-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 30424,
@@ -36569,7 +36657,8 @@
 "data": "2026-03-06",
 "status": "Prenha",
 "parto": "2026-05-16",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2688,
@@ -36591,7 +36680,8 @@
 "data": "2026-03-11",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3146,
@@ -36624,7 +36714,8 @@
 "data": "2026-03-11",
 "status": "Fresca",
 "parto": "2026-09-13",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4009,
@@ -36734,7 +36825,8 @@
 "data": "2026-03-11",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4772,
@@ -36844,7 +36936,8 @@
 "data": "2026-03-18",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3188,
@@ -36932,7 +37025,8 @@
 "data": "2026-03-18",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4078,
@@ -37196,7 +37290,8 @@
 "data": "2026-03-24",
 "status": "Fresca",
 "parto": "2026-10-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3395,
@@ -37207,7 +37302,8 @@
 "data": "2026-03-24",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4031,
@@ -37306,7 +37402,8 @@
 "data": "2026-03-25",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4114,
@@ -37537,7 +37634,8 @@
 "data": "2026-04-01",
 "status": "Fresca",
 "parto": "2026-10-20",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3096,
@@ -37548,7 +37646,8 @@
 "data": "2026-04-01",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3246,
@@ -37790,7 +37889,8 @@
 "data": "2026-04-08",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3090,
@@ -37801,7 +37901,8 @@
 "data": "2026-04-08",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3483,
@@ -37812,7 +37913,8 @@
 "data": "2026-04-08",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3671,
@@ -37900,7 +38002,8 @@
 "data": "2026-04-08",
 "status": "Prenha",
 "parto": "2026-05-07",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4179,
@@ -37966,7 +38069,8 @@
 "data": "2026-04-08",
 "status": "Prenha",
 "parto": "2026-04-11",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4912,
@@ -38153,7 +38257,8 @@
 "data": "2026-04-15",
 "status": "Prenha",
 "parto": "2026-04-20",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4924,
@@ -38230,7 +38335,8 @@
 "data": "2026-04-22",
 "status": "Bred",
 "parto": "2026-05-18",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3456,
@@ -38406,7 +38512,8 @@
 "data": "2026-04-22",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4755,
@@ -38472,7 +38579,8 @@
 "data": "2026-04-22",
 "status": "Bred",
 "parto": "2026-04-27",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5027,
@@ -38604,7 +38712,8 @@
 "data": "2026-04-29",
 "status": "Sold",
 "parto": "2026-09-27",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4148,
@@ -38615,7 +38724,8 @@
 "data": "2026-04-29",
 "status": "Fresca",
 "parto": "2026-10-19",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4240,
@@ -38714,7 +38824,8 @@
 "data": "2026-04-29",
 "status": "Prenha",
 "parto": "2026-05-23",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4918,
@@ -38725,7 +38836,8 @@
 "data": "2026-04-29",
 "status": "Prenha",
 "parto": "2026-05-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4936,
@@ -38846,7 +38958,8 @@
 "data": "2026-05-06",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3439,
@@ -38890,7 +39003,8 @@
 "data": "2026-05-06",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3888,
@@ -38901,7 +39015,8 @@
 "data": "2026-05-06",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3986,
@@ -39044,7 +39159,8 @@
 "data": "2026-05-06",
 "status": "Prenha",
 "parto": "2026-05-14",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5123,
@@ -39077,7 +39193,8 @@
 "data": "2026-05-12",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 1184,
@@ -39088,7 +39205,8 @@
 "data": "2026-05-13",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2886,
@@ -39099,7 +39217,8 @@
 "data": "2026-05-13",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2944,
@@ -39110,7 +39229,8 @@
 "data": "2026-05-13",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3338,
@@ -39121,7 +39241,8 @@
 "data": "2026-05-13",
 "status": "Fresca",
 "parto": "2026-10-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3393,
@@ -39176,7 +39297,8 @@
 "data": "2026-05-13",
 "status": "Prenha",
 "parto": "2026-06-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4047,
@@ -39220,7 +39342,8 @@
 "data": "2026-05-13",
 "status": "Vazia",
 "parto": "2026-06-01",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4231,
@@ -39275,7 +39398,8 @@
 "data": "2026-05-13",
 "status": "Bred",
 "parto": "2026-05-20",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4617,
@@ -39418,7 +39542,8 @@
 "data": "2026-05-20",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 1142,
@@ -39429,7 +39554,8 @@
 "data": "2026-05-20",
 "status": "Fresca",
 "parto": "2026-08-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3223,
@@ -39440,7 +39566,8 @@
 "data": "2026-05-20",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3481,
@@ -39462,7 +39589,8 @@
 "data": "2026-05-20",
 "status": "Bred",
 "parto": "2026-05-23",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3737,
@@ -39484,7 +39612,8 @@
 "data": "2026-05-20",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3975,
@@ -39715,7 +39844,8 @@
 "data": "2026-05-27",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3349,
@@ -39770,7 +39900,8 @@
 "data": "2026-05-27",
 "status": "DNB",
 "parto": "2026-08-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4391,
@@ -39902,7 +40033,8 @@
 "data": "2026-06-03",
 "status": "Fresca",
 "parto": "2026-10-15",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3291,
@@ -39968,7 +40100,8 @@
 "data": "2026-06-03",
 "status": "Fresca",
 "parto": "2026-10-06",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4361,
@@ -40133,7 +40266,8 @@
 "data": "2026-06-10",
 "status": "Fresca",
 "parto": "2026-09-01",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3676,
@@ -40144,7 +40278,8 @@
 "data": "2026-06-10",
 "status": "Bred",
 "parto": "2026-07-07",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3960,
@@ -40155,7 +40290,8 @@
 "data": "2026-06-10",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4061,
@@ -40265,7 +40401,8 @@
 "data": "2026-06-10",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5037,
@@ -40276,7 +40413,8 @@
 "data": "2026-06-10",
 "status": "Fresca",
 "parto": "2026-09-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5140,
@@ -40364,7 +40502,8 @@
 "data": "2026-06-11",
 "status": "Dry Bred",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 1200,
@@ -40386,7 +40525,8 @@
 "data": "2026-06-17",
 "status": "Fresca",
 "parto": "2026-08-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2224,
@@ -40397,7 +40537,8 @@
 "data": "2026-06-17",
 "status": "Fresca",
 "parto": "2026-09-23",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3654,
@@ -40408,7 +40549,8 @@
 "data": "2026-06-17",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4160,
@@ -40617,7 +40759,8 @@
 "data": "2026-06-18",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3226,
@@ -40639,7 +40782,8 @@
 "data": "2026-06-19",
 "status": "Fresca",
 "parto": "2026-08-26",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5147,
@@ -40650,7 +40794,8 @@
 "data": "2026-06-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4880,
@@ -40661,7 +40806,8 @@
 "data": "2026-06-20",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2183,
@@ -40683,7 +40829,8 @@
 "data": "2026-06-24",
 "status": "Fresca",
 "parto": "2026-09-26",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3218,
@@ -40705,7 +40852,8 @@
 "data": "2026-06-24",
 "status": "Fresca",
 "parto": "2026-10-09",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3422,
@@ -40716,7 +40864,8 @@
 "data": "2026-06-24",
 "status": "Fresca",
 "parto": "2026-09-23",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4004,
@@ -40738,7 +40887,8 @@
 "data": "2026-06-24",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4282,
@@ -40760,7 +40910,8 @@
 "data": "2026-06-24",
 "status": "Fresca",
 "parto": "2026-09-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5116,
@@ -40782,7 +40933,8 @@
 "data": "2026-06-25",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 892,
@@ -40793,7 +40945,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-08-29",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3510,
@@ -40815,7 +40968,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-08-27",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3983,
@@ -40826,7 +40980,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-08-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4063,
@@ -40848,7 +41003,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-10-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4146,
@@ -40870,7 +41026,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-08-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4214,
@@ -40881,7 +41038,8 @@
 "data": "2026-07-01",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4295,
@@ -40936,7 +41094,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-08-28",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4822,
@@ -40958,7 +41117,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-09-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4942,
@@ -40980,7 +41140,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-08-26",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5003,
@@ -41002,7 +41163,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-08-29",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5088,
@@ -41024,7 +41186,8 @@
 "data": "2026-07-01",
 "status": "Fresca",
 "parto": "2026-08-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3335,
@@ -41035,7 +41198,8 @@
 "data": "2026-07-06",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4229,
@@ -41046,7 +41210,8 @@
 "data": "2026-07-06",
 "status": "Fresca",
 "parto": "2026-10-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2521,
@@ -41057,7 +41222,8 @@
 "data": "2026-07-08",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3278,
@@ -41068,7 +41234,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-09-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3526,
@@ -41079,7 +41246,8 @@
 "data": "2026-07-08",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3575,
@@ -41090,7 +41258,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-08-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3843,
@@ -41101,7 +41270,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-09-05",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3901,
@@ -41112,7 +41282,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-09-01",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4051,
@@ -41123,7 +41294,8 @@
 "data": "2026-07-08",
 "status": "Dry DNB",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4085,
@@ -41134,7 +41306,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-08-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4090,
@@ -41145,7 +41318,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-08-28",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4118,
@@ -41156,7 +41330,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-09-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4211,
@@ -41167,7 +41342,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-09-01",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4225,
@@ -41189,7 +41365,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-09-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4338,
@@ -41211,7 +41388,8 @@
 "data": "2026-07-08",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4464,
@@ -41222,7 +41400,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-09-06",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4490,
@@ -41233,7 +41412,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-08-27",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4857,
@@ -41277,7 +41457,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-08-31",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5069,
@@ -41288,7 +41469,8 @@
 "data": "2026-07-08",
 "status": "Dry Bred",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 5192,
@@ -41299,7 +41481,8 @@
 "data": "2026-07-08",
 "status": "Prenha",
 "parto": "2026-07-15",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5211,
@@ -41310,7 +41493,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-08-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5235,
@@ -41321,7 +41505,8 @@
 "data": "2026-07-08",
 "status": "Fresca",
 "parto": "2026-08-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5792,
@@ -41332,7 +41517,8 @@
 "data": "2026-07-08",
 "status": "Bred",
 "parto": "2026-08-19",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2792,
@@ -41343,7 +41529,8 @@
 "data": "2026-07-15",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3706,
@@ -41354,7 +41541,8 @@
 "data": "2026-07-15",
 "status": "Sold",
 "parto": "2026-08-01",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3923,
@@ -41365,7 +41553,8 @@
 "data": "2026-07-15",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4187,
@@ -41376,7 +41565,8 @@
 "data": "2026-07-15",
 "status": "Fresca",
 "parto": "2026-09-16",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4297,
@@ -41387,7 +41577,8 @@
 "data": "2026-07-15",
 "status": "Fresca",
 "parto": "2026-09-07",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4722,
@@ -41398,7 +41589,8 @@
 "data": "2026-07-15",
 "status": "Fresca",
 "parto": "2026-09-12",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4870,
@@ -41409,7 +41601,8 @@
 "data": "2026-07-15",
 "status": "Fresca",
 "parto": "2026-09-09",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4877,
@@ -41420,7 +41613,8 @@
 "data": "2026-07-15",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4906,
@@ -41442,7 +41636,8 @@
 "data": "2026-07-15",
 "status": "Fresca",
 "parto": "2026-09-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5135,
@@ -41453,7 +41648,8 @@
 "data": "2026-07-15",
 "status": "Fresca",
 "parto": "2026-09-09",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5217,
@@ -41464,7 +41660,8 @@
 "data": "2026-07-15",
 "status": "Fresca",
 "parto": "2026-08-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3150,
@@ -41475,7 +41672,8 @@
 "data": "2026-07-22",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3261,
@@ -41486,7 +41684,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-20",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3458,
@@ -41497,7 +41696,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-15",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3722,
@@ -41508,7 +41708,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-11",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3764,
@@ -41519,7 +41720,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3903,
@@ -41530,7 +41732,8 @@
 "data": "2026-07-22",
 "status": "Sold",
 "parto": "2026-08-26",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3948,
@@ -41541,7 +41744,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-14",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4271,
@@ -41552,7 +41756,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-14",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4323,
@@ -41563,7 +41768,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-12",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4366,
@@ -41574,7 +41780,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-08",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4443,
@@ -41585,7 +41792,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-18",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4825,
@@ -41596,7 +41804,8 @@
 "data": "2026-07-22",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4969,
@@ -41607,7 +41816,8 @@
 "data": "2026-07-22",
 "status": "Sold",
 "parto": "2026-09-14",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4976,
@@ -41618,7 +41828,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-12",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4999,
@@ -41629,7 +41840,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-15",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5005,
@@ -41640,7 +41852,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-13",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5020,
@@ -41651,7 +41864,8 @@
 "data": "2026-07-22",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5033,
@@ -41662,7 +41876,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-11",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5183,
@@ -41673,7 +41888,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-09",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5252,
@@ -41684,7 +41900,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5291,
@@ -41695,7 +41912,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5404,
@@ -41706,7 +41924,8 @@
 "data": "2026-07-22",
 "status": "Fresca",
 "parto": "2026-09-08",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2540,
@@ -41717,7 +41936,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-28",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3070,
@@ -41728,7 +41948,8 @@
 "data": "2026-07-29",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3712,
@@ -41739,7 +41960,8 @@
 "data": "2026-07-29",
 "status": "Dry DNB",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4169,
@@ -41750,7 +41972,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-19",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4308,
@@ -41761,7 +41984,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4409,
@@ -41772,7 +41996,8 @@
 "data": "2026-07-29",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4458,
@@ -41783,7 +42008,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-23",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4777,
@@ -41794,7 +42020,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4856,
@@ -41805,7 +42032,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-29",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4878,
@@ -41816,7 +42044,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-07",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5145,
@@ -41827,7 +42056,8 @@
 "data": "2026-07-29",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5224,
@@ -41838,7 +42068,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5240,
@@ -41849,7 +42080,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-26",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5249,
@@ -41860,7 +42092,8 @@
 "data": "2026-07-29",
 "status": "Fresca",
 "parto": "2026-09-13",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 218,
@@ -41871,7 +42104,8 @@
 "data": "2026-08-01",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 2947,
@@ -41882,7 +42116,8 @@
 "data": "2026-08-05",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3569,
@@ -41893,7 +42128,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-10-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3742,
@@ -41904,7 +42140,8 @@
 "data": "2026-08-05",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4105,
@@ -41915,7 +42152,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-10-07",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4209,
@@ -41926,7 +42164,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-29",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4232,
@@ -41937,7 +42176,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-10-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4383,
@@ -41948,7 +42188,8 @@
 "data": "2026-08-05",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4387,
@@ -41959,7 +42200,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-28",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4398,
@@ -41970,7 +42212,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4401,
@@ -41981,7 +42224,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-10-01",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4422,
@@ -41992,7 +42236,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-28",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4506,
@@ -42003,7 +42248,8 @@
 "data": "2026-08-05",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4562,
@@ -42014,7 +42260,8 @@
 "data": "2026-08-05",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4868,
@@ -42025,7 +42272,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-10-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4927,
@@ -42036,7 +42284,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-22",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4962,
@@ -42047,7 +42296,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5090,
@@ -42058,7 +42308,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-10-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5092,
@@ -42069,7 +42320,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5124,
@@ -42080,7 +42332,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-27",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5214,
@@ -42091,7 +42344,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5239,
@@ -42102,7 +42356,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-10-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5242,
@@ -42113,7 +42368,8 @@
 "data": "2026-08-05",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5293,
@@ -42124,7 +42380,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-27",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5302,
@@ -42135,7 +42392,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-27",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5334,
@@ -42146,7 +42404,8 @@
 "data": "2026-08-05",
 "status": "Fresca",
 "parto": "2026-09-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 1202,
@@ -42157,7 +42416,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3163,
@@ -42168,7 +42428,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-12",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3366,
@@ -42179,7 +42440,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-07",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3397,
@@ -42190,7 +42452,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-06",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3443,
@@ -42201,7 +42464,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3653,
@@ -42212,7 +42476,8 @@
 "data": "2026-08-12",
 "status": "Sold",
 "parto": "2026-10-11",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3838,
@@ -42223,7 +42488,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-08",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4075,
@@ -42234,7 +42500,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-05",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4136,
@@ -42245,7 +42512,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-02",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4177,
@@ -42256,7 +42524,8 @@
 "data": "2026-08-12",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4313,
@@ -42267,7 +42536,8 @@
 "data": "2026-08-12",
 "status": "Sold",
 "parto": "2026-10-06",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4332,
@@ -42278,7 +42548,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-13",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4393,
@@ -42289,7 +42560,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4465,
@@ -42300,7 +42572,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-09",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4836,
@@ -42311,7 +42584,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-12",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4842,
@@ -42322,7 +42596,8 @@
 "data": "2026-08-12",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4978,
@@ -42333,7 +42608,8 @@
 "data": "2026-08-12",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 5001,
@@ -42344,7 +42620,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-09-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5093,
@@ -42355,7 +42632,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-09-19",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5253,
@@ -42366,7 +42644,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5304,
@@ -42377,7 +42656,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-10-01",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5311,
@@ -42388,7 +42668,8 @@
 "data": "2026-08-12",
 "status": "Fresca",
 "parto": "2026-09-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5133,
@@ -42399,7 +42680,8 @@
 "data": "2026-08-13",
 "status": "Fresca",
 "parto": "2026-09-30",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4269,
@@ -42410,7 +42692,8 @@
 "data": "2026-08-18",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4482,
@@ -42421,7 +42704,8 @@
 "data": "2026-08-18",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2964,
@@ -42432,7 +42716,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-15",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2973,
@@ -42443,7 +42728,8 @@
 "data": "2026-08-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3577,
@@ -42454,7 +42740,8 @@
 "data": "2026-08-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3626,
@@ -42465,7 +42752,8 @@
 "data": "2026-08-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3958,
@@ -42476,7 +42764,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-09",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4272,
@@ -42487,7 +42776,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-09-08",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4275,
@@ -42498,7 +42788,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-11",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4330,
@@ -42509,7 +42800,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-06",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4446,
@@ -42520,7 +42812,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4452,
@@ -42531,7 +42824,8 @@
 "data": "2026-08-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4491,
@@ -42542,7 +42836,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4533,
@@ -42553,7 +42848,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-14",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4610,
@@ -42564,7 +42860,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-05",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4630,
@@ -42575,7 +42872,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-18",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4707,
@@ -42586,7 +42884,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4787,
@@ -42597,7 +42896,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4920,
@@ -42608,7 +42908,8 @@
 "data": "2026-08-19",
 "status": "Fresca",
 "parto": "2026-10-10",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2987,
@@ -42619,7 +42920,8 @@
 "data": "2026-08-26",
 "status": "Sold",
 "parto": "2026-10-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3028,
@@ -42630,7 +42932,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-19",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3123,
@@ -42641,7 +42944,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3386,
@@ -42652,7 +42956,8 @@
 "data": "2026-08-26",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3753,
@@ -42663,7 +42968,8 @@
 "data": "2026-08-26",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4055,
@@ -42674,7 +42980,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-16",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4180,
@@ -42685,7 +42992,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-09",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4358,
@@ -42696,7 +43004,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-19",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4378,
@@ -42707,7 +43016,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-10",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4484,
@@ -42718,7 +43028,8 @@
 "data": "2026-08-26",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5046,
@@ -42729,7 +43040,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5055,
@@ -42740,7 +43052,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5081,
@@ -42751,7 +43064,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5095,
@@ -42762,7 +43076,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5184,
@@ -42773,7 +43088,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-13",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5278,
@@ -42784,7 +43100,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-09-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5308,
@@ -42795,7 +43112,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-16",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5318,
@@ -42806,7 +43124,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-17",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5337,
@@ -42817,7 +43136,8 @@
 "data": "2026-08-26",
 "status": "Fresca",
 "parto": "2026-10-16",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5447,
@@ -42828,7 +43148,8 @@
 "data": "2026-08-26",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3962,
@@ -42839,7 +43160,8 @@
 "data": "2026-08-27",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2997,
@@ -42850,7 +43172,8 @@
 "data": "2026-09-02",
 "status": "Sold",
 "parto": "2026-09-18",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3009,
@@ -42861,7 +43184,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-15",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3350,
@@ -42872,7 +43196,8 @@
 "data": "2026-09-02",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3693,
@@ -42883,7 +43208,8 @@
 "data": "2026-09-02",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3728,
@@ -42894,7 +43220,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-22",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4181,
@@ -42905,7 +43232,8 @@
 "data": "2026-09-02",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4382,
@@ -42916,7 +43244,8 @@
 "data": "2026-09-02",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4556,
@@ -42927,7 +43256,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4571,
@@ -42938,7 +43268,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4723,
@@ -42949,7 +43280,8 @@
 "data": "2026-09-02",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4748,
@@ -42960,7 +43292,8 @@
 "data": "2026-09-02",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4879,
@@ -42971,7 +43304,8 @@
 "data": "2026-09-02",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 5132,
@@ -42982,7 +43316,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-20",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5157,
@@ -42993,7 +43328,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-23",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5179,
@@ -43004,7 +43340,8 @@
 "data": "2026-09-02",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5195,
@@ -43015,7 +43352,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5209,
@@ -43026,7 +43364,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-03",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5227,
@@ -43037,7 +43376,8 @@
 "data": "2026-09-02",
 "status": "Fresca",
 "parto": "2026-10-04",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3297,
@@ -43048,7 +43388,8 @@
 "data": "2026-09-11",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3376,
@@ -43059,7 +43400,8 @@
 "data": "2026-09-11",
 "status": "Fresca",
 "parto": "2026-10-26",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3860,
@@ -43070,7 +43412,8 @@
 "data": "2026-09-11",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4083,
@@ -43081,7 +43424,8 @@
 "data": "2026-09-11",
 "status": "Fresca",
 "parto": "2026-10-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4228,
@@ -43092,7 +43436,8 @@
 "data": "2026-09-11",
 "status": "Fresca",
 "parto": "2026-10-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4322,
@@ -43103,7 +43448,8 @@
 "data": "2026-09-11",
 "status": "Fresca",
 "parto": "2026-10-25",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4324,
@@ -43114,7 +43460,8 @@
 "data": "2026-09-11",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4469,
@@ -43125,7 +43472,8 @@
 "data": "2026-09-11",
 "status": "Fresca",
 "parto": "2026-10-21",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4865,
@@ -43136,7 +43484,8 @@
 "data": "2026-09-11",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4933,
@@ -43147,7 +43496,8 @@
 "data": "2026-09-11",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4998,
@@ -43158,7 +43508,8 @@
 "data": "2026-09-11",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 5277,
@@ -43169,7 +43520,8 @@
 "data": "2026-09-11",
 "status": "Fresca",
 "parto": "2026-10-24",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3074,
@@ -43180,7 +43532,8 @@
 "data": "2026-09-15",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3574,
@@ -43191,7 +43544,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3985,
@@ -43202,7 +43556,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4155,
@@ -43213,7 +43568,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4190,
@@ -43224,7 +43580,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4287,
@@ -43235,7 +43592,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4509,
@@ -43246,7 +43604,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4624,
@@ -43257,7 +43616,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5119,
@@ -43268,7 +43628,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5194,
@@ -43279,7 +43640,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5207,
@@ -43290,7 +43652,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5279,
@@ -43301,7 +43664,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5409,
@@ -43312,7 +43676,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5427,
@@ -43323,7 +43688,8 @@
 "data": "2026-09-16",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4210,
@@ -43334,7 +43700,8 @@
 "data": "2026-09-17",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5152,
@@ -43345,7 +43712,8 @@
 "data": "2026-09-17",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5171,
@@ -43356,7 +43724,8 @@
 "data": "2026-09-17",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3066,
@@ -43367,7 +43736,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3250,
@@ -43378,7 +43748,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3401,
@@ -43389,7 +43760,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3579,
@@ -43400,7 +43772,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4102,
@@ -43411,7 +43784,8 @@
 "data": "2026-09-23",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4176,
@@ -43422,7 +43796,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4223,
@@ -43433,7 +43808,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4400,
@@ -43444,7 +43820,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4418,
@@ -43455,7 +43832,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4485,
@@ -43466,7 +43844,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4514,
@@ -43477,7 +43856,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4631,
@@ -43488,7 +43868,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4817,
@@ -43499,7 +43880,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5072,
@@ -43510,7 +43892,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5342,
@@ -43521,7 +43904,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5350,
@@ -43532,7 +43916,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5422,
@@ -43543,7 +43928,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5423,
@@ -43554,7 +43940,8 @@
 "data": "2026-09-23",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2643,
@@ -43565,7 +43952,8 @@
 "data": "2026-09-28",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3334,
@@ -43576,7 +43964,8 @@
 "data": "2026-09-28",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4006,
@@ -43587,7 +43976,8 @@
 "data": "2026-09-29",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5320,
@@ -43598,7 +43988,8 @@
 "data": "2026-09-29",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3428,
@@ -43609,7 +44000,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3763,
@@ -43620,7 +44012,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4101,
@@ -43631,7 +44024,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4163,
@@ -43642,7 +44036,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR ASSOCIADO"
 },
 {
 "vaca": 4346,
@@ -43653,7 +44048,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4408,
@@ -43664,7 +44060,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4507,
@@ -43675,7 +44072,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4591,
@@ -43686,7 +44084,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4627,
@@ -43697,7 +44096,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4753,
@@ -43708,7 +44108,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5006,
@@ -43719,7 +44120,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5150,
@@ -43730,7 +44132,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5158,
@@ -43741,7 +44144,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR ASSOCIADO"
 },
 {
 "vaca": 5200,
@@ -43752,7 +44156,8 @@
 "data": "2026-09-30",
 "status": "Fresca",
 "parto": "2026-10-14",
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5218,
@@ -43763,7 +44168,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5223,
@@ -43774,7 +44180,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5228,
@@ -43785,7 +44192,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5231,
@@ -43796,7 +44204,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5276,
@@ -43807,7 +44216,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5292,
@@ -43818,7 +44228,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5298,
@@ -43829,7 +44240,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5301,
@@ -43840,7 +44252,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5329,
@@ -43851,7 +44264,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5347,
@@ -43862,7 +44276,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR ASSOCIADO"
 },
 {
 "vaca": 5395,
@@ -43873,7 +44288,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5434,
@@ -43884,7 +44300,8 @@
 "data": "2026-09-30",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 2225,
@@ -43895,7 +44312,8 @@
 "data": "2026-10-01",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4038,
@@ -43906,7 +44324,8 @@
 "data": "2026-10-01",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3053,
@@ -43917,7 +44336,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3590,
@@ -43928,7 +44348,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4041,
@@ -43939,7 +44360,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4201,
@@ -43950,7 +44372,8 @@
 "data": "2026-10-07",
 "status": "Sold",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4224,
@@ -43961,7 +44384,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4263,
@@ -43972,7 +44396,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4267,
@@ -43983,7 +44408,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4600,
@@ -43994,7 +44420,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5050,
@@ -44005,7 +44432,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5118,
@@ -44016,7 +44444,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5127,
@@ -44027,7 +44456,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5163,
@@ -44038,7 +44468,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 5212,
@@ -44049,7 +44480,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5267,
@@ -44060,7 +44492,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5299,
@@ -44071,7 +44504,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5313,
@@ -44082,7 +44516,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5468,
@@ -44093,7 +44528,8 @@
 "data": "2026-10-07",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4444,
@@ -44104,7 +44540,8 @@
 "data": "2026-10-09",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3095,
@@ -44115,7 +44552,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 3543,
@@ -44126,7 +44564,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 3700,
@@ -44137,7 +44576,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 3784,
@@ -44148,7 +44588,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
 },
 {
 "vaca": 3952,
@@ -44159,7 +44600,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 4305,
@@ -44170,7 +44612,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4427,
@@ -44181,7 +44624,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 4428,
@@ -44192,7 +44636,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 4468,
@@ -44203,7 +44648,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4488,
@@ -44214,7 +44660,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 4518,
@@ -44225,7 +44672,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4520,
@@ -44236,7 +44684,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4524,
@@ -44247,7 +44696,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4584,
@@ -44258,7 +44708,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 4594,
@@ -44269,7 +44720,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
 },
 {
 "vaca": 4615,
@@ -44280,7 +44732,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
 },
 {
 "vaca": 4683,
@@ -44291,7 +44744,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4690,
@@ -44302,7 +44756,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 4790,
@@ -44313,7 +44768,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4897,
@@ -44324,7 +44780,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4947,
@@ -44335,7 +44792,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
 },
 {
 "vaca": 5112,
@@ -44346,7 +44804,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
 },
 {
 "vaca": 5215,
@@ -44357,7 +44816,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
 },
 {
 "vaca": 5261,
@@ -44368,7 +44828,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5272,
@@ -44379,7 +44840,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
 },
 {
 "vaca": 5306,
@@ -44390,7 +44852,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
 },
 {
 "vaca": 5317,
@@ -44401,7 +44864,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5385,
@@ -44412,7 +44876,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5399,
@@ -44423,7 +44888,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 5432,
@@ -44434,7 +44900,8 @@
 "data": "2026-10-14",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3174,
@@ -44445,7 +44912,8 @@
 "data": "2026-10-15",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3908,
@@ -44456,7 +44924,8 @@
 "data": "2026-10-15",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4481,
@@ -44467,7 +44936,8 @@
 "data": "2026-10-15",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4576,
@@ -44478,7 +44948,8 @@
 "data": "2026-10-15",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4813,
@@ -44489,7 +44960,8 @@
 "data": "2026-10-15",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3711,
@@ -44500,7 +44972,8 @@
 "data": "2026-10-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3739,
@@ -44511,7 +44984,8 @@
 "data": "2026-10-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3929,
@@ -44522,7 +44996,8 @@
 "data": "2026-10-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 4560,
@@ -44533,7 +45008,8 @@
 "data": "2026-10-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4665,
@@ -44544,7 +45020,8 @@
 "data": "2026-10-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 5340,
@@ -44555,7 +45032,8 @@
 "data": "2026-10-19",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 },
 {
 "vaca": 3513,
@@ -44566,7 +45044,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
 },
 {
 "vaca": 3955,
@@ -44577,7 +45056,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
 },
 {
 "vaca": 4095,
@@ -44588,7 +45068,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
 },
 {
 "vaca": 4120,
@@ -44599,7 +45080,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
 },
 {
 "vaca": 4186,
@@ -44610,7 +45092,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetável"
 },
 {
 "vaca": 4236,
@@ -44621,7 +45104,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef+tilofor injetavel"
 },
 {
 "vaca": 4285,
@@ -44632,7 +45116,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
 },
 {
 "vaca": 4298,
@@ -44643,7 +45128,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
 },
 {
 "vaca": 4314,
@@ -44654,7 +45140,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
 },
 {
 "vaca": 4477,
@@ -44665,7 +45152,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
 },
 {
 "vaca": 4512,
@@ -44676,7 +45164,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
 },
 {
 "vaca": 4523,
@@ -44687,7 +45176,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef+tilofor injetavel"
 },
 {
 "vaca": 4553,
@@ -44698,7 +45188,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 4590,
@@ -44709,7 +45200,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef+tilofor injetavel"
 },
 {
 "vaca": 4593,
@@ -44720,7 +45212,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
 },
 {
 "vaca": 4612,
@@ -44731,7 +45224,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetável"
 },
 {
 "vaca": 4613,
@@ -44742,7 +45236,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
 },
 {
 "vaca": 4890,
@@ -44753,7 +45248,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
 },
 {
 "vaca": 5129,
@@ -44764,7 +45260,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5170,
@@ -44775,7 +45272,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef+tilofor injetavel"
 },
 {
 "vaca": 5176,
@@ -44786,7 +45284,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
 },
 {
 "vaca": 5216,
@@ -44797,7 +45296,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-10-27.xlsx",
+"nota": null
 },
 {
 "vaca": 5246,
@@ -44808,7 +45308,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef+tilofor injetavel"
 },
 {
 "vaca": 5251,
@@ -44819,7 +45320,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef+tilofor injetavel"
 },
 {
 "vaca": 5357,
@@ -44830,7 +45332,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
 },
 {
 "vaca": 5397,
@@ -44841,7 +45344,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
 },
 {
 "vaca": 5418,
@@ -44852,7 +45356,8 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
 },
 {
 "vaca": 5556,
@@ -44863,7 +45368,1280 @@
 "data": "2026-10-21",
 "status": "Dry",
 "parto": null,
-"fonte": "secagens_2026-10-27.xlsx"
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "ciprolac+benzafort injetavel"
+},
+{
+"vaca": 3394,
+"lote": null,
+"del_": null,
+"lact": 4,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3591,
+"lote": null,
+"del_": null,
+"lact": 4,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3594,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 3834,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 3933,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 4008,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 4326,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4329,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4432,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4534,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 4703,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 4762,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 5128,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5285,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 5407,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5419,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5426,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-10-28",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5433,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-10-30",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "solucef"
+},
+{
+"vaca": 3637,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 3665,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 3780,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 3852,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4017,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4278,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4386,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "tilofor"
+},
+{
+"vaca": 4397,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "tilofor"
+},
+{
+"vaca": 4459,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 5103,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "tilofor"
+},
+{
+"vaca": 5167,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "tilofor"
+},
+{
+"vaca": 5191,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5245,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "tilofor"
+},
+{
+"vaca": 5309,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "tilofor"
+},
+{
+"vaca": 5383,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5398,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 5413,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5445,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 5450,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Cefa-Dri",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "tilofor"
+},
+{
+"vaca": 5674,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-04",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3295,
+"lote": null,
+"del_": null,
+"lact": 4,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-06",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4416,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-06",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3597,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 3767,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4164,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 4192,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 4339,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 4376,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4389,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 4394,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 4492,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4626,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 4984,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 5099,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5262,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5270,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5315,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 5435,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 5449,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5451,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 5467,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "BENZAFORT"
+},
+{
+"vaca": 5511,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 5516,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-11",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 2862,
+"lote": null,
+"del_": null,
+"lact": 4,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 3631,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 3685,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 3967,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4044,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4294,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4319,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4544,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4567,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4651,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 4658,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 5359,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 5483,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 5665,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "INTRASEC PLUS",
+"data": "2026-11-18",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "benzafort"
+},
+{
+"vaca": 2875,
+"lote": null,
+"del_": null,
+"lact": 4,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3478,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3765,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 3848,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3855,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 3883,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3887,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3906,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 3907,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3979,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 3999,
+"lote": null,
+"del_": null,
+"lact": 3,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 4045,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4302,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4309,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4406,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4447,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin Extra",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4648,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4691,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 4913,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 4932,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5096,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 5220,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5284,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 5323,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 5344,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5428,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5490,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Orbenin DC",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 5493,
+"lote": null,
+"del_": null,
+"lact": 1,
+"produto": "Ciprolac Vaca Seca",
+"data": "2026-11-25",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": "TILOFOR"
+},
+{
+"vaca": 4337,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-26",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4531,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-26",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
+},
+{
+"vaca": 4881,
+"lote": null,
+"del_": null,
+"lact": 2,
+"produto": "Orbenin DC",
+"data": "2026-11-26",
+"status": null,
+"parto": null,
+"fonte": "secagens_2026-12-01.xlsx",
+"nota": null
 }
 ],
 "doencas": [

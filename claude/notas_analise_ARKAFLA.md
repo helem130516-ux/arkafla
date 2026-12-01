@@ -415,3 +415,8 @@
   - Entre controles (17/10–20/11): 106 tratamentos (+19), 5,8/100 vacas/30 d.
   - Tratadas 01–20/11 (45 vacas) no controle 20/11: 15 crônicas, 13 NI, 8 fora do controle (lote 10?); lote 6 = 13.
   - Inconsistências: 3520 MASTJET início 13/10 com fim 16/11 (provável 13/11); 1746 fim 26/05 antes do início 23/06; produto "Mastite clinica" sem nome (19 em nov); grafias mastjet/MASTJET, mastgen/MASTGEN. Aba SECAGEM só até 21/10.
+- Vacas secas em 01/12/2026 (exportação "Últimas secagens", 214 vacas) → dados/secagem/secagens_2026-12-01.xlsx. Leitor aceita DATA SECA em texto e guarda NotaSecagem (injetáveis: benzafort 47+11, tilofor 33, solucef 9, solucef+tilofor 6).
+  - Histórico de secagens 1.836 → 1.942 (até 26/11). Out 87, nov 88 nesta lista; nenhuma vaca aparece em controle depois da secagem (consistente).
+  - 16 vacas secas há mais de 120 dias (abr–jul/26: 3483, 4745, 3223, 3746, 3960, 4714, 2521, 3526, 4051, 5069, 2792, 3923, 4877, 3150, 3070, 218) → conferir situação.
+  - Último controle antes da secagem ≥200: out 41/87, nov 38/88. 4224 (07/10) sem produto.
+  - Eficiência de secagem refeita (último controle 20/11): média 37% infectadas, cura 71%, NI pós-parto 20%, novilhas 22% (nov/26 39%, n=28).

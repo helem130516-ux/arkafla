@@ -55,13 +55,19 @@ for _f in sorted(_glob.glob("dados/secagem/*.xlsx")):
     _H = [c.value for c in _ws[1]]
     for _row in _ws.iter_rows(min_row=2, values_only=True):
         r = dict(zip(_H, _row))
+        if isinstance(r.get("DATA SECA"), str) and len(r["DATA SECA"].strip()) == 10:
+            try:
+                r["DATA SECA"] = dt.datetime.fromisoformat(r["DATA SECA"].strip())
+            except ValueError:
+                pass
         if not isinstance(r.get("DATA SECA"), dt.datetime) or r.get("Brinco") in NUL:
             continue
         pt = r.get("DtÚltParto")
         pt = d(pt) if isinstance(pt, dt.datetime) and pt > r["DATA SECA"] else None
         k = (int(r["Brinco"]), d(r["DATA SECA"]))
         novo = dict(vaca=k[0], lote=r.get("Lote"), del_=r.get("DEL"), lact=r.get("LACT"), produto=str(r.get("ÚltTratSeca") or "").strip(),
-                    data=k[1], status=r.get("StatRepro"), parto=pt, fonte=_f.split("/")[-1])
+                    data=k[1], status=r.get("StatRepro"), parto=pt, fonte=_f.split("/")[-1],
+                    nota=str(r.get("NotaSecagem") or "").strip() or None)
         if k in _chave:
             _chave[k].update({kk: vv for kk, vv in novo.items() if vv not in (None, "")})
         else:

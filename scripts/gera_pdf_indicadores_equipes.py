@@ -149,9 +149,9 @@ def folha(n, nome, titulo, pergunta, valor, unid, meta, alerta, sub, graf_t, gra
     numerada = any(a[:1].isdigit() for a in acoes)
     li = '<li style="list-style:none;margin-left:-14px">' if numerada else "<li>"
     acoes_html = "".join(f"{li}{a}</li>" for a in acoes)
-    meta_txt = f"abaixo de {br(meta)}{unid}" if estrito else f"até {br(meta)}{unid}"
+    meta_txt = f"&lt; {br(meta)}{unid}" if estrito else f"até {br(meta)}{unid}"
     bom_txt = f"Bom &lt; {br(meta)}{unid}" if estrito else f"Bom ≤ {br(meta)}{unid}"
-    lm = f'<span class="lm">– – – meta {br(meta)}{unid}</span>'
+    lm = f'<span class="lm">– – – meta {"&lt; " if estrito else ""}{br(meta)}{unid}</span>'
     g2 = f'<h2 style="margin-top:6px">{graf2_t} {lm}</h2>{graf2}' if graf2 else ""
     html = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{titulo}</title><style>
 @page{{size:A4 landscape;margin:9mm 11mm}} *{{box-sizing:border-box}}

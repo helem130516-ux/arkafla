@@ -89,9 +89,6 @@ def folha(n, nome, titulo, chave, unid, dec, top, meta, alerta, menor_melhor, ex
         else:
             mv, bom, at, ag = f"≥ {br(meta, 0)}", f"Bom ≥ {br(meta, 0)}", f"Atenção {br(alerta, 0)}–{br(meta - 1, 0)}", f"Agir &lt; {br(alerta, 0)}"
         meta_html = (f'<div class="meta"><div class="ml">Meta</div><div class="mv">{mv}{unid if menor_melhor else ""}<small style="font-size:16px"> {"" if menor_melhor else unid}</small></div>'
-                     f'<div class="fx"><span style="background:{VERDE[0]};color:{VERDE[1]}">{bom}</span>'
-                     f'<span style="background:{AMAR[0]};color:{AMAR[1]}">{at}</span>'
-                     f'<span style="background:{VERM[0]};color:{VERM[1]}">{ag}</span></div>'
                      f'<div class="mr">Média das equipes: <b>{br(reb, dec)} {unid}</b></div></div>')
     else:
         meta_html = (f'<div class="meta"><div class="ml">Meta</div><div class="mv" style="font-size:30px">a definir</div>'

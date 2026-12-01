@@ -449,3 +449,4 @@
   - Out/26: bimodal E1 6,8 · E2 5,2 · E3 6,9 (média 6,3%; meta sugerida < 10%, atenção 10–12); vacas/h E1 326 · E2 317 · E3 319 (meta a definir). Tendência no ano: bimodal ~10% (jan, fev, mai) → 6,3%; vacas/h 291 → 320.
 - Meta bimodal da fazenda: < 8% (atenção 8–10, agir > 10). Out/26 todas as equipes na meta; acima de 8% em jan, fev, mai (todas), jul (E1, E3), ago (E3) e set (E3).
 - Meta vacas/hora no carrossel: ≥ 300 (atenção 280–299, agir < 280). Jan–mai/26 todas as equipes abaixo de 300; desde jun/26 acima (exceto E3 em set = 299,5).
+- Faixas Bom/Atenção/Agir retiradas do quadro de metas de todas as folhas (Ind1–Ind6) e do quadro geral (pedido 01/12/2026); cores continuam indicando a situação.

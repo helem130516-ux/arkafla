@@ -146,7 +146,7 @@ for i, e in enumerate(ev):
 g += "</svg>"
 
 metas = "".join(
-    f'<tr><td>{t}</td><td class="mv">{"&lt;" if k in ESTRITO else "≤"} {METAS[k][0]}{u}</td><td class="ma">{METAS[k][0]}–{METAS[k][1]}{u}</td><td class="mr">&gt; {METAS[k][1]}{u}</td></tr>'
+    f'<tr><td>{t}</td><td class="mv">{"&lt;" if k in ESTRITO else "≤"} {METAS[k][0]}{u}</td></tr>'
     for k, t, u in (("el", "Vacas com CCS ≥ 200", "%"), ("ni", "Novas infecções", "%"), ("cr", "Crônicas", "%"),
                     ("cl", "Mastite clínica /100 vacas/30 d", ""), ("pp", "Pós-parto ≥ 200 no 1º controle", "%"),
                     ("hq", "Tetos com hiperqueratose 3–4", "%"), ("tq", "CCS real do tanque", ""), ("cpp", "CPP real do tanque", "")))
@@ -196,7 +196,7 @@ footer{{border-top:1px solid #9aa39d;margin-top:4px;padding-top:3px;font-size:8.
 <div class="leg"><span><i style="background:#C0392B"></i>vacas com CCS ≥ 200</span><span><i style="background:#1B3A6B"></i>novas infecções</span><span style="color:#5e6b63">tracejado = meta</span></div>{g}
 </div><div>
 <h2>Metas de referência</h2>
-<table class="mt"><thead><tr><th>Indicador</th><th>Bom</th><th>Atenção</th><th>Agir</th></tr></thead><tbody>{metas}</tbody></table>
+<table class="mt"><thead><tr><th>Indicador</th><th>Meta</th></tr></thead><tbody>{metas}</tbody></table>
 <h2 style="margin-top:7px">Rotina que faz diferença</h2>
 <table class="rot"><tbody>{rot}</tbody></table>
 </div></div>

@@ -184,7 +184,7 @@ footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:9.
 <div class="rt">Resultado de <b>{sub["quando"]}</b><br>Rebanho 70105</div></header>
 <div class="top"><div class="big"><div class="bv">{br(valor, sub.get("dec", 1))}<small>{sub["unid"]}</small></div><div><div class="st">{status}</div><div class="bs">{sub["texto"]}</div></div></div>
 <div class="meta"><div class="ml">Meta</div><div class="mv">{meta_txt}</div>
-<div class="fx"><span style="background:{VERDE[0]};color:{VERDE[1]}">{bom_txt}</span><span style="background:{AMAR[0]};color:{AMAR[1]}">Atenção {br(meta)}–{br(alerta)}{unid}</span><span style="background:{VERM[0]};color:{VERM[1]}">Agir &gt; {br(alerta)}{unid}</span></div></div></div>
+</div></div>
 <div class="mid"><div><h2>{graf_t} {lm}</h2>{graf}{g2}</div><div>
 <div class="ex{'' if acoes else ' grande'}"><h2>{explic_t}</h2><p>{explic}</p></div>
 {ac_html}</div></div>

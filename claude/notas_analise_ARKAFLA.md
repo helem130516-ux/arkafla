@@ -420,3 +420,7 @@
   - 16 vacas secas há mais de 120 dias (abr–jul/26: 3483, 4745, 3223, 3746, 3960, 4714, 2521, 3526, 4051, 5069, 2792, 3923, 4877, 3150, 3070, 218) → conferir situação.
   - Último controle antes da secagem ≥200: out 41/87, nov 38/88. 4224 (07/10) sem produto.
   - Eficiência de secagem refeita (último controle 20/11): média 37% infectadas, cura 71%, NI pós-parto 20%, novilhas 22% (nov/26 39%, n=28).
+- Lotes informados pela fazenda (01/12/2026): lote 7 = pós-parto; lote 15 = vaca seca. Lote 10 continua sendo o único desviado.
+  - Lote 7 em 20/11: 144 vacas, DEL 0–363 (mediana 67); 48 PB + 17 PE (pós-parto), 57 S, 10 C, 7 N, 4 R.
+  - Lote 15: só a vaca 4308 (parto 24/09, DEL 57, 54,6 kg, CCS 16) → incoerente com "vaca seca"; mantida na estimativa (efeito 331,0 → 331,3 se excluída).
+  - Sem o lote 7 a estimativa iria a 351 → lote 7 baixa a média; mantido no tanque até confirmação.

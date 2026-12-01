@@ -34,7 +34,7 @@ def faixa(v, meta, alerta, menor_melhor=True):
 
 def grafico(chave, top, meta, dec, h=300, w=660, base=0):
     eqs = sorted({e for m in meses for e in equipes(m)})
-    l, t, b = 40, 14, 34
+    l, t, b = 46, 18, 38
     iw, ih = w - l - 8, h - t - b
     gw = iw / len(meses)
     bw = gw * .78 / len(eqs)
@@ -42,7 +42,7 @@ def grafico(chave, top, meta, dec, h=300, w=660, base=0):
     g = f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans, Arial">'
     for i in range(5):
         y = base + (top - base) * i / 4
-        g += f'<line x1="{l}" x2="{w-8}" y1="{sy(y):.1f}" y2="{sy(y):.1f}" stroke="#e3e7e3"/><text x="{l-5}" y="{sy(y)+4:.1f}" text-anchor="end" font-size="11" fill="#5e6b63">{br(y, 0)}</text>'
+        g += f'<line x1="{l}" x2="{w-8}" y1="{sy(y):.1f}" y2="{sy(y):.1f}" stroke="#e3e7e3"/><text x="{l-5}" y="{sy(y)+4:.1f}" text-anchor="end" font-size="15" fill="#5e6b63">{br(y, 0)}</text>'
     for i, m in enumerate(meses):
         x0 = l + gw * i + gw * .11
         for j, e in enumerate(eqs):
@@ -54,10 +54,10 @@ def grafico(chave, top, meta, dec, h=300, w=660, base=0):
                 cx = x + bw / 2
                 g += f'<circle cx="{cx:.1f}" cy="{sy(v):.1f}" r="4.5" fill="{CORES[j]}" opacity="{1 if m == ult else 0.85}"/>'
                 if m == ult:
-                    g += f'<text x="{cx:.1f}" y="{sy(v)-8:.1f}" text-anchor="middle" font-size="11" font-weight="700" fill="{CORES[j]}">{br(v, dec)}</text>'
+                    g += f'<text x="{cx:.1f}" y="{sy(v)-8:.1f}" text-anchor="middle" font-size="15" font-weight="700" fill="{CORES[j]}">{br(v, dec)}</text>'
                 continue
             g += f'<rect x="{x:.1f}" y="{sy(v):.1f}" width="{bw-1.5:.1f}" height="{t+ih-sy(v):.1f}" fill="{CORES[j]}" opacity="{1 if m == ult else 0.8}" rx="1.5"/>'
-        g += f'<text x="{l+gw*i+gw/2:.1f}" y="{h-b+16:.1f}" text-anchor="middle" font-size="12" fill="#1d2621">{ml(m)}</text>'
+        g += f'<text x="{l+gw*i+gw/2:.1f}" y="{h-b+16:.1f}" text-anchor="middle" font-size="15" fill="#1d2621">{ml(m)[:3]}</text>'
     if meta is not None:
         g += f'<line x1="{l}" x2="{w-8}" y1="{sy(meta):.1f}" y2="{sy(meta):.1f}" stroke="#1e6b3a" stroke-width="2" stroke-dasharray="6 4"/>'
     # média do rebanho (linha)
@@ -105,30 +105,30 @@ body{{margin:0;font-family:"DejaVu Sans",Arial,sans-serif;color:#1d2621;backgrou
 .sheet{{width:275mm;height:188mm;overflow:hidden;display:flex;flex-direction:column}}
 header{{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #1d2621;padding-bottom:6px}}
 .brand{{display:flex;align-items:center;gap:14px}} .logo{{height:60px}}
-.num{{font-size:13px;font-weight:700;color:#5e6b63;letter-spacing:.06em;text-transform:uppercase}}
+.num{{font-size:15px;font-weight:700;color:#5e6b63;letter-spacing:.06em;text-transform:uppercase}}
 h1{{font-family:"DejaVu Sans",Arial,sans-serif;font-size:46px;font-weight:800;margin:0;line-height:1.05;color:#14211a}}
-.rt{{text-align:right;font-size:12px;color:#3e4a43;line-height:1.5}}
+.rt{{text-align:right;font-size:14px;color:#3e4a43;line-height:1.5}}
 .top{{display:grid;grid-template-columns:repeat({len(eqs)},1fr) 1.15fr;gap:10px;margin:9px 0 6px}}
-.card{{border:1px solid #d5dbd5;border-radius:10px;padding:7px 12px}} .eq{{font-size:17px;font-weight:800}}
+.card{{border:1px solid #d5dbd5;border-radius:10px;padding:7px 12px}} .eq{{font-size:21px;font-weight:800}}
 .cv{{font-family:"DejaVu Serif",Georgia,serif;font-size:44px;font-weight:700;line-height:1.05}} .cv small{{font-size:16px;margin-left:4px}}
-.cd{{font-size:12px;font-weight:700}} .cn{{font-size:11px;color:#5e6b63}}
+.cd{{font-size:15px;font-weight:700}} .cn{{font-size:13px;color:#5e6b63}}
 .meta{{border:2px solid #1e6b3a55;border-radius:10px;padding:7px 14px;background:#f4faf6}}
-.meta .ml{{font-size:16px;font-weight:700;color:#1e6b3a}} .meta .mv{{font-family:"DejaVu Serif",Georgia,serif;font-size:38px;font-weight:700;color:#1e6b3a;line-height:1.05}}
-.fx{{display:flex;gap:5px;margin-top:4px;font-size:11px;flex-wrap:wrap}} .fx span{{padding:2px 7px;border-radius:5px}} .mr{{font-size:12.5px;margin-top:5px}}
-.mid{{display:grid;grid-template-columns:1.45fr 1fr;gap:14px;flex:1}}
-h2{{font-size:17px;font-weight:800;margin:4px 0 3px;padding-left:8px;border-left:5px solid #1d2621}}
-.leg{{display:flex;gap:12px;font-size:11.5px;margin:2px 0;flex-wrap:wrap}} .leg span{{display:flex;align-items:center;gap:4px}} .leg i{{width:12px;height:12px;border-radius:2px;display:inline-block}}
+.meta .ml{{font-size:18px;font-weight:700;color:#1e6b3a}} .meta .mv{{font-family:"DejaVu Serif",Georgia,serif;font-size:38px;font-weight:700;color:#1e6b3a;line-height:1.05}}
+.fx{{display:flex;gap:5px;margin-top:4px;font-size:11px;flex-wrap:wrap}} .fx span{{padding:2px 7px;border-radius:5px}} .mr{{font-size:15px;margin-top:5px}}
+.mid{{display:grid;grid-template-columns:1.12fr 1fr;gap:14px;flex:1}}
+h2{{font-size:20px;font-weight:800;margin:4px 0 3px;padding-left:8px;border-left:5px solid #1d2621}}
+.leg{{display:flex;gap:12px;font-size:14px;margin:2px 0;flex-wrap:wrap}} .leg span{{display:flex;align-items:center;gap:4px}} .leg i{{width:12px;height:12px;border-radius:2px;display:inline-block}}
 svg{{width:100%;height:auto}}
 .ex{{background:#f6f4ee;border-left:5px solid #8a5a00;border-radius:6px;padding:8px 12px;margin-bottom:8px}}
-.ex h2{{color:#6b4600;margin-top:0;border:0;padding:0;font-size:18px}} .ex p{{margin:3px 0 0;font-size:12.5px;line-height:1.45}}
+.ex h2{{color:#6b4600;margin-top:0;border:0;padding:0;font-size:22px}} .ex p{{margin:3px 0 0;font-size:16px;line-height:1.45}}
 .ac{{background:#eef3f8;border-left:5px solid #1B3A6B;border-radius:6px;padding:8px 12px}}
-.ac h2{{color:#1B3A6B;margin-top:0;border:0;padding:0;font-size:18px}} .ac ul{{margin:3px 0 0 18px;padding:0;font-size:12.5px;line-height:1.45}}
-footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:9.6px;color:#3e4a43;line-height:1.38}}
+.ac h2{{color:#1B3A6B;margin-top:0;border:0;padding:0;font-size:22px}} .ac ul{{margin:3px 0 0 18px;padding:0;font-size:16px;line-height:1.42}}
+footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:10.5px;color:#3e4a43;line-height:1.38}}
 </style></head><body><div class="sheet">
 <header><div class="brand"><img class="logo" src="{LOGO}" alt="ARCAFLA – Castro, Paraná"><div><div class="num">Indicador {n} · por equipe de ordenha</div><h1>{titulo}</h1></div></div>
 <div class="rt">Resultado de <b>{ml(ult)}</b> (média das ordenhas do mês)<br>Carrossel · Rebanho 70105</div></header>
 <div class="top">{cards}{meta_html}</div>
-<div class="mid"><div><h2>Média mensal por equipe</h2><div class="leg">{leg}</div>{g}</div><div>
+<div class="mid"><div><h2>Média mensal por equipe, 2026</h2><div class="leg">{leg}</div>{g}</div><div>
 <div class="ex"><h2>{explic_t}</h2><p>{explic}</p></div>
 <div class="ac"><h2>O que a equipe pode fazer</h2><ul>{li}</ul></div></div></div>
 <footer>{como} Fonte: registro da fazenda por ordenha (turno, equipe, % bimodal, vacas/hora). As equipes revezam os turnos (manhã, tarde e noite).</footer>

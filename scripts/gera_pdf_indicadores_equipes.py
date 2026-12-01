@@ -108,21 +108,21 @@ CLM = clinica_mensal()
 
 # ---------- desenho ----------
 def barras(serie, meta, alerta, unid, top, w=640, h=315, rotulo=lambda s: s, estrito=False):
-    ml, mt, mb = 40, 22, 40
+    ml, mt, mb = 46, 24, 44
     iw, ih = w - ml - 10, h - mt - mb
     bw = iw / len(serie)
     sy = lambda v: mt + ih - ih * min(v, top) / top  # noqa: E731
     g = f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans, Arial">'
     for i in range(5):
         t = top * i / 4
-        g += f'<line x1="{ml}" x2="{w-10}" y1="{sy(t):.1f}" y2="{sy(t):.1f}" stroke="#e3e7e3"/><text x="{ml-5}" y="{sy(t)+4:.1f}" text-anchor="end" font-size="11" fill="#5e6b63">{br(t)}</text>'
-    fs = 13 if len(serie) <= 10 else 11
+        g += f'<line x1="{ml}" x2="{w-10}" y1="{sy(t):.1f}" y2="{sy(t):.1f}" stroke="#e3e7e3"/><text x="{ml-5}" y="{sy(t)+4:.1f}" text-anchor="end" font-size="15" fill="#5e6b63">{br(t)}</text>'
+    fs = 17 if len(serie) <= 10 else 14
     for i, (lab, v) in enumerate(serie):
         x = ml + bw * i + bw * .17
         bwid = bw * .66
         if v is None:
             g += f'<rect x="{x:.1f}" y="{mt+ih-26:.1f}" width="{bwid:.1f}" height="26" fill="none" stroke="#b8c0bb" stroke-dasharray="3 3" rx="2"/>'
-            g += f'<text x="{x+bwid/2:.1f}" y="{mt+ih-9:.1f}" text-anchor="middle" font-size="9.5" fill="#8a948e">s/ dado</text>'
+            g += f'<text x="{x+bwid/2:.1f}" y="{mt+ih-9:.1f}" text-anchor="middle" font-size="12" fill="#8a948e">s/ dado</text>'
             g += f'<text x="{x+bwid/2:.1f}" y="{h-mb+17:.1f}" text-anchor="middle" font-size="{fs-1}" fill="#8a948e">{rotulo(lab)}</text>'
             continue
         bg, fg = cor(v + (1e-9 if estrito else 0), meta, alerta)
@@ -141,7 +141,7 @@ def lotes_svg(chave, meta, alerta, unid, top, w=640, h=200, estrito=False):
 
 
 def folha(n, nome, titulo, pergunta, valor, unid, meta, alerta, sub, graf_t, graf, explic_t, explic, acoes, como,
-          graf2_t=None, graf2=None, estrito=False):
+          graf2_t=None, graf2=None, estrito=False, ex_esquerda=False):
     """estrito=True: meta é 'abaixo de' (valor igual à meta já é atenção)."""
     ok = valor < meta if estrito else valor <= meta
     bg, fg = VERDE if ok else (AMAR if valor <= alerta else VERM)
@@ -149,6 +149,7 @@ def folha(n, nome, titulo, pergunta, valor, unid, meta, alerta, sub, graf_t, gra
     numerada = any(a[:1].isdigit() for a in acoes)
     li = '<li style="list-style:none;margin-left:-14px">' if numerada else "<li>"
     acoes_html = "".join(f"{li}{a}</li>" for a in acoes)
+    ex_html = f'<div class="ex{"" if acoes else " grande"}" style="margin-top:8px"><h2>{explic_t}</h2><p>{explic}</p></div>'
     ac_html = f'<div class="ac"><h2>O que a equipe pode fazer</h2><ul>{acoes_html}</ul></div>' if acoes else ""
     meta_txt = f"&lt; {br(meta)}{unid}" if estrito else f"até {br(meta)}{unid}"
     bom_txt = f"Bom &lt; {br(meta)}{unid}" if estrito else f"Bom ≤ {br(meta)}{unid}"
@@ -160,33 +161,33 @@ body{{margin:0;font-family:"DejaVu Sans",Arial,sans-serif;color:#1d2621;backgrou
 .sheet{{width:275mm;height:188mm;overflow:hidden;display:flex;flex-direction:column}}
 header{{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #1d2621;padding-bottom:6px}}
 .brand{{display:flex;align-items:center;gap:14px}} .logo{{height:60px}}
-.num{{font-size:13px;font-weight:700;color:#5e6b63;letter-spacing:.06em;text-transform:uppercase}}
+.num{{font-size:15px;font-weight:700;color:#5e6b63;letter-spacing:.06em;text-transform:uppercase}}
 h1{{font-family:"DejaVu Sans",Arial,sans-serif;font-size:46px;font-weight:800;margin:0;line-height:1.05;color:#14211a;letter-spacing:-.01em}} .q{{font-size:16px;font-weight:700;color:#1B3A6B;margin-top:4px}}
-.rt{{text-align:right;font-size:12px;color:#3e4a43;line-height:1.5}}
+.rt{{text-align:right;font-size:14px;color:#3e4a43;line-height:1.5}}
 .top{{display:grid;grid-template-columns:1.05fr 1fr;gap:14px;margin:9px 0 5px}}
 .big{{background:{bg[0]};border:2px solid {fg}55;border-radius:12px;padding:8px 18px;display:flex;align-items:center;gap:22px}}
 .bv{{white-space:nowrap;font-family:"DejaVu Serif",Georgia,serif;font-size:64px;font-weight:700;color:{fg};line-height:1}} .bv small{{font-size:21px;margin-left:6px}}
-.st{{font-size:26px;font-weight:700;color:{fg}}} .bs{{font-size:12.5px;color:#3e4a43;margin-top:4px;line-height:1.4}}
+.st{{font-size:26px;font-weight:700;color:{fg}}} .bs{{font-size:15px;color:#3e4a43;margin-top:4px;line-height:1.4}}
 .meta{{border:2px solid #1e6b3a55;border-radius:12px;padding:8px 18px;background:#f4faf6}}
-.meta .ml{{font-size:16px;font-weight:700;color:#1e6b3a}} .meta .mv{{font-family:"DejaVu Serif",Georgia,serif;font-size:42px;font-weight:700;color:#1e6b3a;line-height:1.05}}
+.meta .ml{{font-size:18px;font-weight:700;color:#1e6b3a}} .meta .mv{{font-family:"DejaVu Serif",Georgia,serif;font-size:42px;font-weight:700;color:#1e6b3a;line-height:1.05}}
 .fx{{display:flex;gap:6px;margin-top:6px;font-size:12px}} .fx span{{padding:3px 9px;border-radius:5px}}
-.mid{{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;flex:1}} h2{{font-size:17px;font-weight:800;margin:4px 0 3px;padding-left:8px;border-left:5px solid #1d2621}}
-svg{{width:100%;height:auto}} .lm{{font-size:12px;font-weight:700;color:#1e6b3a;margin-left:6px;white-space:nowrap}}
+.mid{{display:grid;grid-template-columns:1.12fr 1fr;gap:14px;flex:1}} h2{{font-size:20px;font-weight:800;margin:4px 0 3px;padding-left:8px;border-left:5px solid #1d2621}}
+svg{{width:100%;height:auto}} .lm{{font-size:15px;font-weight:700;color:#1e6b3a;margin-left:6px;white-space:nowrap}}
 .ex{{background:#f6f4ee;border-left:5px solid #8a5a00;border-radius:6px;padding:7px 12px;margin-bottom:8px}}
-.ex h2{{color:#6b4600;margin-top:0;border:0;padding:0;font-size:18px}} .ex p{{margin:3px 0 0;font-size:12.5px;line-height:1.45}} .ex.grande{{padding:12px 16px}} .ex.grande h2{{font-size:22px}} .ex.grande p{{font-size:16px;line-height:1.55}}
+.ex h2{{color:#6b4600;margin-top:0;border:0;padding:0;font-size:22px}} .ex p{{margin:3px 0 0;font-size:16px;line-height:1.45}} .ex.grande{{padding:12px 16px}} .ex.grande h2{{font-size:24px}} .ex.grande p{{font-size:19px;line-height:1.55}}
 .ac{{background:#eef3f8;border-left:5px solid #1B3A6B;border-radius:6px;padding:7px 12px}}
-.ac h2{{color:#1B3A6B;margin-top:0;border:0;padding:0;font-size:18px}}
-.imp{{display:block;background:#f8dcd8;color:#7a1f14;border-radius:5px;padding:5px 8px;margin:5px 0 0 0;font-size:13px}}
-.ac li:has(.imp){{list-style:none}} .ac ul{{margin:3px 0 0 18px;padding:0;font-size:12.5px;line-height:1.45}}
-footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:9.6px;color:#3e4a43;line-height:1.38}}
+.ac h2{{color:#1B3A6B;margin-top:0;border:0;padding:0;font-size:22px}}
+.imp{{display:block;background:#f8dcd8;color:#7a1f14;border-radius:5px;padding:5px 8px;margin:5px 0 0 0;font-size:16px}}
+.ac li:has(.imp){{list-style:none}} .ac ul{{margin:3px 0 0 18px;padding:0;font-size:16px;line-height:1.42}}
+footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:10.5px;color:#3e4a43;line-height:1.38}}
 </style></head><body><div class="sheet">
 <header><div class="brand"><img class="logo" src="{LOGO}" alt="ARCAFLA – Castro, Paraná"><div><div class="num">Indicador {n} · equipes de ordenha</div><h1>{titulo}</h1></div></div>
 <div class="rt">Resultado de <b>{sub["quando"]}</b><br>Rebanho 70105</div></header>
 <div class="top"><div class="big"><div class="bv">{br(valor, sub.get("dec", 1))}<small>{sub["unid"]}</small></div><div><div class="st">{status}</div><div class="bs">{sub["texto"]}</div></div></div>
 <div class="meta"><div class="ml">Meta</div><div class="mv">{meta_txt}</div>
 </div></div>
-<div class="mid"><div><h2>{graf_t} {lm}</h2>{graf}{g2}</div><div>
-<div class="ex{'' if acoes else ' grande'}"><h2>{explic_t}</h2><p>{explic}</p></div>
+<div class="mid"><div><h2>{graf_t} {lm}</h2>{graf}{g2}{ex_html if ex_esquerda else ""}</div><div>
+{"" if ex_esquerda else ex_html}
 {ac_html}</div></div>
 <footer>{como} Metas a validar com o veterinário responsável; decisões de tratamento, secagem ou descarte são sempre com ele.</footer>
 </div></body></html>'''
@@ -205,7 +206,7 @@ mes, v, rr = TQ_CCS[-1]
 folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o leite que entregamos ao laticínio?",
       v, "", 200, 300, dict(quando=f"{mesl(mes)} (laticínio)", unid="mil/mL", dec=0,
       texto=f"Média das {len(rr)} análises do mês, ponderada pelo volume.<br>Mês anterior: {br(TQ_CCS[-2][1])} mil/mL."),
-      "CCS real do tanque por mês (mil células/mL)", barras([(mesl(m), x) for m, x in jan_nov(TQ_CCS)], 200, 300, "", 400, h=360, estrito=True),
+      "CCS real do tanque por mês, 2026 (mil células/mL)", barras([(mesl(m)[:3], x) for m, x in jan_nov(TQ_CCS)], 200, 300, "", 400, h=230, estrito=True),
       "O que é CCS?",
       "<b>Contagem de Células Somáticas.</b> São principalmente células de defesa da vaca, que passam para o leite quando o úbere "
       "tem infecção (mastite). Quanto mais alta a CCS do tanque, mais vacas com mastite, muitas sem nenhum sinal visível. "
@@ -217,14 +218,14 @@ folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o lei
        "4. Secagem eficiente, retirando todo o excesso de sujidade da cobertura do teto",
        "5. Colocação da teteira: ficar atento aos animais com identificação <b>azul</b> no úbere, que significa animal com teto seco",
        "<span class='imp'><b>Importante:</b> vacas do lote 10, identificadas com fitas <b>vermelhas</b>, estão em carência de tratamento. Nunca passam pelo carrossel.</span>"],
-      "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade.", estrito=True)
+      "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade.", estrito=True, ex_esquerda=True)
 
 # 2. CPP
 mes, v, rr = TQ_CPP[-1]
 folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (bactérias no leite)",
       v, "", 10, 20, dict(quando=f"{mesl(mes)} (laticínio)", unid="mil UFC/mL", dec=0,
       texto=f"Média das {len(rr)} análises com CPP no mês, ponderada pelo volume.<br>Maior análise do mês: {br(max(r['CPP'] for r in rr))} mil UFC/mL."),
-      "CPP real do tanque por mês (mil UFC/mL)", barras([(mesl(m), x) for m, x in jan_nov(TQ_CPP)], 10, 20, "", 60, h=210, estrito=True),
+      "CPP real do tanque por mês, 2026 (mil UFC/mL)", barras([(mesl(m)[:3], x) for m, x in jan_nov(TQ_CPP)], 10, 20, "", 60, h=170, estrito=True),
       "O que é CPP?",
       "<b>Contagem Padrão em Placas.</b> É a quantidade de bactérias no leite do tanque (UFC = unidades formadoras de colônia). "
       "Vem principalmente de tetos sujos, equipamento mal lavado e leite mal resfriado. CPP alta estraga o leite mais rápido e reduz o pagamento.",
@@ -234,21 +235,21 @@ folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (b
        "<b>Cuidados do amostrador:</b> sempre manter limpos a geladeira e os copos de amostra de leite do tirador de amostras"],
       "Contagem padrão em placas (CPP) medida pelo laticínio, média das análises do mês ponderada pelo volume. Mostra higiene da ordenha, limpeza do equipamento e resfriamento do leite. ",
       graf2_t=f"Análises de {mesl(mes)} (tanque · período)",
-      graf2=barras([(f"T{r['tanque']}·{r['periodo']}", r["CPP"]) for r in sorted(rr, key=lambda r: (r["tanque"], r["periodo"]))], 10, 20, "", 60, h=190, estrito=True), estrito=True)
+      graf2=barras([(f"T{r['tanque']}·{r['periodo']}", r["CPP"]) for r in sorted(rr, key=lambda r: (r["tanque"], r["periodo"]))], 10, 20, "", 60, h=150, estrito=True), estrito=True)
 
 # 3. Novas infecções
 ev = CE
 folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias tiveram mastite entre um controle e outro?",
       c["taxa_ni"], "%", 10, 15, dict(quando=f"controle {ULT}", unid="%",
       texto=f"{c['N']} vacas passaram de &lt; 200 para ≥ 200 mil.<br>Controle anterior ({dbr(p['data'])}): {br(p['taxa_ni'],1)}%."),
-      "Evolução no rebanho (% das vacas sadias)", barras([(dl(e["data"]), e["taxa_ni"]) for e in ev], 10, 15, "%", 40, h=210, estrito=True),
+      "Evolução no rebanho (% das vacas sadias)", barras([(dl(e["data"]), e["taxa_ni"]) for e in ev], 10, 15, "%", 40, h=180, estrito=True),
       "O que é nova infecção?",
       "É a vaca que estava <b>sadia</b> (CCS abaixo de 200 mil) e passou para <b>200 mil ou mais</b> de um controle para o outro. "
       "Ou seja: são as vacas que <b>tiveram mastite</b> no período, quase sempre sem nenhum sinal visível no leite. "
       "Quanto maior esse número, mais mastite nova está entrando no rebanho.",
       [],
       "Controle leiteiro APCBRH. Novas infecções = vacas com CCS &lt; 200 no controle anterior que passaram a ≥ 200 neste, ÷ vacas &lt; 200 no anterior. Jan/26 (15/01) comparado com 13/12/2025; intervalos de 15 a 37 dias.",
-      graf2_t=f"Por lote em {dl(c['data'])} (sem o lote 10)", graf2=lotes_svg("ni", 10, 15, "%", 40, estrito=True),
+      graf2_t=f"Por lote em {dl(c['data'])} (sem o lote 10)", graf2=lotes_svg("ni", 10, 15, "%", 40, h=170, estrito=True),
       estrito=True)
 
 # 4. Mastite clínica
@@ -256,7 +257,7 @@ m, v, n, nv = CLM[-1]
 folha(4, "Mastite_clinica", "Mastite clínica", "Quantos casos de mastite visível tratamos por mês?",
       v, "%", 5, 7, dict(quando=f"{mesl2(m)} (registro da fazenda)", unid="%",
       texto=f"{br(v,1)} casos para cada 100 vacas em lactação no mês.<br>{n} tratamentos, cerca de {nv} vacas. Mês anterior: {br(CLM[-2][1],1)}%."),
-      "Casos por 100 vacas por mês (%)", barras([(mesl2(mm), x) for mm, x, _, _ in CLM], 5, 7, "%", 12, h=210, estrito=True),
+      "Casos por 100 vacas por mês, 2026 (%)", barras([(mesl2(mm)[:3], x) for mm, x, _, _ in CLM], 5, 7, "%", 12, h=185, estrito=True),
       "O que é mastite clínica?",
       "É a mastite que <b>dá para ver</b>: grumos, pus ou leite aguado nos primeiros jatos, ou quarto inchado, quente e dolorido. "
       "O indicador mostra quantos casos tratamos no mês para cada 100 vacas em lactação.",
@@ -264,5 +265,5 @@ folha(4, "Mastite_clinica", "Mastite clínica", "Quantos casos de mastite visív
        "Sinais clínicos de mastite: identificar o animal, sempre de <b>laranja</b>; coletar a amostra do quarto infectado e aplicar o anti-inflamatório indicado",
        "Sempre comunicar: se for preciso levar o animal ao tratamento com antibiótico (mastite grau 2 ou 3), a equipe da sanidade fará o acompanhamento do caso"],
       "Tratamentos de mastite do registro da fazenda (MASTITE_2026.xlsx), por 100 vacas em lactação e por 30 dias. Por lote: tratamentos entre os dois controles, no lote da vaca no controle atual.",
-      graf2_t=f"Por lote, entre {dl(p['data'])} e {dl(c['data'])} (sem o lote 10, %)", graf2=lotes_svg("cl", 5, 7, "%", 16, h=180, estrito=True),
+      graf2_t=f"Por lote, {dl(p['data'])} a {dl(c['data'])} (sem lote 10)", graf2=lotes_svg("cl", 5, 7, "%", 16, h=180, estrito=True),
       estrito=True)

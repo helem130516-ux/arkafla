@@ -427,3 +427,6 @@
 - Confirmado (01/12/2026): leite do lote 7 (pós-parto) vai para o tanque → lote 7 fica na estimativa do tanque e nos rankings.
 - Confirmado (01/12/2026): vaca 4308 no lote 15 no controle de 20/11 foi erro de lote (não estava seca). Registro mantido como vaca em lactação (vai para o tanque); lote correto não informado.
 - Lote da 4308 em 20/11 corrigido para 2 via dados/correcoes_lote.json (aplicado em le_relatorio; lote original guardado em lote_original). Lote 15 some do controle de 20/11.
+- Quadro para equipes de ordenha (01/12/2026): scripts/gera_pdf_quadro_equipes.py → relatorios/ARCAFLA_Quadro_Equipes_20-11-2026.pdf. Cartões do rebanho, tabela por lote com semáforo (metas de referência a validar com o veterinário), evolução ≥200 e NI, rotina de ordenha.
+  - Lote 7 sem nenhum tratamento clínico registrado entre 16/10 e 20/11 (conferir se casos do pós-parto são anotados). Hiperqueratose é de 01/05/2026 (desatualizada).
+  - Falta: qual equipe/turno ordenha cada lote, para virar quadro por equipe.

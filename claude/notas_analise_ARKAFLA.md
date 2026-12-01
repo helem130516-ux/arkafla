@@ -1127,3 +1127,7 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - ALERTA lote 10: 19 entradas (6 do lote 7, 5 do 4, 4 do 6, 2 do 5, 1 do 1, 1 do 14), 1 saída → 79 (+18);
   leite descartado 1.798 kg (2,5% do produzido, o maior do período). 2 novas DNB (56).
 - Vacas < 20 kg 55 (−13); vazias IA > 35 d 92 (+1).
+
+## 01/12/2026 – coletas (PDF 01/12 16h30, período 29/11 a 01/12)
+- 30/11: 70.218 L (08h00 tanque 1 + 16h32 tanque 4) = 72.465 kg; DairyPlan −5,1%. Média do período (21–30/11): +0,4%.
+- Virada do mês funcionou: o PDF novo começa em 29/11 e as coletas foram juntadas pelo boleto aos PDFs de novembro.

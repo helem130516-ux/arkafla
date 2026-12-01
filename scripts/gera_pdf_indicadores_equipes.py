@@ -209,7 +209,8 @@ folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (b
       "Vem principalmente de tetos sujos, equipamento mal lavado e leite mal resfriado. CPP alta estraga o leite mais rápido e reduz o pagamento.",
       ["Tetos limpos e secos antes de colocar as teteiras",
        "Lavar o equipamento logo após cada ordenha, seguindo o procedimento",
-       "Conferir a temperatura do tanque e avisar se passar do normal"],
+       "Conferir a temperatura do tanque e avisar se passar do normal",
+       "<b>Cuidados do amostrador:</b> sempre manter limpos a geladeira e os copos de amostra de leite do tirador de amostras"],
       "Contagem padrão em placas (CPP) medida pelo laticínio, média das análises do mês ponderada pelo volume. Mostra higiene da ordenha, limpeza do equipamento e resfriamento do leite.",
       graf2_t=f"Análises de {mesl(mes)} (tanque · período)",
       graf2=barras([(f"T{r['tanque']}·{r['periodo']}", r["CPP"]) for r in sorted(rr, key=lambda r: (r["tanque"], r["periodo"]))], 20, 50, "", 60, h=190))

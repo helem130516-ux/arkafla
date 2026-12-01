@@ -20,6 +20,9 @@ py(f"{S}/le_antibiograma.py")
 py(f"{S}/le_analise_oficial.py")
 py(f"{S}/le_mapa_leite.py")
 py(f"{S}/gera_data_painel.py")
+py(f"{S}/le_equipes_ordenha.py")
+py(f"{S}/gera_pdf_indicadores_equipes.py")
+py(f"{S}/gera_pdf_equipes_ordenha.py")
 base = open("painel/base_original.html", encoding="utf-8").read()
 i = base.index("const DATA = ") + len("const DATA = ")
 _, end = json.JSONDecoder().raw_decode(base[i:])
@@ -33,6 +36,7 @@ passos = [("patch_painel_mes.py", None), ("patch_painel_cultura_onfarm.py", "dad
           ("patch_painel_antibiograma.py", "dados/antibiograma.json"),
           ("patch_painel_onfarm_vacas.py", "dados/cultura_onfarm_vacas.json"),
           ("patch_painel_tanque.py", "dados/mapa_leite.json"),
+          ("patch_painel_ordenha.py", None),
           ("patch_painel_logo.py", None)]
 cur = f0
 for k, (p, arg) in enumerate(passos, 1):

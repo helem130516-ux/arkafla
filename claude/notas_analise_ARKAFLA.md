@@ -430,3 +430,5 @@
 - Quadro para equipes de ordenha (01/12/2026): scripts/gera_pdf_quadro_equipes.py → relatorios/ARCAFLA_Quadro_Equipes_20-11-2026.pdf. Cartões do rebanho, tabela por lote com semáforo (metas de referência a validar com o veterinário), evolução ≥200 e NI, rotina de ordenha.
   - Lote 7 sem nenhum tratamento clínico registrado entre 16/10 e 20/11 (conferir se casos do pós-parto são anotados). Hiperqueratose é de 01/05/2026 (desatualizada).
   - Falta: qual equipe/turno ordenha cada lote, para virar quadro por equipe.
+- Folhas individuais para equipes (01/12/2026): scripts/gera_pdf_indicadores_equipes.py → relatorios/equipes/ (Ind1 CCS tanque 235 atenção; Ind2 CPP 14 na meta; Ind3 vacas ≥200 34,0% fora; Ind4 NI 22,8% fora; Ind5 mastite clínica nov 5,4/100 vacas/30 d fora).
+  - Fazenda tem resultados mensais por equipe: % ordenhas bimodais e vacas/hora no carrossel → pedir arquivos para Ind6/Ind7 por equipe.

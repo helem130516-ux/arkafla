@@ -231,9 +231,9 @@ folha(4, "Mastite_clinica", "Mastite clínica", "Quantos casos de mastite visív
       "O que é mastite clínica?",
       "É a mastite que <b>dá para ver</b>: grumos, pus ou leite aguado nos primeiros jatos, ou quarto inchado, quente e dolorido. "
       "O indicador mostra quantos casos tratamos no mês para cada 100 vacas em lactação.",
-      ["Seguir o protocolo de higiene", "Usar luvas limpas", "Seguir a rotina de ordenha estabelecida",
-       "3 jatos para identificar mastite clínica", "Pré-dipping", "Secagem eficiente dos tetos",
-       "Colocação das teteiras (verificar se os tetos estão secos)", "Pós-dipping com cobertura completa do teto"],
+      ["Seguir o protocolo de ordenha estabelecido",
+       "Sinais clínicos de mastite: identificar o animal, sempre de <b>laranja</b>; coletar a amostra do quarto infectado e aplicar o anti-inflamatório indicado",
+       "Sempre comunicar: se for preciso levar o animal ao tratamento com antibiótico (mastite grau 2 ou 3), a equipe da sanidade fará o acompanhamento do caso"],
       "Tratamentos de mastite do registro da fazenda (MASTITE_2026.xlsx), por 100 vacas em lactação e por 30 dias. Por lote: tratamentos entre os dois controles, no lote da vaca no controle atual.",
       graf2_t=f"Por lote, entre {dl(p['data'])} e {dl(c['data'])} (sem o lote 10, %)", graf2=lotes_svg("cl", 5, 7, "%", 16, h=180),
       estrito=True)

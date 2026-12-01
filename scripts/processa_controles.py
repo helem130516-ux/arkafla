@@ -16,6 +16,8 @@ import openpyxl
 LIM = 200
 DESVIO = "10"
 TETO = 9998
+_COR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dados", "correcoes_lote.json")
+CORRECOES = {k: v for k, v in json.load(open(_COR)).items() if not k.startswith("_")} if os.path.exists(_COR) else {}
 
 
 def dt(s):
@@ -50,6 +52,11 @@ def le_relatorio(path):
             ccs=float(g(9)) if g(9) not in (None, "") else None,
             pct=g(11), ccs_tq=g(13)))
         r += 1
+    data = dt(meta["DATA DO CONTROLE:"])
+    cor = CORRECOES.get(data.isoformat(), {}) if data else {}
+    for x in rows:
+        if x["vaca"] in cor:
+            x["lote_original"], x["lote"] = x["lote"], str(cor[x["vaca"]])
     return dict(
         arquivo=os.path.basename(path), reb=int(meta["REB:"]),
         n=int(meta["No ANIMAIS:"]), data=dt(meta["DATA DO CONTROLE:"]),

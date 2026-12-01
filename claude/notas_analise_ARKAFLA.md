@@ -1119,3 +1119,11 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - Comercializado (kg): 27/11 67.785 (DP −2,2%) · 28/11 54.305 (DP +24,5%) · 29/11 70.036 (DP −2,6%).
   28/11: a coleta da tarde (16h59, tanque 4) teve só 17.553 L – coleta parcial; a diferença deve aparecer nos
   dias seguintes. Média do período (20–29/11): +1,1%.
+
+## 01/12/2026 – rotina diária (relatório de 30/11, segunda)
+- Pesagens normais (1,06 · 1,03 · 1,03 · 1,07 · 1,02 · 1,01 · 1,09); sem correções.
+- Produção 44,2 kg (+0,7; melhor desde 12/11); ECM 45,9; DairyPlan 68.759 kg. Lactação 1639 (+3).
+- Partos: 28/11 → 7 e 29/11 → 5 (lançados com atraso, entraram sozinhos); 30/11 = 3. Nenhuma saída.
+- ALERTA lote 10: 19 entradas (6 do lote 7, 5 do 4, 4 do 6, 2 do 5, 1 do 1, 1 do 14), 1 saída → 79 (+18);
+  leite descartado 1.798 kg (2,5% do produzido, o maior do período). 2 novas DNB (56).
+- Vacas < 20 kg 55 (−13); vazias IA > 35 d 92 (+1).

@@ -436,3 +436,8 @@
 - Protocolo da fazenda (informado 01/12/2026): mastite clínica → identificar o animal de laranja, coletar amostra do quarto e aplicar anti-inflamatório; grau 2 ou 3 → comunicar, tratamento com antibiótico acompanhado pela equipe da sanidade. Texto usado no Ind4.
 - Protocolo de ordenha da fazenda (Ind1): pré-dipping → 3 jatos (identificar clínica e estimular) → pré-dipping → secagem eficiente → teteira (úbere com identificação azul = teto seco). Lote 10 = fitas vermelhas, em carência, nunca passa pelo carrossel.
 - Folhas das equipes com jan–nov/26: novas infecções com controle 15/01 (vs 13/12/2025, de dados/apcbrh_2025); mastite clínica jan–nov (jan = 4,9; vacas do controle 15/01); CCS e CPP do tanque só jul–nov (jan–jun sem mapa → 's/ dado'; pedir mapas de mar/26 e jun/26).
+- Mapas de fornecimento 02 a 06/2026 (emitidos 01/12/2026) → dados/mapa_leite/. Agora há CCS/CPP reais de dez/25 a nov/26 (179 análises).
+  - CCS real (ponderada): dez/25 197, jan 254, fev 264, mar 238, abr 247, mai 267, jun 237, jul 250, ago 260, set 332, out 253, nov 235.
+  - CPP: jan 14, fev 8, mar 10, abr 10, mai 61 (tanque 4, 4º período de mai: CCS 402 e CPP 554 — conferido no PDF), jun 26 (T2·4 77, T3·4 72), jul 42 (T2·1 338), ago 13, set 15, out 14, nov 14.
+  - Volumes somados = produção do mês em mar, abr e nov; fev, mai, jun, set e out com períodos sem análise no mapa. Tanque 5 aparece só em dez/25 (1.372 L).
+  - Corrigido gera_pdf_indicadores_equipes.py: média mensal usa todas as análises do mês (antes pegava só o mapa mais recente).

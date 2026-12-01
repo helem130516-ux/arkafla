@@ -59,15 +59,13 @@ LOTP = por_lote(p["ci"])
 
 
 def tanque_mensal(campo):
-    """Média mensal ponderada pelo volume; usa o mapa mais recente que traz o mês."""
-    por = defaultdict(dict)
+    """Média mensal ponderada pelo volume, com todas as análises do mês (já sem repetição entre mapas)."""
+    por = defaultdict(list)
     for r in M["registros"]:
-        if r.get(campo) is None:
-            continue
-        por[r["mes"]].setdefault(r["fonte"], []).append(r)
+        if r.get(campo) is not None:
+            por[r["mes"]].append(r)
     out = []
-    for mes, fontes in sorted(por.items(), key=lambda x: (x[0][3:], x[0][:2])):
-        rr = fontes[max(fontes)]
+    for mes, rr in sorted(por.items(), key=lambda x: (x[0][3:], x[0][:2])):
         v = sum(r["volume_l"] for r in rr)
         out.append((mes, sum(r["volume_l"] * r[campo] for r in rr) / v, rr))
     return out
@@ -218,7 +216,7 @@ folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o lei
        "4. Secagem eficiente, retirando todo o excesso de sujidade da cobertura do teto",
        "5. Colocação da teteira: ficar atento aos animais com identificação <b>azul</b> no úbere, que significa animal com teto seco",
        "<span class='imp'><b>Importante:</b> vacas do lote 10, identificadas com fitas <b>vermelhas</b>, estão em carência de tratamento. Nunca passam pelo carrossel.</span>"],
-      "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade. Jan a jun/26: sem mapa de fornecimento na base (s/ dado).")
+      "Valor real medido pelo laticínio (mapa de fornecimento do Pool), média das análises do mês ponderada pelo volume. Entra no pagamento por qualidade. ")
 
 # 2. CPP
 mes, v, rr = TQ_CPP[-1]
@@ -233,7 +231,7 @@ folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (b
        "Lavar o equipamento logo após cada ordenha, seguindo o procedimento",
        "Conferir a temperatura do tanque e avisar se passar do normal",
        "<b>Cuidados do amostrador:</b> sempre manter limpos a geladeira e os copos de amostra de leite do tirador de amostras"],
-      "Contagem padrão em placas (CPP) medida pelo laticínio, média das análises do mês ponderada pelo volume. Mostra higiene da ordenha, limpeza do equipamento e resfriamento do leite. Jan a jun/26: sem mapa de fornecimento na base (s/ dado).",
+      "Contagem padrão em placas (CPP) medida pelo laticínio, média das análises do mês ponderada pelo volume. Mostra higiene da ordenha, limpeza do equipamento e resfriamento do leite. ",
       graf2_t=f"Análises de {mesl(mes)} (tanque · período)",
       graf2=barras([(f"T{r['tanque']}·{r['periodo']}", r["CPP"]) for r in sorted(rr, key=lambda r: (r["tanque"], r["periodo"]))], 20, 50, "", 60, h=190))
 

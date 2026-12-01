@@ -401,3 +401,9 @@
   - OR de NI (Mantel-Haenszel) 0,65 bruto; 0,70 por bisnaga+lactação; 0,71 por bisnaga+mês → tendência, não confirmada.
   - Heterogêneo: Ciprolac NI 30% com × 9% sem; Intrasec 26% × 26%; Mamyzin 0% × 34%; Rilexine 2% × 28%. 1ª lactação 20% × 18%; 2ª+ 13,5% × 26%.
   - Mesmas vacas com CCS SECAGEM da planilha: NI 8% × 22% (22 "sadias" sem Benzafort com média ≥200; 35 "infectadas" com Benzafort com média <200).
+
+## Controle 20/11/2026 (11º de 2026; recebido 01/12/2026)
+- 1.567 vacas; CCS tanque APCBRH 345,5 (out 305); estimativa sem lote 10 = 331; real laticínio nov/26 = 219.
+- ≥200: 34,0% (532; +7,9 p.p.); NI 17,4% (241; taxa 22,8%, 35 dias de intervalo); crônicas 17,2% (239); recuperadas 6,7%; cura no seco 64,7%; NI no seco 23,4%.
+- Piora em todos os lotes; lotes novos 7 (144 vacas, 24% ≥200) e 15 (1 vaca). Top 10 = 10% da CCS do tanque (piora difusa).
+- Painel republicado (versão 23). Registro de mastite só até 12/11.

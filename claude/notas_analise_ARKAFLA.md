@@ -441,3 +441,4 @@
   - CPP: jan 14, fev 8, mar 10, abr 10, mai 61 (tanque 4, 4º período de mai: CCS 402 e CPP 554 — conferido no PDF), jun 26 (T2·4 77, T3·4 72), jul 42 (T2·1 338), ago 13, set 15, out 14, nov 14.
   - Volumes somados = produção do mês em mar, abr e nov; fev, mai, jun, set e out com períodos sem análise no mapa. Tanque 5 aparece só em dez/25 (1.372 L).
   - Corrigido gera_pdf_indicadores_equipes.py: média mensal usa todas as análises do mês (antes pegava só o mapa mais recente).
+- Meta CPP alterada para < 10 mil UFC/mL (pedido 01/12/2026); faixas: atenção 10–20, agir > 20. Gráficos com meta 'abaixo de' (CPP, NI, mastite) pintam valor igual à meta como atenção.

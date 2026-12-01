@@ -107,7 +107,7 @@ CLM = clinica_mensal()
 
 
 # ---------- desenho ----------
-def barras(serie, meta, alerta, unid, top, w=640, h=315, rotulo=lambda s: s):
+def barras(serie, meta, alerta, unid, top, w=640, h=315, rotulo=lambda s: s, estrito=False):
     ml, mt, mb = 40, 22, 40
     iw, ih = w - ml - 10, h - mt - mb
     bw = iw / len(serie)
@@ -125,7 +125,7 @@ def barras(serie, meta, alerta, unid, top, w=640, h=315, rotulo=lambda s: s):
             g += f'<text x="{x+bwid/2:.1f}" y="{mt+ih-9:.1f}" text-anchor="middle" font-size="9.5" fill="#8a948e">s/ dado</text>'
             g += f'<text x="{x+bwid/2:.1f}" y="{h-mb+17:.1f}" text-anchor="middle" font-size="{fs-1}" fill="#8a948e">{rotulo(lab)}</text>'
             continue
-        bg, fg = cor(v, meta, alerta)
+        bg, fg = cor(v + (1e-9 if estrito else 0), meta, alerta)
         g += f'<rect x="{x:.1f}" y="{sy(v):.1f}" width="{bwid:.1f}" height="{mt+ih-sy(v):.1f}" fill="{fg}" opacity="{1 if i == len(serie)-1 else 0.55}" rx="2"/>'
         g += f'<text x="{x+bwid/2:.1f}" y="{sy(v)-5:.1f}" text-anchor="middle" font-size="{fs}" font-weight="700" fill="{fg}">{br(v, 1 if top <= 20 else 0)}</text>'
         g += f'<text x="{x+bwid/2:.1f}" y="{h-mb+17:.1f}" text-anchor="middle" font-size="{fs}" fill="#1d2621">{rotulo(lab)}</text>'
@@ -134,9 +134,9 @@ def barras(serie, meta, alerta, unid, top, w=640, h=315, rotulo=lambda s: s):
     return g
 
 
-def lotes_svg(chave, meta, alerta, unid, top, w=640, h=200):
+def lotes_svg(chave, meta, alerta, unid, top, w=640, h=200, estrito=False):
     ks = [k for k in sorted(LOT, key=lambda s: int(s) if s.isdigit() else 999) if k != "10" and LOT[k][chave] is not None]
-    return barras([(k, LOT[k][chave]) for k in ks], meta, alerta, unid, top, w=w, h=h,
+    return barras([(k, LOT[k][chave]) for k in ks], meta, alerta, unid, top, w=w, h=h, estrito=estrito,
                   rotulo=lambda k: f"Lote {k}")
 
 
@@ -221,9 +221,9 @@ folha(1, "CCS_tanque", "CCS do tanque", "Quanto de células somáticas tem o lei
 # 2. CPP
 mes, v, rr = TQ_CPP[-1]
 folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (bactérias no leite)",
-      v, "", 20, 50, dict(quando=f"{mesl(mes)} (laticínio)", unid="mil UFC/mL", dec=0,
+      v, "", 10, 20, dict(quando=f"{mesl(mes)} (laticínio)", unid="mil UFC/mL", dec=0,
       texto=f"Média das {len(rr)} análises com CPP no mês, ponderada pelo volume.<br>Maior análise do mês: {br(max(r['CPP'] for r in rr))} mil UFC/mL."),
-      "CPP real do tanque por mês (mil UFC/mL)", barras([(mesl(m), x) for m, x in jan_nov(TQ_CPP)], 20, 50, "", 60, h=210),
+      "CPP real do tanque por mês (mil UFC/mL)", barras([(mesl(m), x) for m, x in jan_nov(TQ_CPP)], 10, 20, "", 60, h=210, estrito=True),
       "O que é CPP?",
       "<b>Contagem Padrão em Placas.</b> É a quantidade de bactérias no leite do tanque (UFC = unidades formadoras de colônia). "
       "Vem principalmente de tetos sujos, equipamento mal lavado e leite mal resfriado. CPP alta estraga o leite mais rápido e reduz o pagamento.",
@@ -233,14 +233,14 @@ folha(2, "CPP_tanque", "CPP do tanque", "O leite está limpo e bem resfriado? (b
        "<b>Cuidados do amostrador:</b> sempre manter limpos a geladeira e os copos de amostra de leite do tirador de amostras"],
       "Contagem padrão em placas (CPP) medida pelo laticínio, média das análises do mês ponderada pelo volume. Mostra higiene da ordenha, limpeza do equipamento e resfriamento do leite. ",
       graf2_t=f"Análises de {mesl(mes)} (tanque · período)",
-      graf2=barras([(f"T{r['tanque']}·{r['periodo']}", r["CPP"]) for r in sorted(rr, key=lambda r: (r["tanque"], r["periodo"]))], 20, 50, "", 60, h=190))
+      graf2=barras([(f"T{r['tanque']}·{r['periodo']}", r["CPP"]) for r in sorted(rr, key=lambda r: (r["tanque"], r["periodo"]))], 10, 20, "", 60, h=190, estrito=True), estrito=True)
 
 # 3. Novas infecções
 ev = CE
 folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias pegaram mastite entre um controle e outro?",
       c["taxa_ni"], "%", 10, 15, dict(quando=f"controle {ULT}", unid="%",
       texto=f"{c['N']} vacas passaram de &lt; 200 para ≥ 200 mil.<br>Controle anterior ({dbr(p['data'])}): {br(p['taxa_ni'],1)}%."),
-      "Evolução no rebanho (% das vacas sadias)", barras([(dl(e["data"]), e["taxa_ni"]) for e in ev], 10, 15, "%", 40, h=210),
+      "Evolução no rebanho (% das vacas sadias)", barras([(dl(e["data"]), e["taxa_ni"]) for e in ev], 10, 15, "%", 40, h=210, estrito=True),
       "O que é nova infecção?",
       "Vaca que estava <b>sadia</b> (CCS abaixo de 200 mil) no controle anterior e passou para <b>200 mil ou mais</b> neste. "
       "Mostra quantas vacas pegaram mastite no período. Muitas infecções entram pelo teto durante e logo depois da ordenha.",
@@ -248,7 +248,7 @@ folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias pegaram m
        "Conjunto alinhado, sem entrada de ar; não deixar a teteira cair no chão",
        "Pós-dipping cobrindo todo o teto, em todas as vacas"],
       "Controle leiteiro APCBRH. Novas infecções = vacas com CCS &lt; 200 no controle anterior que passaram a ≥ 200 neste, ÷ vacas &lt; 200 no anterior. Jan/26 (15/01) comparado com 13/12/2025; intervalos de 15 a 37 dias.",
-      graf2_t=f"Por lote em {dl(c['data'])} (sem o lote 10)", graf2=lotes_svg("ni", 10, 15, "%", 40),
+      graf2_t=f"Por lote em {dl(c['data'])} (sem o lote 10)", graf2=lotes_svg("ni", 10, 15, "%", 40, estrito=True),
       estrito=True)
 
 # 4. Mastite clínica
@@ -256,7 +256,7 @@ m, v, n, nv = CLM[-1]
 folha(4, "Mastite_clinica", "Mastite clínica", "Quantos casos de mastite visível tratamos por mês?",
       v, "%", 5, 7, dict(quando=f"{mesl2(m)} (registro da fazenda)", unid="%",
       texto=f"{br(v,1)} casos para cada 100 vacas em lactação no mês.<br>{n} tratamentos, cerca de {nv} vacas. Mês anterior: {br(CLM[-2][1],1)}%."),
-      "Casos por 100 vacas por mês (%)", barras([(mesl2(mm), x) for mm, x, _, _ in CLM], 5, 7, "%", 12, h=210),
+      "Casos por 100 vacas por mês (%)", barras([(mesl2(mm), x) for mm, x, _, _ in CLM], 5, 7, "%", 12, h=210, estrito=True),
       "O que é mastite clínica?",
       "É a mastite que <b>dá para ver</b>: grumos, pus ou leite aguado nos primeiros jatos, ou quarto inchado, quente e dolorido. "
       "O indicador mostra quantos casos tratamos no mês para cada 100 vacas em lactação.",
@@ -264,5 +264,5 @@ folha(4, "Mastite_clinica", "Mastite clínica", "Quantos casos de mastite visív
        "Sinais clínicos de mastite: identificar o animal, sempre de <b>laranja</b>; coletar a amostra do quarto infectado e aplicar o anti-inflamatório indicado",
        "Sempre comunicar: se for preciso levar o animal ao tratamento com antibiótico (mastite grau 2 ou 3), a equipe da sanidade fará o acompanhamento do caso"],
       "Tratamentos de mastite do registro da fazenda (MASTITE_2026.xlsx), por 100 vacas em lactação e por 30 dias. Por lote: tratamentos entre os dois controles, no lote da vaca no controle atual.",
-      graf2_t=f"Por lote, entre {dl(p['data'])} e {dl(c['data'])} (sem o lote 10, %)", graf2=lotes_svg("cl", 5, 7, "%", 16, h=180),
+      graf2_t=f"Por lote, entre {dl(p['data'])} e {dl(c['data'])} (sem o lote 10, %)", graf2=lotes_svg("cl", 5, 7, "%", 16, h=180, estrito=True),
       estrito=True)

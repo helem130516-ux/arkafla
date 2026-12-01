@@ -391,3 +391,8 @@
 - Sadias à secagem, nova infecção 1º controle: planilha 7% (com, n=178) × 22% (sem, n=247); APCBRH 28% (n=46) × 21% (n=90) → fontes discordam.
 - Inconsistências: DATA PARTO com 15 datas (386 × 27/02/2026, 131 × 17/01/2026), bate com APCBRH em 7/202; 35 partos antes da secagem; 4472 duplicado; 67 vacas fora da base; CCS PARTO 1 = 1º controle APCBRH em 43/202, PARTO 2 = 2º em 98/193.
 - Pendente: perguntar à fazenda a origem de CCS PARTO 1/2 e DATA PARTO; controles APCBRH de 2025 para conferir CCS SECAGEM.
+- 01/12/2026: recebidos Relatórios 2.2 de 07/07/2025 a 15/01/2026 (REB 70105) → dados/apcbrh_2025/ (fora de dados/apcbrh para não alterar painel/classificação de 2026).
+  - Script passou a ler 2025+2026 direto dos R22; critério igual à eficiência de secagem (média 60 d antes; período seco 20–120 d).
+  - Conferência: CCS PARTO 1 = 1º ctrl APCBRH em 380/512 (bom em partos de 2025, ruim a partir de jan/26); PARTO 2 = 2º em 312/506; CCS SECAGEM = último ctrl em 95/414 (mesma faixa 337/414).
+  - Resultado APCBRH (187 com / 170 sem): infectadas 39% × 15%; cura 1º ctrl 67% (73) × 62% (26); NI 1º ctrl 20% (114) × 19% (144); NI 2º 12% × 16%. Diferenças compatíveis com acaso (Fisher p ≥ 0,47).
+  - Nas mesmas vacas, com CCS SECAGEM da planilha: NI 10% × 20% → vantagem aparente vem da classificação à secagem (20 "sadias" sem Benzafort com média ≥200; 30 "infectadas" com Benzafort com média <200).

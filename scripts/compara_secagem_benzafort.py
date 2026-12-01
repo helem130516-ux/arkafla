@@ -5,12 +5,13 @@ Gera saida/secagem_benzafort.json e imprime as tabelas.
 
 Duas fontes para o resultado pós-parto:
   A) valores da própria planilha (CCS PARTO 1 e 2) — dado da fazenda, maioria 2025, sem conferência possível;
-  B) controles APCBRH da nossa base (02/02/2026 em diante): só vacas cujo parto real (Relatório 2.2)
+  B) controles APCBRH (07/07/2025 em diante): só vacas cujo parto real (Relatório 2.2)
      é posterior à secagem e cujo 1º controle pós-parto está na base (DEL <= 45).
 Estudo observacional: o uso do Benzafort e a escolha da bisnaga não foram aleatórios.
 """
-import csv
+import glob
 import json
+import os
 import statistics as st
 import sys
 from collections import Counter, defaultdict
@@ -45,9 +46,23 @@ def le_planilha():
 
 
 def le_base():
+    """Todos os Relatórios 2.2 (dados/apcbrh_2025 + dados/apcbrh), por vaca, em ordem de data."""
+    sys.path.insert(0, os.path.dirname(__file__))
+    from processa_controles import le_relatorio
     reg = defaultdict(list)
-    for x in csv.DictReader(open("saida/registros.csv")):
-        reg[x["vaca"]].append(x)
+    arqs = sorted(glob.glob("dados/apcbrh_2025/R22_*.xlsx")) + sorted(glob.glob("dados/apcbrh/R22_*.xlsx"))
+    datas = []
+    for a in arqs:
+        c = le_relatorio(a)
+        datas.append(c["data"])
+        for x in c["rows"]:
+            if x["ccs"] is None:
+                continue
+            reg[x["vaca"]].append(dict(vaca=x["vaca"], data=c["data"].isoformat(),
+                                       parto=x["parto"].isoformat() if x["parto"] else "", ccs=x["ccs"]))
+    for v in reg.values():
+        v.sort(key=lambda x: x["data"])
+    le_base.datas = sorted(datas)
     return reg
 
 
@@ -67,12 +82,20 @@ def inconsistencias(P, reg):
 
 def liga_base(P, reg):
     """Para cada secagem, 1º e 2º controle APCBRH após o parto real (se o 1º estiver na base)."""
-    conf = dict(n=0, p1_igual=0, n2=0, p2_igual=0, p2_igual_c1_base=0, parto_plan_igual=0)
+    conf = dict(n=0, p1_igual=0, n2=0, p2_igual=0, p2_igual_c1_base=0, parto_plan_igual=0,
+                n_seca=0, seca_igual_ult=0, seca_mesma_faixa=0)
+    ini = date.fromisoformat(le_base.datas[0].isoformat())
     for p in P:
-        p["b1"] = p["b2"] = p["parto_real"] = None
+        p["b1"] = p["b2"] = p["parto_real"] = p["bseca"] = None
         rs = reg.get(p["vaca"])
         if not rs:
             continue
+        ant = [x for x in rs if 0 <= (p["seca"] - date.fromisoformat(x["data"])).days <= 60]
+        if ant and (p["seca"] - ini).days >= 0:
+            p["bseca"] = sum(x["ccs"] for x in ant) / len(ant)
+            conf["n_seca"] += 1
+            conf["seca_igual_ult"] += round(ant[-1]["ccs"]) == p["ccs_seca"]
+            conf["seca_mesma_faixa"] += (p["bseca"] >= LIM) == (p["ccs_seca"] >= LIM)
         pos = [x for x in rs if x["parto"] and date.fromisoformat(x["parto"]) > p["seca"]]
         if not pos:
             continue
@@ -80,6 +103,10 @@ def liga_base(P, reg):
         lac = [x for x in pos if x["parto"] == pos[0]["parto"]]
         c1 = date.fromisoformat(lac[0]["data"])
         p["parto_real"] = pr
+        p["seco_dias"] = (pr - p["seca"]).days
+        if not 20 <= p["seco_dias"] <= 120:
+            conf["seco_fora"] = conf.get("seco_fora", 0) + 1
+            continue  # parto não corresponde a esta secagem (mesmo critério da eficiência de secagem)
         if (c1 - pr).days > 45:
             continue  # 1º controle pós-parto anterior à nossa base
         p["b1"] = float(lac[0]["ccs"])
@@ -98,9 +125,9 @@ def pct(a, b):
     return round(100 * a / b, 1) if b else None
 
 
-def resumo(G, k1, k2):
-    g1 = [g for g in G if g[k1] is not None]
-    g2 = [g for g in G if g[k2] is not None]
+def resumo(G, k1, k2, ks="ccs_seca"):
+    g1 = [dict(g, ccs_seca=g[ks]) for g in G if g[k1] is not None and g[ks] is not None]
+    g2 = [dict(g, ccs_seca=g[ks]) for g in G if g[k2] is not None and g[ks] is not None]
     inf = [g for g in g1 if g["ccs_seca"] >= LIM]
     san = [g for g in g1 if g["ccs_seca"] < LIM]
     inf2 = [g for g in g2 if g["ccs_seca"] >= LIM]
@@ -121,19 +148,19 @@ def resumo(G, k1, k2):
     )
 
 
-def tabelas(P, k1, k2):
+def tabelas(P, k1, k2, ks="ccs_seca"):
     grupos = {}
     for b in (True, False):
         nb = "Benzafort" if b else "Sem Benzafort"
         G = [p for p in P if p["benz"] == b]
-        grupos[nb] = resumo(G, k1, k2)
-        grupos[nb + " | 1ª lactação"] = resumo([p for p in G if p["lac"] == 1], k1, k2)
-        grupos[nb + " | 2ª+ lactação"] = resumo([p for p in G if p["lac"] >= 2], k1, k2)
+        grupos[nb] = resumo(G, k1, k2, ks)
+        grupos[nb + " | 1ª lactação"] = resumo([p for p in G if p["lac"] == 1], k1, k2, ks)
+        grupos[nb + " | 2ª+ lactação"] = resumo([p for p in G if p["lac"] >= 2], k1, k2, ks)
     bis = {}
     for nome in sorted({p["bisnaga"] for p in P}):
         for b in (True, False):
             bis[f"{nome} + {'Benzafort' if b else 'sem Benzafort'}"] = resumo(
-                [p for p in P if p["bisnaga"] == nome and p["benz"] == b], k1, k2)
+                [p for p in P if p["bisnaga"] == nome and p["benz"] == b], k1, k2, ks)
     return dict(grupos=grupos, bisnaga=bis)
 
 
@@ -148,12 +175,20 @@ if __name__ == "__main__":
     inc = inconsistencias(P, reg)
     conf = liga_base(P, reg)
     out = dict(arquivo=PLAN, inconsistencias=inc, conferencia_base=conf, periodo=periodo(P),
-               fonte_planilha=tabelas(P, "p1", "p2"), fonte_apcbrh=tabelas(P, "b1", "b2"))
+               fonte_planilha=tabelas(P, "p1", "p2"), fonte_apcbrh=tabelas(P, "b1", "b2"),
+               fonte_apcbrh_total=tabelas(P, "b1", "b2", "bseca"), controles=[str(x) for x in le_base.datas])
+    # mesmas vacas da análise APCBRH completa, classificadas pela CCS SECAGEM da planilha
+    Q = [p for p in P if p["bseca"] is not None and p["b1"] is not None]
+    out["mesmas_vacas"] = {nb: dict(apcbrh=resumo([p for p in Q if p["benz"] == b], "b1", "b2", "bseca"),
+                                    planilha=resumo([p for p in Q if p["benz"] == b], "b1", "b2"),
+                                    sadia_plan_inf_apcbrh=sum(p["ccs_seca"] < LIM <= p["bseca"] for p in Q if p["benz"] == b),
+                                    inf_plan_sadia_apcbrh=sum(p["bseca"] < LIM <= p["ccs_seca"] for p in Q if p["benz"] == b))
+                           for nb, b in (("Benzafort", True), ("Sem Benzafort", False))}
     with open("saida/secagem_benzafort.json", "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=1, default=str)
     print(json.dumps(inc, ensure_ascii=False, default=str))
     print("conferência com a base:", conf)
-    for fonte in ("fonte_planilha", "fonte_apcbrh"):
+    for fonte in ("fonte_planilha", "fonte_apcbrh", "fonte_apcbrh_total"):
         print("\n==", fonte)
         for bloco in ("grupos", "bisnaga"):
             for k, v in out[fonte][bloco].items():

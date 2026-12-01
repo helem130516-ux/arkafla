@@ -432,3 +432,4 @@
   - Falta: qual equipe/turno ordenha cada lote, para virar quadro por equipe.
 - Folhas individuais para equipes (01/12/2026): scripts/gera_pdf_indicadores_equipes.py → relatorios/equipes/ (Ind1 CCS tanque 235 atenção; Ind2 CPP 14 na meta; Ind3 vacas ≥200 34,0% fora; Ind4 NI 22,8% fora; Ind5 mastite clínica nov 5,4/100 vacas/30 d fora).
   - Fazenda tem resultados mensais por equipe: % ordenhas bimodais e vacas/hora no carrossel → pedir arquivos para Ind6/Ind7 por equipe.
+- Folhas para equipes revisadas a pedido (01/12/2026): agora 4 indicadores — Ind1 CCS tanque (explicação de CCS, só histórico mensal, sem tanques), Ind2 CPP (explicação, histórico + análises do mês), Ind3 novas infecções (meta < 10%), Ind4 mastite clínica (explicação, meta < 5%, atenção 5–7, agir > 7; ações da fazenda). "Vacas com CCS alta" excluída. Títulos maiores e em negrito.

@@ -149,6 +149,7 @@ def folha(n, nome, titulo, pergunta, valor, unid, meta, alerta, sub, graf_t, gra
     numerada = any(a[:1].isdigit() for a in acoes)
     li = '<li style="list-style:none;margin-left:-14px">' if numerada else "<li>"
     acoes_html = "".join(f"{li}{a}</li>" for a in acoes)
+    ac_html = f'<div class="ac"><h2>O que a equipe pode fazer</h2><ul>{acoes_html}</ul></div>' if acoes else ""
     meta_txt = f"&lt; {br(meta)}{unid}" if estrito else f"até {br(meta)}{unid}"
     bom_txt = f"Bom &lt; {br(meta)}{unid}" if estrito else f"Bom ≤ {br(meta)}{unid}"
     lm = f'<span class="lm">– – – meta {"&lt; " if estrito else ""}{br(meta)}{unid}</span>'
@@ -172,7 +173,7 @@ h1{{font-family:"DejaVu Sans",Arial,sans-serif;font-size:46px;font-weight:800;ma
 .mid{{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;flex:1}} h2{{font-size:17px;font-weight:800;margin:4px 0 3px;padding-left:8px;border-left:5px solid #1d2621}}
 svg{{width:100%;height:auto}} .lm{{font-size:12px;font-weight:700;color:#1e6b3a;margin-left:6px;white-space:nowrap}}
 .ex{{background:#f6f4ee;border-left:5px solid #8a5a00;border-radius:6px;padding:7px 12px;margin-bottom:8px}}
-.ex h2{{color:#6b4600;margin-top:0;border:0;padding:0;font-size:18px}} .ex p{{margin:3px 0 0;font-size:12.5px;line-height:1.45}}
+.ex h2{{color:#6b4600;margin-top:0;border:0;padding:0;font-size:18px}} .ex p{{margin:3px 0 0;font-size:12.5px;line-height:1.45}} .ex.grande{{padding:12px 16px}} .ex.grande h2{{font-size:22px}} .ex.grande p{{font-size:16px;line-height:1.55}}
 .ac{{background:#eef3f8;border-left:5px solid #1B3A6B;border-radius:6px;padding:7px 12px}}
 .ac h2{{color:#1B3A6B;margin-top:0;border:0;padding:0;font-size:18px}}
 .imp{{display:block;background:#f8dcd8;color:#7a1f14;border-radius:5px;padding:5px 8px;margin:5px 0 0 0;font-size:13px}}
@@ -185,8 +186,8 @@ footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:9.
 <div class="meta"><div class="ml">Meta</div><div class="mv">{meta_txt}</div>
 <div class="fx"><span style="background:{VERDE[0]};color:{VERDE[1]}">{bom_txt}</span><span style="background:{AMAR[0]};color:{AMAR[1]}">Atenção {br(meta)}–{br(alerta)}{unid}</span><span style="background:{VERM[0]};color:{VERM[1]}">Agir &gt; {br(alerta)}{unid}</span></div></div></div>
 <div class="mid"><div><h2>{graf_t} {lm}</h2>{graf}{g2}</div><div>
-<div class="ex"><h2>{explic_t}</h2><p>{explic}</p></div>
-<div class="ac"><h2>O que a equipe pode fazer</h2><ul>{acoes_html}</ul></div></div></div>
+<div class="ex{'' if acoes else ' grande'}"><h2>{explic_t}</h2><p>{explic}</p></div>
+{ac_html}</div></div>
 <footer>{como} Metas a validar com o veterinário responsável; decisões de tratamento, secagem ou descarte são sempre com ele.</footer>
 </div></body></html>'''
     os.makedirs("relatorios/equipes", exist_ok=True)
@@ -242,18 +243,10 @@ folha(3, "Novas_infeccoes", "Novas infecções", "Quantas vacas sadias pegaram m
       texto=f"{c['N']} vacas passaram de &lt; 200 para ≥ 200 mil.<br>Controle anterior ({dbr(p['data'])}): {br(p['taxa_ni'],1)}%."),
       "Evolução no rebanho (% das vacas sadias)", barras([(dl(e["data"]), e["taxa_ni"]) for e in ev], 10, 15, "%", 40, h=210, estrito=True),
       "O que é nova infecção?",
-      "É a vaca que estava <b>sadia</b> (CCS abaixo de 200 mil) no controle anterior e passou para <b>200 mil ou mais</b> neste. "
-      "Quase sempre é mastite <b>sem sinal visível</b>: o leite parece normal, mas a vaca produz menos e aumenta a CCS do tanque. "
-      "As bactérias entram pelo canal do teto: mãos e teteiras contaminadas, teto molhado ou sujo, entrada de ar no conjunto "
-      "e vaca deitada logo após a ordenha, com o teto ainda aberto. Muitas viram crônicas.",
-      ["<b>Seguir os protocolos de ordenha:</b>",
-       "1. Luvas limpas; trocar ou lavar quando sujar",
-       "2. Pré-dipping e 3 jatos, depois pré-dipping",
-       "3. Secagem eficiente: teto limpo e seco antes da teteira",
-       "4. Teteira sem entrada de ar; não deixar cair no chão; atenção ao úbere com identificação <b>azul</b> (teto seco)",
-       "5. Pós-dipping com cobertura completa do teto, em todas as vacas",
-       "6. Após a ordenha: vacas com comida fresca no cocho, para ficarem em pé enquanto o teto fecha",
-       "<span class='imp'><b>Importante:</b> vacas do lote 10 (fitas <b>vermelhas</b>) nunca passam pelo carrossel; vaca com sinal de mastite: identificar de <b>laranja</b> e comunicar.</span>"],
+      "É a vaca que estava <b>sadia</b> (CCS abaixo de 200 mil) e passou para <b>200 mil ou mais</b> de um controle para o outro. "
+      "Ou seja: são as vacas que <b>pegaram mastite</b> no período, quase sempre sem nenhum sinal visível no leite. "
+      "Quanto maior esse número, mais mastite nova está entrando no rebanho.",
+      [],
       "Controle leiteiro APCBRH. Novas infecções = vacas com CCS &lt; 200 no controle anterior que passaram a ≥ 200 neste, ÷ vacas &lt; 200 no anterior. Jan/26 (15/01) comparado com 13/12/2025; intervalos de 15 a 37 dias.",
       graf2_t=f"Por lote em {dl(c['data'])} (sem o lote 10)", graf2=lotes_svg("ni", 10, 15, "%", 40, estrito=True),
       estrito=True)

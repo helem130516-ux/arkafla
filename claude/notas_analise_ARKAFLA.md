@@ -424,3 +424,4 @@
   - Lote 7 em 20/11: 144 vacas, DEL 0–363 (mediana 67); 48 PB + 17 PE (pós-parto), 57 S, 10 C, 7 N, 4 R.
   - Lote 15: só a vaca 4308 (parto 24/09, DEL 57, 54,6 kg, CCS 16) → incoerente com "vaca seca"; mantida na estimativa (efeito 331,0 → 331,3 se excluída).
   - Sem o lote 7 a estimativa iria a 351 → lote 7 baixa a média; mantido no tanque até confirmação.
+- Confirmado (01/12/2026): leite do lote 7 (pós-parto) vai para o tanque → lote 7 fica na estimativa do tanque e nos rankings.

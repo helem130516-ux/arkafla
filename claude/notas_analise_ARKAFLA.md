@@ -411,3 +411,7 @@
   - CCS real nov/26 (média ponderada, 14 análises) 235 (out 253, set 332); "média pagto" CCS 269 (pool 230); CPP 9,7 (pool 9,1).
   - Prêmio CCS 3,26% (out 3,02%); gordura caiu 4,5→4,0%, proteína 4,3→4,1%; preço final R$ 2,9388/L (out 3,0173).
   - Estimativa do controle 20/11 (331) muito acima do real (235): diferença −96, a maior do ano.
+- MASTITE_2026.xlsx atualizado (01/12/2026): 958 tratamentos até 30/11 (+49; nenhum removido). Nov: 84 registros, 64 vacas; 17 vacas com 2–3 registros no mês (troca de produto/retratamento: 3576, 4607, 2679 com 3).
+  - Entre controles (17/10–20/11): 106 tratamentos (+19), 5,8/100 vacas/30 d.
+  - Tratadas 01–20/11 (45 vacas) no controle 20/11: 15 crônicas, 13 NI, 8 fora do controle (lote 10?); lote 6 = 13.
+  - Inconsistências: 3520 MASTJET início 13/10 com fim 16/11 (provável 13/11); 1746 fim 26/05 antes do início 23/06; produto "Mastite clinica" sem nome (19 em nov); grafias mastjet/MASTJET, mastgen/MASTGEN. Aba SECAGEM só até 21/10.

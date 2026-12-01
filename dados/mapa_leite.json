@@ -171,6 +171,92 @@
    ],
    "total_premiacoes": 1830961.37,
    "arquivo": "mapa_2026-10.pdf"
+  },
+  {
+   "mes": "11/2026",
+   "emissao": "01/12/2026",
+   "producao_mes_l": 1968793.0,
+   "preco_final_litro": 2.9388,
+   "media_pagto": {
+    "CCS": 269.41,
+    "CPP": 9.66,
+    "GOR.": 3.5,
+    "PROT.": 3.41,
+    "SOL.": 12.59,
+    "UREIA": 13.22
+   },
+   "media_pool": {
+    "CCS": 229.87,
+    "CPP": 9.09,
+    "GOR.": 3.87,
+    "PROT.": 3.39,
+    "SOL.": 12.92,
+    "UREIA": 15.32
+   },
+   "premiacoes": [
+    {
+     "indicador": "RESFRIAMENTO",
+     "pct": 5.0,
+     "rs_litro": 0.105,
+     "total": 206723.27
+    },
+    {
+     "indicador": "PRODUCAO   >  12.00",
+     "pct": 12.0,
+     "rs_litro": 0.252,
+     "total": 496135.84
+    },
+    {
+     "indicador": "COLETA",
+     "pct": 0.0,
+     "rs_litro": 0.0017,
+     "total": 3346.95
+    },
+    {
+     "indicador": "C.P.P. - PARLPR",
+     "pct": 6.0,
+     "rs_litro": 0.126,
+     "total": 248067.92
+    },
+    {
+     "indicador": "CONFORMIDADE BPA",
+     "pct": 3.5,
+     "rs_litro": 0.0735,
+     "total": 144706.29
+    },
+    {
+     "indicador": "CRIOSCOPIA",
+     "pct": 0.0,
+     "rs_litro": 0.0,
+     "total": 0.0
+    },
+    {
+     "indicador": "PROTEINA  - PARLPR",
+     "pct": 4.1,
+     "rs_litro": 0.0861,
+     "total": 169513.08
+    },
+    {
+     "indicador": "GORDURA - PARLPR",
+     "pct": 4.0,
+     "rs_litro": 0.084,
+     "total": 165378.61
+    },
+    {
+     "indicador": "CCS - PARLPR",
+     "pct": 3.26,
+     "rs_litro": 0.0685,
+     "total": 134862.32
+    },
+    {
+     "indicador": "FLEXIBILIDADE",
+     "pct": 2.0,
+     "rs_litro": 0.042,
+     "total": 82689.31
+    }
+   ],
+   "total_premiacoes": 1651423.57,
+   "arquivo": "mapa_2026-11.pdf"
   }
  ],
  "registros": [
@@ -324,7 +410,7 @@
    "SOL._destaque": false,
    "UREIA": 12.0,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 1,
@@ -343,7 +429,7 @@
    "SOL._destaque": false,
    "UREIA": 11.3,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 1,
@@ -362,7 +448,7 @@
    "SOL._destaque": false,
    "UREIA": 14.3,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 1,
@@ -381,7 +467,7 @@
    "SOL._destaque": false,
    "UREIA": 11.7,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 1,
@@ -393,14 +479,14 @@
    "CPP": 7.0,
    "CPP_destaque": false,
    "GOR.": 3.18,
-   "GOR._destaque": true,
+   "GOR._destaque": false,
    "PROT.": 3.39,
    "PROT._destaque": false,
    "SOL.": 12.26,
    "SOL._destaque": true,
    "UREIA": 12.4,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 1,
@@ -408,7 +494,7 @@
    "periodo": 2,
    "volume_l": 105364.0,
    "CCS": 220.0,
-   "CCS_destaque": true,
+   "CCS_destaque": false,
    "CPP": 11.0,
    "CPP_destaque": false,
    "GOR.": 3.4,
@@ -419,7 +505,7 @@
    "SOL._destaque": false,
    "UREIA": 10.5,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 1,
@@ -438,7 +524,83 @@
    "SOL._destaque": false,
    "UREIA": 9.7,
    "UREIA_destaque": true,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 1,
+   "mes": "11/2026",
+   "periodo": 1,
+   "volume_l": 139154.0,
+   "CCS": 226.0,
+   "CCS_destaque": false,
+   "CPP": 10.0,
+   "CPP_destaque": false,
+   "GOR.": 3.41,
+   "GOR._destaque": false,
+   "PROT.": 3.42,
+   "PROT._destaque": false,
+   "SOL.": 12.49,
+   "SOL._destaque": false,
+   "UREIA": 12.3,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 1,
+   "mes": "11/2026",
+   "periodo": 2,
+   "volume_l": 141681.0,
+   "CCS": 260.0,
+   "CCS_destaque": false,
+   "CPP": null,
+   "CPP_destaque": false,
+   "GOR.": 3.84,
+   "GOR._destaque": true,
+   "PROT.": 3.31,
+   "PROT._destaque": false,
+   "SOL.": 12.83,
+   "SOL._destaque": true,
+   "UREIA": 16.0,
+   "UREIA_destaque": true,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 1,
+   "mes": "11/2026",
+   "periodo": 3,
+   "volume_l": 131825.0,
+   "CCS": 190.0,
+   "CCS_destaque": true,
+   "CPP": 16.0,
+   "CPP_destaque": true,
+   "GOR.": 3.17,
+   "GOR._destaque": true,
+   "PROT.": 3.37,
+   "PROT._destaque": false,
+   "SOL.": 12.27,
+   "SOL._destaque": false,
+   "UREIA": 13.4,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 1,
+   "mes": "11/2026",
+   "periodo": 4,
+   "volume_l": 307849.0,
+   "CCS": 239.0,
+   "CCS_destaque": false,
+   "CPP": 32.0,
+   "CPP_destaque": true,
+   "GOR.": 3.59,
+   "GOR._destaque": false,
+   "PROT.": 3.26,
+   "PROT._destaque": true,
+   "SOL.": 12.47,
+   "SOL._destaque": false,
+   "UREIA": 13.9,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 2,
@@ -590,7 +752,7 @@
    "SOL._destaque": true,
    "UREIA": 10.8,
    "UREIA_destaque": true,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 2,
@@ -609,7 +771,7 @@
    "SOL._destaque": false,
    "UREIA": 13.0,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 2,
@@ -623,12 +785,12 @@
    "GOR.": 3.53,
    "GOR._destaque": false,
    "PROT.": 3.45,
-   "PROT._destaque": false,
+   "PROT._destaque": true,
    "SOL.": 12.65,
    "SOL._destaque": false,
    "UREIA": 12.8,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 2,
@@ -647,7 +809,7 @@
    "SOL._destaque": false,
    "UREIA": 13.8,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 2,
@@ -663,10 +825,10 @@
    "PROT.": 3.39,
    "PROT._destaque": false,
    "SOL.": 12.66,
-   "SOL._destaque": false,
+   "SOL._destaque": true,
    "UREIA": 12.4,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 2,
@@ -685,7 +847,7 @@
    "SOL._destaque": false,
    "UREIA": 12.9,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 2,
@@ -704,7 +866,7 @@
    "SOL._destaque": false,
    "UREIA": 14.5,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 2,
@@ -723,7 +885,64 @@
    "SOL._destaque": false,
    "UREIA": 12.0,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 2,
+   "mes": "11/2026",
+   "periodo": 1,
+   "volume_l": 146021.0,
+   "CCS": 265.0,
+   "CCS_destaque": false,
+   "CPP": 5.0,
+   "CPP_destaque": false,
+   "GOR.": 3.57,
+   "GOR._destaque": true,
+   "PROT.": 3.41,
+   "PROT._destaque": false,
+   "SOL.": 12.64,
+   "SOL._destaque": false,
+   "UREIA": 15.7,
+   "UREIA_destaque": true,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 2,
+   "mes": "11/2026",
+   "periodo": 2,
+   "volume_l": 109310.0,
+   "CCS": 194.0,
+   "CCS_destaque": false,
+   "CPP": null,
+   "CPP_destaque": false,
+   "GOR.": 3.23,
+   "GOR._destaque": false,
+   "PROT.": 3.39,
+   "PROT._destaque": false,
+   "SOL.": 12.33,
+   "SOL._destaque": false,
+   "UREIA": 12.1,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 2,
+   "mes": "11/2026",
+   "periodo": 3,
+   "volume_l": 107676.0,
+   "CCS": 241.0,
+   "CCS_destaque": false,
+   "CPP": 10.0,
+   "CPP_destaque": false,
+   "GOR.": 3.44,
+   "GOR._destaque": false,
+   "PROT.": 3.33,
+   "PROT._destaque": false,
+   "SOL.": 12.51,
+   "SOL._destaque": false,
+   "UREIA": 13.6,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 3,
@@ -866,7 +1085,7 @@
    "CCS": 331.0,
    "CCS_destaque": false,
    "CPP": 17.0,
-   "CPP_destaque": false,
+   "CPP_destaque": true,
    "GOR.": 3.5,
    "GOR._destaque": false,
    "PROT.": 3.55,
@@ -875,7 +1094,7 @@
    "SOL._destaque": false,
    "UREIA": 11.2,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 3,
@@ -894,7 +1113,7 @@
    "SOL._destaque": false,
    "UREIA": 12.1,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 3,
@@ -913,7 +1132,7 @@
    "SOL._destaque": false,
    "UREIA": 14.1,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 3,
@@ -932,7 +1151,7 @@
    "SOL._destaque": false,
    "UREIA": 13.7,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 3,
@@ -951,7 +1170,7 @@
    "SOL._destaque": false,
    "UREIA": 14.4,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 3,
@@ -961,16 +1180,16 @@
    "CCS": 363.0,
    "CCS_destaque": false,
    "CPP": 16.0,
-   "CPP_destaque": false,
+   "CPP_destaque": true,
    "GOR.": 3.93,
-   "GOR._destaque": true,
+   "GOR._destaque": false,
    "PROT.": 3.52,
    "PROT._destaque": false,
    "SOL.": 13.04,
    "SOL._destaque": true,
    "UREIA": 14.6,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 3,
@@ -989,7 +1208,7 @@
    "SOL._destaque": true,
    "UREIA": 13.1,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 3,
@@ -1003,12 +1222,69 @@
    "GOR.": 3.68,
    "GOR._destaque": false,
    "PROT.": 3.34,
-   "PROT._destaque": true,
+   "PROT._destaque": false,
    "SOL.": 12.68,
    "SOL._destaque": false,
    "UREIA": 11.0,
    "UREIA_destaque": true,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 3,
+   "mes": "11/2026",
+   "periodo": 1,
+   "volume_l": 136940.0,
+   "CCS": 212.0,
+   "CCS_destaque": true,
+   "CPP": 5.0,
+   "CPP_destaque": false,
+   "GOR.": 3.44,
+   "GOR._destaque": false,
+   "PROT.": 3.32,
+   "PROT._destaque": true,
+   "SOL.": 12.47,
+   "SOL._destaque": false,
+   "UREIA": 14.7,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 3,
+   "mes": "11/2026",
+   "periodo": 2,
+   "volume_l": 104595.0,
+   "CCS": 241.0,
+   "CCS_destaque": false,
+   "CPP": 7.0,
+   "CPP_destaque": false,
+   "GOR.": 3.36,
+   "GOR._destaque": false,
+   "PROT.": 3.41,
+   "PROT._destaque": false,
+   "SOL.": 12.44,
+   "SOL._destaque": false,
+   "UREIA": 14.2,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 3,
+   "mes": "11/2026",
+   "periodo": 3,
+   "volume_l": 86183.0,
+   "CCS": 296.0,
+   "CCS_destaque": false,
+   "CPP": 15.0,
+   "CPP_destaque": false,
+   "GOR.": 3.94,
+   "GOR._destaque": true,
+   "PROT.": 3.33,
+   "PROT._destaque": false,
+   "SOL.": 12.98,
+   "SOL._destaque": false,
+   "UREIA": 15.5,
+   "UREIA_destaque": true,
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 4,
@@ -1141,7 +1417,7 @@
    "SOL._destaque": true,
    "UREIA": 14.9,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 4,
@@ -1160,7 +1436,7 @@
    "SOL._destaque": false,
    "UREIA": 14.6,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 4,
@@ -1179,7 +1455,7 @@
    "SOL._destaque": false,
    "UREIA": 12.2,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 4,
@@ -1198,7 +1474,7 @@
    "SOL._destaque": false,
    "UREIA": 14.7,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 4,
@@ -1217,7 +1493,7 @@
    "SOL._destaque": false,
    "UREIA": 13.1,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 4,
@@ -1235,8 +1511,8 @@
    "SOL.": 12.7,
    "SOL._destaque": false,
    "UREIA": 12.1,
-   "UREIA_destaque": true,
-   "fonte": "mapa_2026-10.pdf"
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
   },
   {
    "tanque": 4,
@@ -1255,7 +1531,83 @@
    "SOL._destaque": false,
    "UREIA": 12.4,
    "UREIA_destaque": false,
-   "fonte": "mapa_2026-10.pdf"
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 4,
+   "mes": "11/2026",
+   "periodo": 1,
+   "volume_l": 105965.0,
+   "CCS": 173.0,
+   "CCS_destaque": true,
+   "CPP": 7.0,
+   "CPP_destaque": false,
+   "GOR.": 3.37,
+   "GOR._destaque": true,
+   "PROT.": 3.22,
+   "PROT._destaque": true,
+   "SOL.": 12.24,
+   "SOL._destaque": true,
+   "UREIA": 11.1,
+   "UREIA_destaque": true,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 4,
+   "mes": "11/2026",
+   "periodo": 2,
+   "volume_l": 135741.0,
+   "CCS": 249.0,
+   "CCS_destaque": false,
+   "CPP": null,
+   "CPP_destaque": false,
+   "GOR.": 3.5,
+   "GOR._destaque": false,
+   "PROT.": 3.39,
+   "PROT._destaque": false,
+   "SOL.": 12.47,
+   "SOL._destaque": false,
+   "UREIA": 14.7,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 4,
+   "mes": "11/2026",
+   "periodo": 3,
+   "volume_l": 118142.0,
+   "CCS": 259.0,
+   "CCS_destaque": false,
+   "CPP": 14.0,
+   "CPP_destaque": true,
+   "GOR.": 3.52,
+   "GOR._destaque": false,
+   "PROT.": 3.4,
+   "PROT._destaque": false,
+   "SOL.": 12.59,
+   "SOL._destaque": false,
+   "UREIA": 15.0,
+   "UREIA_destaque": true,
+   "fonte": "mapa_2026-11.pdf"
+  },
+  {
+   "tanque": 4,
+   "mes": "11/2026",
+   "periodo": 4,
+   "volume_l": 197711.0,
+   "CCS": 241.0,
+   "CCS_destaque": false,
+   "CPP": 8.0,
+   "CPP_destaque": false,
+   "GOR.": 3.52,
+   "GOR._destaque": false,
+   "PROT.": 3.28,
+   "PROT._destaque": false,
+   "SOL.": 12.43,
+   "SOL._destaque": false,
+   "UREIA": 14.5,
+   "UREIA_destaque": false,
+   "fonte": "mapa_2026-11.pdf"
   }
  ],
  "avulsas": [

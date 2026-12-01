@@ -407,3 +407,7 @@
 - ≥200: 34,0% (532; +7,9 p.p.); NI 17,4% (241; taxa 22,8%, 35 dias de intervalo); crônicas 17,2% (239); recuperadas 6,7%; cura no seco 64,7%; NI no seco 23,4%.
 - Piora em todos os lotes; lotes novos 7 (144 vacas, 24% ≥200) e 15 (1 vaca). Top 10 = 10% da CCS do tanque (piora difusa).
 - Painel republicado (versão 23). Registro de mastite só até 12/11.
+- Mapa de fornecimento 11/2026 (emitido 01/12/2026) → dados/mapa_leite/mapa_2026-11.pdf. Produção 1.968.793 L (soma dos períodos confere exatamente).
+  - CCS real nov/26 (média ponderada, 14 análises) 235 (out 253, set 332); "média pagto" CCS 269 (pool 230); CPP 9,7 (pool 9,1).
+  - Prêmio CCS 3,26% (out 3,02%); gordura caiu 4,5→4,0%, proteína 4,3→4,1%; preço final R$ 2,9388/L (out 3,0173).
+  - Estimativa do controle 20/11 (331) muito acima do real (235): diferença −96, a maior do ano.

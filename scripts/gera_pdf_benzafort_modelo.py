@@ -90,17 +90,17 @@ th:nth-child(-n+2),td:nth-child(-n+2){{text-align:left}} tr.t td{{border-top:1px
 footer{{border-top:1px solid #9aa39d;margin-top:5px;padding-top:4px;font-size:9.8px;color:#3e4a43;line-height:1.38}}
 </style></head><body><div class="sheet">
 <header><div class="brand"><img class="logo" src="{LOGO_URI}" alt="ARCAFLA – Castro, Paraná"><div><h1>Secagem e Benzafort: CCS pós-parto</h1><div class="sub">Armando P. Carvalho Filho e/ou Flávio A. Carvalho · Castro/PR · Rebanho 70105</div></div></div>
-<div class="rt">Comparativo descritivo · controles APCBRH<br>Secagens de jul/25 a dez/25<br>Controles de {ini} a {ult}</div></header>
+<div class="rt">Comparativo descritivo · controles APCBRH<br>Secagens de mai/25 a dez/25<br>Controles de {ini} a {ult}</div></header>
 <div class="cards">{cards}</div>
 <div class="main"><div><h2>Cura e nova infecção após o parto, pelos controles APCBRH (%)</h2>
 <div class="leg"><span><i style="background:{CB}"></i>Com Benzafort</span><span><i style="background:{CS}"></i>Sem Benzafort</span></div>{g}
-<div class="aviso"><b>Com os controles APCBRH, os grupos ficaram parecidos</b> na cura e na nova infecção. Nas mesmas vacas, usando a CCS SECAGEM da planilha,
-a nova infecção no 1º controle seria {br(pb["ni_c1"])}% com × {br(ps["ni_c1"])}% sem Benzafort: a diferença vem da classificação à secagem.
+<div class="aviso"><b>Tendência a menos nova infecção com Benzafort</b> ({br(b["ni_c1"])}% × {br(s["ni_c1"])}% no 1º e {br(b["ni_c2"])}% × {br(s["ni_c2"])}% no 2º controle), mas a diferença ainda cabe no acaso com esse número de vacas e aparece nas vacas de 2ª+ lactação, não nas de 1ª. Nas mesmas vacas, usando a CCS SECAGEM da planilha,
+a nova infecção no 1º controle seria {br(pb["ni_c1"])}% com × {br(ps["ni_c1"])}% sem Benzafort: a diferença fica maior por causa da classificação à secagem.
 {MV["Sem Benzafort"]["sadia_plan_inf_apcbrh"]} vacas sem Benzafort estão como sadias na planilha, mas com média ≥ 200 nos controles; {MV["Benzafort"]["inf_plan_sadia_apcbrh"]} com Benzafort estão como infectadas na planilha e com média &lt; 200.</div></div>
 <div><h2>Por bisnaga (controles APCBRH)</h2>
 <table><thead><tr><th>Bisnaga</th><th>Benzaf.</th><th>Vacas</th><th>Infect. secagem</th><th>Cura 1º ctrl (n)</th><th>Nova infec. 1º (n)</th><th>≥200 1º ctrl</th><th>≥200 2º ctrl</th></tr></thead><tbody>{rows}</tbody></table>
 <div class="aviso">Grupos com poucas vacas (n entre parênteses) variam muito por acaso. A escolha da bisnaga e o uso do Benzafort não foram aleatórios e mudaram ao longo dos meses: a tabela descreve as vacas, não mede a eficácia dos produtos. Todas receberam selante (Sellat).</div></div></div>
-<footer><b>Critérios:</b> CCS em mil céls/mL, limite 200. À secagem = média dos controles APCBRH nos 60 dias antes da data de secagem; pós-parto = 1º e 2º controle depois do parto; só período seco de 20 a 120 dias. Cura = infectada à secagem com CCS &lt; 200; nova infecção = sadia à secagem com CCS ≥ 200. Secagens de mai a início de jul/25 ficam fora (sem controle antes de 07/07/2025).
+<footer><b>Critérios:</b> CCS em mil céls/mL, limite 200. À secagem = média dos controles APCBRH nos 60 dias antes da data de secagem; pós-parto = 1º e 2º controle depois do parto; só período seco de 20 a 120 dias. Cura = infectada à secagem com CCS &lt; 200; nova infecção = sadia à secagem com CCS ≥ 200. Ficam fora as secagens sem controle nos 60 dias antes (não há controle de mar/25).
 Redução da CCS não comprova cura microbiológica. Decisões com o veterinário responsável.
 <b>Conferência da planilha:</b> CCS PARTO 1 igual ao 1º controle APCBRH em {C["p1_igual"]} de {C["n"]} vacas e PARTO 2 igual ao 2º em {C["p2_igual"]} de {C["n2"]}; CCS SECAGEM igual ao último controle antes da secagem em {C["seca_igual_ult"]} de {C["n_seca"]} (mesma faixa ≥/&lt; 200 em {C["seca_mesma_faixa"]}); DATA PARTO tem só {I["datas_parto_distintas"]} datas e bate com a APCBRH em {C["parto_plan_igual"]} de {C["n"]};
 {len(I["parto_antes_ou_igual_secagem"])} linhas com parto antes da secagem; brinco 4472 duplicado; {I["sem_registro_na_base"]} vacas sem nenhum registro nos controles; {C.get("seco_fora", 0)} com o parto seguinte fora de 20–120 dias.

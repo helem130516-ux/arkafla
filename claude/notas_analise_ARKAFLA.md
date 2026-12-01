@@ -396,3 +396,8 @@
   - Conferência: CCS PARTO 1 = 1º ctrl APCBRH em 380/512 (bom em partos de 2025, ruim a partir de jan/26); PARTO 2 = 2º em 312/506; CCS SECAGEM = último ctrl em 95/414 (mesma faixa 337/414).
   - Resultado APCBRH (187 com / 170 sem): infectadas 39% × 15%; cura 1º ctrl 67% (73) × 62% (26); NI 1º ctrl 20% (114) × 19% (144); NI 2º 12% × 16%. Diferenças compatíveis com acaso (Fisher p ≥ 0,47).
   - Nas mesmas vacas, com CCS SECAGEM da planilha: NI 10% × 20% → vantagem aparente vem da classificação à secagem (20 "sadias" sem Benzafort com média ≥200; 30 "infectadas" com Benzafort com média <200).
+- 01/12/2026: + R22 07/04, 06/05 e 06/06/2025 (falta mar/25). Agora 281 com / 227 sem Benzafort (de 614).
+  - Infectadas 43% × 14%; cura 1º 71% (121) × 61% (31), p=0,38; NI 1º 16% (160) × 23% (196), p=0,14; NI 2º 11% × 17%, p=0,09.
+  - OR de NI (Mantel-Haenszel) 0,65 bruto; 0,70 por bisnaga+lactação; 0,71 por bisnaga+mês → tendência, não confirmada.
+  - Heterogêneo: Ciprolac NI 30% com × 9% sem; Intrasec 26% × 26%; Mamyzin 0% × 34%; Rilexine 2% × 28%. 1ª lactação 20% × 18%; 2ª+ 13,5% × 26%.
+  - Mesmas vacas com CCS SECAGEM da planilha: NI 8% × 22% (22 "sadias" sem Benzafort com média ≥200; 35 "infectadas" com Benzafort com média <200).

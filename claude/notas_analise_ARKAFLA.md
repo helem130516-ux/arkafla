@@ -1139,3 +1139,6 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   (3 frescas DEL 17–25, 3 DNB, 1 vazia), 1 DNB do lote 6, 1 seca e 1 inseminada do lote 1. DNB 52 (−4).
 - Lote 10: 4 entradas, 20 saídas (9 → lote 6, 7 saíram do rebanho, 2 → 15, 2 → 1) → 63. 28 vacas do 15 → 14.
 - 1 parto (30/11 corrigido para 4). Vacas < 20 kg 42 (−13). Vazias IA > 35 d 93 (+1).
+
+## 02/12/2026 – coletas (PDF 02/12 15h52)
+- 01/12: 66.884 L (07h40 tanque 1 + 15h06 tanque 3) = 69.024 kg; DairyPlan +2,1%. Média do período (22/11–01/12): +0,6%.

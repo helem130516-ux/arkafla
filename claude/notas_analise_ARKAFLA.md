@@ -1131,3 +1131,11 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 ## 01/12/2026 – coletas (PDF 01/12 16h30, período 29/11 a 01/12)
 - 30/11: 70.218 L (08h00 tanque 1 + 16h32 tanque 4) = 72.465 kg; DairyPlan −5,1%. Média do período (21–30/11): +0,4%.
 - Virada do mês funcionou: o PDF novo começa em 29/11 e as coletas foram juntadas pelo boleto aos PDFs de novembro.
+
+## 02/12/2026 – rotina diária (relatório de 01/12, terça)
+- Pesagens normais (1,08 · 1,05 · 1,06 · 1,09 · 1,08 · 1,09 · 1,10); sem correções.
+- Produção 46,0 kg (+1,8; maior desde 01/11), alta em quase todos os lotes; ECM 47,8; DairyPlan 70.500 kg (+1.741).
+- Lactação 1604 (−35): 29 secagens (27 do lote 6, 2 do 10) e 10 saídas de adultas – 7 do lote 10
+  (3 frescas DEL 17–25, 3 DNB, 1 vazia), 1 DNB do lote 6, 1 seca e 1 inseminada do lote 1. DNB 52 (−4).
+- Lote 10: 4 entradas, 20 saídas (9 → lote 6, 7 saíram do rebanho, 2 → 15, 2 → 1) → 63. 28 vacas do 15 → 14.
+- 1 parto (30/11 corrigido para 4). Vacas < 20 kg 42 (−13). Vazias IA > 35 d 93 (+1).

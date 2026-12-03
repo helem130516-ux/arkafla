@@ -1150,3 +1150,6 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - 6 partos (01/12 corrigido para 5); 0 saídas. Lote 10: 3 entradas, 5 saídas → 61.
 - 84 inseminações (71 vazias + 13 frescas → Bred): vazias IA > 35 d 93 → 57. Diagnósticos: 26 prenhas, 14 vazias,
   5 perdas (Prenha → Vazia). 5 novas DNB (57). Novilhas gestantes 574 (+18).
+
+## 03/12/2026 – coletas (PDF 03/12 17h47)
+- 02/12: 70.225 L (05h56 tanque 1 + 19h37 tanque 4) = 72.472 kg; DairyPlan −6,5%. Média do período (23/11–02/12): −0,2%.

@@ -1142,3 +1142,11 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 
 ## 02/12/2026 – coletas (PDF 02/12 15h52)
 - 01/12: 66.884 L (07h40 tanque 1 + 15h06 tanque 3) = 69.024 kg; DairyPlan +2,1%. Média do período (22/11–01/12): +0,6%.
+
+## 03/12/2026 – rotina diária (relatório de 02/12, quarta)
+- Pesagens normais (1,04 · 0,99 · 1,02 · 1,03 · 1,04 · 1,07 · 1,07); sem correções.
+- Produção 44,2 kg (−1,8 após o pico de 46,0); ECM 46,0; DairyPlan 67.795 kg. Lactação 1617 (+13).
+- Quarta: 44,43 kg/vaca no tanque, −1,9 vs terça e +0,6 kg (+1,4%) vs média dos 7 dias anteriores.
+- 6 partos (01/12 corrigido para 5); 0 saídas. Lote 10: 3 entradas, 5 saídas → 61.
+- 84 inseminações (71 vazias + 13 frescas → Bred): vazias IA > 35 d 93 → 57. Diagnósticos: 26 prenhas, 14 vazias,
+  5 perdas (Prenha → Vazia). 5 novas DNB (57). Novilhas gestantes 574 (+18).

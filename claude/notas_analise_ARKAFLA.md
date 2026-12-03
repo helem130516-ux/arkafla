@@ -1153,3 +1153,7 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 
 ## 03/12/2026 – coletas (PDF 03/12 17h47)
 - 02/12: 70.225 L (05h56 tanque 1 + 19h37 tanque 4) = 72.472 kg; DairyPlan −6,5%. Média do período (23/11–02/12): −0,2%.
+- Análises (PDF Castrolanda emitido 03/12 17h53, mês 11/2026): 05, 06, 13 e 17/11 iguais às já lançadas; novas de
+  24/11 só dos tanques 1 e 4: T1 gord 3,59 · prot 3,26 · CPP 32 · ureia 13,9 · CCS 239; T4 3,52 · 3,28 · 8 · 14,5 · 241.
+  CPP do tanque 1 (32) é a maior de todas as análises; proteína 3,26–3,28 abaixo da média (3,37).
+  Resumo refeito: monitoramento/analises/Resumo_Analises_Tanque_2026-11-24.pdf.

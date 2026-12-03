@@ -349,5 +349,31 @@
   "ureia": 15.0,
   "fonte": "analise_tanque/Castrolanda_Resultado_Analise_2026-11_emitido_2026-11-23.pdf",
   "grupo": "Relatório mensal Castrolanda 11/2026 (análises de 17/11)"
+ },
+ {
+  "data": "2026-11-24",
+  "tanque": 1,
+  "cpp": 32.0,
+  "ccs": 239.0,
+  "gordura": 3.59,
+  "proteina": 3.26,
+  "lactose": 4.68,
+  "st": 12.47,
+  "ureia": 13.9,
+  "fonte": "analise_tanque/Castrolanda_Resultado_Analise_2026-11_emitido_2026-12-03.pdf",
+  "grupo": "Relatório mensal Castrolanda 11/2026 (análises de 24/11, tanques 1 e 4)"
+ },
+ {
+  "data": "2026-11-24",
+  "tanque": 4,
+  "cpp": 8.0,
+  "ccs": 241.0,
+  "gordura": 3.52,
+  "proteina": 3.28,
+  "lactose": 4.69,
+  "st": 12.43,
+  "ureia": 14.5,
+  "fonte": "analise_tanque/Castrolanda_Resultado_Analise_2026-11_emitido_2026-12-03.pdf",
+  "grupo": "Relatório mensal Castrolanda 11/2026 (análises de 24/11, tanques 1 e 4)"
  }
 ]

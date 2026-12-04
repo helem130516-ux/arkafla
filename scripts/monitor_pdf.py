@@ -182,6 +182,10 @@ for r in range(HR + 1, ws.max_row + 1):
             "vfmt": ws.cell(r, vcol).number_format if vcol else "0",
             "entrada": (ws.cell(r, dcols[0]).fill.fgColor.rgb or "")[-6:].upper() == "FFF6D6"})
 itens = {l["rot"]: l for l in linhas if l["tipo"] == "item"}
+# consumo de MS, sobra e ruminação (OneFeed/SenseHub) ficam só na planilha e no gráfico "Produção por lote" da página 1:
+# a usuária pediu (04/12/2026) para não mostrar essas linhas na tabela da página 2
+SO_PAGINA1 = ("Consumo de MS", "Sobra", "Ruminação")
+linhas = [l for l in linhas if not (l["tipo"] == "item" and l["rot"].startswith(SO_PAGINA1))]
 
 
 def serie(rot):

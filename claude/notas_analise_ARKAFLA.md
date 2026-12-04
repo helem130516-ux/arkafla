@@ -1238,3 +1238,9 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   ainda com cargas/sobras a revisar no OneFeed.
 - 04/12 – pedido "colocar no gráfico produção por lote": embaixo das barras, 3 linhas por lote (MS kg, Sobra %,
   Rum. min) do último dia (grafico_barras com rodape=). Exemplo enviado; aguardando aprovação.
+- 04/12 – APROVADO ("assim ficou perfeito"); depois: "não precisa das linhas na folha 2" → as linhas de consumo,
+  sobra e ruminação ficam só na planilha e no gráfico "Produção por lote" (página 1); a tabela da página 2 voltou
+  ao que era (filtro SO_PAGINA1 em monitor_pdf.py).
+- 04/12 – as duas rotinas estavam DESLIGADAS desde 04/12 (auto_disabled_env_deleted: o ambiente foi arquivado na
+  tentativa de salvar as variáveis). Reativadas: 10h48 (com a coleta de alimentação no passo 6) e 15h53 (modo aviso,
+  texto reescrito para o que já se fazia na prática).

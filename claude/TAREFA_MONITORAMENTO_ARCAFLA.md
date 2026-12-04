@@ -283,6 +283,7 @@ os dias).
     Consistência → ruminação média diária do grupo (min/dia). Grupos = lotes.
 - Planilha: abaixo da "Produção média do lote X", 3 linhas por lote: Consumo de MS (kg/vaca), Sobra (% = sobra ÷
   fornecido em MN) e Ruminação (min/dia); no fim, médias dos lotes 1–7 ponderadas pelas vacas.
+  Essas linhas NÃO aparecem na tabela da página 2 do PDF (pedido da usuária); só na planilha e na página 1.
 - PDF página 1: gráfico "Produção por lote" com MS kg / Sobra / Rum. min embaixo de cada barra e as médias no título.
 - Contagem de vacas: a usuária quer sempre a do BoviSync. No OneFeed os lotes 1–8, 10, 13, 14, 15, 16 estão
   vinculados ao HMS (sincronização automática ~06h31); 17, 20 e 30 sem vínculo.

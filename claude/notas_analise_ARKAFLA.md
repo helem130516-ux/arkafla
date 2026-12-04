@@ -1157,3 +1157,13 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   24/11 só dos tanques 1 e 4: T1 gord 3,59 · prot 3,26 · CPP 32 · ureia 13,9 · CCS 239; T4 3,52 · 3,28 · 8 · 14,5 · 241.
   CPP do tanque 1 (32) é a maior de todas as análises; proteína 3,26–3,28 abaixo da média (3,37).
   Resumo refeito: monitoramento/analises/Resumo_Analises_Tanque_2026-11-24.pdf.
+
+## 04/12/2026 – coletas (PDF 04/12 09h36) + rotina diária (relatório de 03/12, quinta), rodadas juntas às 09h40
+- Coletas: 03/12 = 70.195 L (13h03 tanque 2 + 17h56 tanque 3) = 72.441 kg; DairyPlan −5,3%. Média do período −1,2%.
+- Pesagens normais (1,04 · 1,00 · 1,03 · 1,02 · 1,06 · 1,05 · 1,06); sem correções.
+- Produção 45,3 kg (+1,1); ECM 47,0; DairyPlan 68.615 kg. Quinta: 45,5 kg/vaca no tanque, +1,1 vs quarta e
+  +1,25 kg (+2,8%) vs média dos 7 dias anteriores.
+- Lactação 1606 (−11): 35 secagens (Prenha → Dry; 8 vacas dos lotes 5/6 → 15) e 4 saídas (DNB do lote 6, prenha do 5,
+  seca do 14, fresca DEL 12 do lote 7). 2 partos. Lote 10 parado (0/0, 61).
+- 39 inseminações: vazias IA > 35 d 57 → 44; DEL > 70 sem IA 17 → 8. Vacas < 20 kg 36 (−13).
+- Pedido novo da usuária: acessar OneFeed e SenseHub (Allflex) para criar linha de consumo e de ruminação por lote.

@@ -1188,3 +1188,6 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - Regra completa das cargas no OneFeed: (1) água faltando → completar com o previsto da receita; (2) descarga sem
   baixa → lançar o previsto e encerrar a carga. Primeira vez: mandar a lista e aplicar só depois do ok. Depois,
   calcular kg de MS/vaca/dia por lote para a linha nova do relatório (layout só muda depois de aprovado).
+- CORREÇÃO da regra (usuária, 04/12): nas descargas sem baixa, lançar o VALOR CARREGADO e descarregar 100% da carga
+  (não o previsto); depois encerrar a carga. Regra final: (1) água faltando → previsto da receita;
+  (2) descarga sem baixa → 100% do peso carregado, e encerrar a carga.

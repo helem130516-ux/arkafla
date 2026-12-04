@@ -1167,3 +1167,11 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   seca do 14, fresca DEL 12 do lote 7). 2 partos. Lote 10 parado (0/0, 61).
 - 39 inseminações: vazias IA > 35 d 57 → 44; DEL > 70 sem IA 17 → 8. Vacas < 20 kg 36 (−13).
 - Pedido novo da usuária: acessar OneFeed e SenseHub (Allflex) para criar linha de consumo e de ruminação por lote.
+
+## 04/12/2026 – OneFeed e SenseHub (consumo e ruminação por lote) – em preparação
+- Endereços: OneFeed = https://onemilc.com/login (e-mail + senha); SenseHub (SCR/Allflex) =
+  https://st.scrdairy.com/ (usuário, senha e Farm ID). Os dois abrem a partir deste ambiente.
+- Credenciais salvas pela usuária no ambiente como FEED_USER / FEED_PASS e SENSEHUB_USER / SENSEHUB_PASS /
+  SENSEHUB_FARM (valem a partir do próximo reinício da sessão). Nunca gravar os valores em arquivo.
+- Usuária: "dentro do OneFeed será preciso corrigir as cargas antes de gerar o consumo". Não alterar nada no OneFeed
+  sem instrução explícita; primeiro só ler e mostrar as cargas suspeitas. Aguardando ela explicar o que corrigir.

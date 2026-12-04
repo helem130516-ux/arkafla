@@ -1205,3 +1205,5 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   · 17h27 BOIS lote 16: carregado 2.415 kg, descarga 0.
   · 13h05 PRIMIPARAS lotes 1/10/7: carregado 5.590 kg e descarregado 7.420 kg (mais que o carregado) – conferir.
   Nada foi alterado no OneFeed.
+- Usuária (04/12): cargas de SECAS repetidas no mesmo trato → dar baixa em só UMA (a de 10h20 já está baixada;
+  a de 10h04 fica sem baixa). Aguardando ok para as correções dos lotes 14, 4 e 16 e resposta sobre a 13h05.

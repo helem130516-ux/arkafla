@@ -292,3 +292,7 @@ os dias).
   100% do carregado; carga dividida → programado de cada lote; sempre encerrar; carga repetida no mesmo trato →
   baixa em só uma; primeira vez listar e aplicar só com o ok. Sobras com erro de digitação (ex.: 3.500 em vez de
   350) → avisar a usuária.
+
+- "Atenção hoje" (página 1): até 3 avisos de alimentação por lote – ruminação caiu ≥ 30 min, ofegação subiu ≥ 30 min ou
+  consumo de MS caiu ≥ 10% em relação à média dos 7 dias anteriores do lote (base: correlações de 04/12, ver
+  monitoramento/analises/Correlacoes_ARCAFLA.pdf; refazer com `python3 scripts/correlacoes.py`).

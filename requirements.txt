@@ -1,6 +1,8 @@
-pandas
+matplotlib
 openpyxl
-reportlab
-pypdf
+pandas
 pillow
 playwright
+pypdf
+reportlab
+scipy

@@ -572,6 +572,13 @@ def alim_lote(lt, tipo):
     return v.get(tipo)
 
 
+def alim_lote_dia(lt, tipo, dia):
+    v = ALIM.get(dia, {}).get(str(lt), {})
+    if tipo == "sobra":
+        return None
+    return v.get(tipo)
+
+
 def alim_media(tipo):
     tot = peso = 0.0
     for lt in range(1, 8):
@@ -663,7 +670,35 @@ def atencao(max_n=6):
     return out
 
 
-at = atencao()
+def alertas_alimentacao(max_n=3):
+    """Avisos de consumo de MS, ruminação e ofegação por lote (OneFeed/SenseHub; pedido da usuária em 04/12/2026):
+    último dia × média dos 7 dias anteriores do mesmo lote. Na análise de correlação, ruminação e ofegação andam
+    juntas (r ≈ −0,7) e a produção do dia seguinte acompanha a ruminação; por isso esses avisos antecipam quedas."""
+    dias_ant = [d for d in sorted(ALIM) if d < ultimo.strftime("%Y-%m-%d")][-7:]
+    out = []
+    for lt in range(1, 8):
+        for tipo, rot, limite, un, nf_, ruim in (("rum", "Ruminação", 30, " min", "0", -1),
+                                                 ("ofeg", "Ofegação", 30, " min", "0", +1),
+                                                 ("ms", "Consumo de MS", 0.10, " kg", "0.0", -1)):
+            hoje = alim_lote(lt, tipo)
+            ant = [alim_lote_dia(lt, tipo, d) for d in dias_ant]
+            ant = [x for x in ant if x is not None]
+            if hoje is None or len(ant) < 3:
+                continue
+            med = sum(ant) / len(ant)
+            dif = hoje - med
+            piora = dif * ruim
+            lim = limite * med if tipo == "ms" else limite
+            if piora >= lim:
+                out.append((piora / lim, f'<font name="Sym" color="#B42D2D">{"▼" if dif < 0 else "▲"}</font> '
+                                         f'<b>{rot} do lote {lt}</b>: {fmt(hoje, nf_)}{un} '
+                                         f'({fmt(dif, nf_, sinal=True)} vs média 7 dias)'))
+    out.sort(key=lambda x: -x[0])
+    return [t for _, t in out[:max_n]]
+
+
+at_alim = alertas_alimentacao() if dia_alim else []
+at = atencao(6 - len(at_alim)) + at_alim
 if at:  # duas colunas para ocupar menos altura
     meio = (len(at) + 1) // 2
     col_at = [Paragraph("<br/>".join(at[:meio]), st_at), Paragraph("<br/>".join(at[meio:]), st_at)]

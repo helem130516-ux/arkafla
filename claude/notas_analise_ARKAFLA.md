@@ -1252,3 +1252,14 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   tratada como min/dia – confirmar com a usuária) e taxa de saúde do painel (HealthRate, só valor atual → guardado
   no dia do relatório a cada coleta). Gráfico por lote: linha "Ofeg. min"; título com médias e "saúde 97%".
   Histórico: abas Ofegação e Taxa de saúde em monitoramento/historico/Consumo_Sobra_Ruminacao_ARCAFLA.xlsx.
+
+## 04/12/2026 – correlações (pedido: "correlação de produção e sólidos com ruminação, consumo e ofegação")
+- scripts/correlacoes.py → monitoramento/analises/Correlacoes_ARCAFLA.pdf/.xlsx (30/10 a 03/12; consumo desde 04/11;
+  consumo suspeito fora: < 15 kg MS e lotes 4/5 em 02–03/12).
+- Rebanho por dia: ruminação × ofegação r = −0,75 (forte); produção × ruminação +0,38 (p 0,03); produção do dia
+  seguinte × ruminação +0,41, × consumo de MS +0,37, × ofegação −0,35 (todas p < 0,05). Dias de calor 18–20/11:
+  ofegação ~105, ruminação ~484, produção 38,7–39,0.
+- Dentro do lote: ruminação × ofegação −0,65; produção × ruminação +0,21; produção × DEL −0,37.
+- Sólidos: só 5 análises do tanque em novembro → indicativo (proteína × ruminação +0,82, p 0,09).
+- Pedido "colocar na linha de alertas": "Atenção hoje" ganhou até 3 avisos por lote (ruminação −30 min, ofegação
+  +30 min ou consumo de MS −10% vs média dos 7 dias anteriores do lote), dentro dos 6 do quadro.

@@ -1175,3 +1175,5 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   SENSEHUB_FARM (valem a partir do próximo reinício da sessão). Nunca gravar os valores em arquivo.
 - Usuária: "dentro do OneFeed será preciso corrigir as cargas antes de gerar o consumo". Não alterar nada no OneFeed
   sem instrução explícita; primeiro só ler e mostrar as cargas suspeitas. Aguardando ela explicar o que corrigir.
+- Erros típicos nas cargas do OneFeed (usuária, 04/12): ingredientes faltando na carga e descargas sem baixa
+  (descarga não registrada no lote). Conferir isso antes de calcular consumo por lote.

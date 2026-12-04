@@ -20,6 +20,7 @@ Uso:
     python3 scripts/monitor_pdf.py [planilha.xlsx]
 """
 import math
+import json
 import os
 import re
 import sys
@@ -182,10 +183,6 @@ for r in range(HR + 1, ws.max_row + 1):
             "vfmt": ws.cell(r, vcol).number_format if vcol else "0",
             "entrada": (ws.cell(r, dcols[0]).fill.fgColor.rgb or "")[-6:].upper() == "FFF6D6"})
 itens = {l["rot"]: l for l in linhas if l["tipo"] == "item"}
-# consumo de MS, sobra e ruminação (OneFeed/SenseHub) ficam só na planilha e no gráfico "Produção por lote" da página 1:
-# a usuária pediu (04/12/2026) para não mostrar essas linhas na tabela da página 2
-SO_PAGINA1 = ("Consumo de MS", "Sobra", "Ruminação")
-linhas = [l for l in linhas if not (l["tipo"] == "item" and l["rot"].startswith(SO_PAGINA1))]
 
 
 def serie(rot):
@@ -559,21 +556,45 @@ g_prod = caixa("Produção por vaca nos últimos dias",
                                ("ecm", serie("Média de leite ECM (gordura e proteína do tanque)"), S3)],
                               G1W - 10, GH1, "0.0", area="todas", valores=True), G1W)
 lotes = [itens.get(f"Produção média do lote {lt} (DP)") for lt in range(1, 8)]
-# consumo de MS, sobra e ruminação de cada lote no último dia (OneFeed / SenseHub), embaixo das barras
+# consumo de MS, sobra e ruminação de cada lote no último dia, lidos de dados/alimentacao.json (OneFeed/SenseHub;
+# scripts/baixa_alimentacao.py) – ficam só embaixo das barras e no título deste gráfico (pedido da usuária, 04/12/2026)
+ALIM = json.load(open("dados/alimentacao.json")) if os.path.exists("dados/alimentacao.json") else {}
+dia_alim = ALIM.get(ultimo.strftime("%Y-%m-%d"), {})
+
+
+def alim_lote(lt, tipo):
+    v = dia_alim.get(str(lt), {})
+    if tipo == "sobra":
+        if "sobra" in v and "mn" in v and v.get("vacas"):
+            forn = v["mn"] * v["vacas"] + v["sobra"]
+            return v["sobra"] / forn if forn > 0 else None
+        return None
+    return v.get(tipo)
+
+
+def alim_media(tipo):
+    tot = peso = 0.0
+    for lt in range(1, 8):
+        v, x = dia_alim.get(str(lt), {}), alim_lote(lt, tipo)
+        if x is None or not v.get("vacas"):
+            continue
+        w = (v["mn"] * v["vacas"] + v["sobra"]) if tipo == "sobra" else v["vacas"]
+        tot, peso = tot + x * w, peso + w
+    return tot / peso if peso else None
+
+
 rodape_lote = []
-for rot, chave, nf_ in (("MS kg", "Consumo de MS do lote", "0.0"), ("Sobra", "Sobra do lote", "0%"),
-                        ("Rum. min", "Ruminação do lote", "0")):
-    its = [itens.get(f"{chave} {lt}") for lt in range(1, 8)]
-    if any(its):
-        rodape_lote.append((rot, [fmt(it["vals"][-1], nf_) if it and isinstance(it["vals"][-1], (int, float))
-                                  else "–" for it in its]))
+if dia_alim:
+    for rot, tipo, nf_ in (("MS kg", "ms", "0.0"), ("Sobra", "sobra", "0%"), ("Rum. min", "rum", "0")):
+        rodape_lote.append((rot, [fmt(alim_lote(lt, tipo), nf_) if alim_lote(lt, tipo) is not None else "–"
+                                  for lt in range(1, 8)]))
 v_lote = [num(it["vals"][-1]) if it else None for it in lotes]
 e_lote = [dp(it["vals"][-1]) if it else None for it in lotes]
 g_lote = caixa(f"Produção por lote em {ultimo:%d/%m}",
-               (f"kg/vaca · traço = ± DP · lotes 1–7: <b>MS {v_ult('Consumo de MS médio (lotes 1 a 7)', '0.0')} kg</b>"
-                f" · sobra {v_ult('Sobra média (lotes 1 a 7)', '0.0%')}"
-                f" · <b>rum. {v_ult('Ruminação média (lotes 1 a 7)', '0')} min</b>"
-                if itens.get("Consumo de MS médio (lotes 1 a 7)") else
+               (f"kg/vaca · traço = ± DP · lotes 1–7: <b>MS {fmt(alim_media('ms'), '0.0')} kg</b>"
+                f" · sobra {fmt(alim_media('sobra'), '0.0%')}"
+                f" · <b>rum. {fmt(alim_media('rum'), '0')} min</b>"
+                if dia_alim and alim_media("ms") is not None else
                 "Média em kg/vaca · traço = ± desvio padrão (quanto maior, mais desigual o lote)"),
                grafico_barras([f"Lote {i}" for i in range(1, 8)], v_lote, G2W - 10, GH1, "0.0", erros=e_lote,
                               cores=[COR_LOTE[i] for i in range(1, 8)], rodape=rodape_lote),

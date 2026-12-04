@@ -1244,3 +1244,7 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - 04/12 – as duas rotinas estavam DESLIGADAS desde 04/12 (auto_disabled_env_deleted: o ambiente foi arquivado na
   tentativa de salvar as variáveis). Reativadas: 10h48 (com a coleta de alimentação no passo 6) e 15h53 (modo aviso,
   texto reescrito para o que já se fazia na prática).
+- 04/12 – "somente guardar o histórico em outra pasta": linhas tiradas da planilha principal (monitor_diario.py voltou
+  ao que era); PDF lê dados/alimentacao.json direto para o gráfico por lote; histórico em
+  monitoramento/historico/Consumo_Sobra_Ruminacao_ARCAFLA.xlsx (scripts/historico_alimentacao.py).
+- Pedidos novos: SenseHub → linha de "taxa de saúde" e "média de ofegação (estresse térmico) dos lotes".

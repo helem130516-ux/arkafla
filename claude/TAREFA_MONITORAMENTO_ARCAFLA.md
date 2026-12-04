@@ -281,9 +281,9 @@ os dias).
     calcula), MN por vaca, Sobras (kg MN) e Contagem, por lote e dia.
   - SenseHub (https://st.scrdairy.com, `SENSEHUB_USER`/`SENSEHUB_PASS`/`SENSEHUB_FARM`): Grupos → grupo →
     Consistência → ruminação média diária do grupo (min/dia). Grupos = lotes.
-- Planilha: abaixo da "Produção média do lote X", 3 linhas por lote: Consumo de MS (kg/vaca), Sobra (% = sobra ÷
-  fornecido em MN) e Ruminação (min/dia); no fim, médias dos lotes 1–7 ponderadas pelas vacas.
-  Essas linhas NÃO aparecem na tabela da página 2 do PDF (pedido da usuária); só na planilha e na página 1.
+- NÃO entram na planilha principal nem na página 2 (pedido da usuária: "somente guardar o histórico em outra
+  pasta"): histórico em monitoramento/historico/Consumo_Sobra_Ruminacao_ARCAFLA.xlsx (scripts/historico_alimentacao.py;
+  abas Consumo de MS, Sobra, Ruminação e Tudo; médias dos lotes 1–7 ponderadas pelas vacas).
 - PDF página 1: gráfico "Produção por lote" com MS kg / Sobra / Rum. min embaixo de cada barra e as médias no título.
 - Contagem de vacas: a usuária quer sempre a do BoviSync. No OneFeed os lotes 1–8, 10, 13, 14, 15, 16 estão
   vinculados ao HMS (sincronização automática ~06h31); 17, 20 e 30 sem vínculo.

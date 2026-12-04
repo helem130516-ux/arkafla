@@ -81,8 +81,6 @@ DATAS = [data_do_nome(p) for p in arquivos]
 DIAS = DATAS[-NDIAS:]                    # dias exibidos
 ND = len(DIAS)
 vendido = json.load(open(VENDIDO)) if os.path.exists(VENDIDO) else {}
-ALIM = "dados/alimentacao.json"  # consumo (OneFeed) e ruminação (SenseHub) por lote – scripts/baixa_alimentacao.py
-alim = json.load(open(ALIM)) if os.path.exists(ALIM) else {}
 ANALISES = "dados/analise_tanque.json"
 COLETAS = "dados/coletas_leite.json"
 analises = sorted(json.load(open(ANALISES)) if os.path.exists(ANALISES) else [],
@@ -375,39 +373,6 @@ def data_tanque(d):
 data_tanque.sem_media = True
 
 
-def entrada(tipo, lotes):
-    """Marcador: valor de entrada por lote e dia, de dados/alimentacao.json (pedido da usuária em 04/12/2026).
-    tipo: "ms" = consumo de MS real (fornecido − sobra) em kg/vaca, como o OneFeed calcula; "sobra" = % de sobra
-    (sobra ÷ fornecido, em matéria natural); "rum" = ruminação média do grupo no SenseHub (min/dia).
-    Com mais de um lote, faz a média ponderada pelo número de vacas do lote no OneFeed."""
-    def f(d):
-        return None
-    f.entrada = (tipo, [str(x) for x in lotes])
-    return f
-
-
-def valor_entrada(tipo, lotes, dia):
-    reg = alim.get(dia, {})
-    tot, peso = 0.0, 0.0
-    for lt in lotes:
-        v = reg.get(lt, {})
-        vacas = v.get("vacas") or 0
-        if tipo == "sobra":
-            if "sobra" not in v or "mn" not in v:
-                continue
-            fornecido = v["mn"] * vacas + v["sobra"]
-            if fornecido <= 0:
-                continue
-            x, w = v["sobra"] / fornecido, fornecido
-        else:
-            if v.get(tipo) in (None, "") or (tipo == "ms" and not vacas):
-                continue
-            x, w = v[tipo], (vacas or 1)
-        tot += x * w
-        peso += w
-    return tot / peso if peso else None
-
-
 def dif_vendido(d):
     return None  # marcador: (DairyPlan − vendido) ÷ vendido, das duas linhas de cima
 
@@ -476,14 +441,8 @@ GRUPOS = [
         (SUB, "Produção por vaca"),
         ("Produção média nas últimas 24 h (DP)", "kg/vaca", PROD24, N1, "↑"),
         ("Média de leite ECM (gordura e proteína do tanque)", "kg/vaca", ecm, N1, "↑"),
-        *[linha for lt in range(1, 8) for linha in (
-            (f"   Produção média do lote {lt} (DP)", "kg/vaca", media_dp(LAC, ("Lote", lt), ("Leite", ">0")), N1, "↑"),
-            (f"      Consumo de MS do lote {lt}", "kg/vaca", entrada("ms", [lt]), N1, "↑"),
-            (f"      Sobra do lote {lt}", "%", entrada("sobra", [lt]), P, ""),
-            (f"      Ruminação do lote {lt}", "min/dia", entrada("rum", [lt]), N0, "↑"))],
-        ("Consumo de MS médio (lotes 1 a 7)", "kg/vaca", entrada("ms", range(1, 8)), N1, "↑"),
-        ("Sobra média (lotes 1 a 7)", "%", entrada("sobra", range(1, 8)), P, ""),
-        ("Ruminação média (lotes 1 a 7)", "min/dia", entrada("rum", range(1, 8)), N0, "↑"),
+        *[(f"   Produção média do lote {lt} (DP)", "kg/vaca",
+           media_dp(LAC, ("Lote", lt), ("Leite", ">0")), N1, "↑") for lt in range(1, 8)],
         ("Média de leite por vaca (tanque)", "kg/vaca", media("Leite", *COM_LEITE), N1, "↑"),
         ("Média primíparas (LACT 1, tanque)", "kg/vaca", media("Leite", *COM_LEITE, ("LACT", 1)), N1, "↑"),
         ("Média multíparas (LACT ≥ 2, tanque)", "kg/vaca",
@@ -605,11 +564,6 @@ for grupo, itens in GRUPOS:
                 c = ws.cell(r, C0 + k, f"={litros}*P_DENSIDADE" if litros is not None else None)
                 c.fill = INFILL
                 c.font = font(color="0000FF")
-            elif hasattr(f, "entrada"):  # consumo / sobra / ruminação (OneFeed e SenseHub)
-                v = valor_entrada(*f.entrada, DIAS[k].isoformat())
-                c = ws.cell(r, C0 + k, round(v, 4) if v is not None else None)
-                c.fill = INFILL
-                c.font = font(color="0000FF")
             elif f is dif_vendido:  # linhas de cima: DairyPlan (r − 2) e vendido (r − 1)
                 dp, vd = f"{col}{r - 2}", f"{col}{r - 1}"
                 c = ws.cell(r, C0 + k, f'=IF(OR({dp}="",{vd}="",{vd}=0),"",({dp}-{vd})/{vd})')
@@ -656,7 +610,7 @@ for grupo, itens in GRUPOS:
                 ws.cell(r, j).border = BOX
             if m_lote and m_lote[1] in COR_LOTE and j < LAST:  # linha do lote no tom claro da sua cor
                 ws.cell(r, j).fill = PatternFill("solid", fgColor=clarear_hex(COR_LOTE[m_lote[1]]))
-            elif n % 2 and f is not vendido_dia and not hasattr(f, "entrada"):
+            elif n % 2 and f is not vendido_dia:
                 ws.cell(r, j).fill = ZEBRA
         if not (m_lote and m_lote[1] in COR_LOTE):
             ws.cell(r, LAST - 1).fill = PatternFill("solid", fgColor="EEF3F7")

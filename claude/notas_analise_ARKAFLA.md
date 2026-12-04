@@ -1181,3 +1181,6 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   listar as correções propostas e só aplicar depois de ela confirmar a regra; nunca apagar cargas.
 - Linha do relatório: consumo em kg de MATÉRIA SECA por vaca/dia por lote (usuária, 04/12).
   Pendente confirmar a regra de correção (ingrediente faltando; descarga sem baixa).
+- Ingrediente que costuma faltar: ÁGUA (falha de operação/conexão de internet). Regra proposta: completar a água com o
+  peso previsto na receita para aquela carga. Água não tem matéria seca: não muda o kg de MS fornecido, mas acerta o
+  peso total da carga e a proporção de MS de cada descarga.

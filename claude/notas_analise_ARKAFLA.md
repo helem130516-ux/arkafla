@@ -1207,3 +1207,10 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   Nada foi alterado no OneFeed.
 - Usuária (04/12): cargas de SECAS repetidas no mesmo trato → dar baixa em só UMA (a de 10h20 já está baixada;
   a de 10h04 fica sem baixa). Aguardando ok para as correções dos lotes 14, 4 e 16 e resposta sobre a 13h05.
+- 04/12 – CORREÇÕES APLICADAS NO ONEFEED (aprovadas pela usuária), cargas de 03/12, via "Histórico de cargas → … → Editar":
+  · 08h00 PRÉ PARTO lote 14: descarga 0 → 4.870 kg (100% do carregado) → Concluído.
+  · 09h03 PRIMIPARAS lote 4: AGUA 0 → 1.292 kg (previsto); descarga 0 → 1.900 kg (3.720 carregados − 1.820 que
+    saíram junto na carga das 13h05 para os lotes 1/10/7) → Concluído; mistura passou a 5.012 kg.
+  · 17h27 BOIS lote 16: descarga 0 → 2.415 kg → Concluído.
+  · 10h04 SECAS lote 15: não alterada (carga repetida; vale a das 10h20). 13h05 PRIMIPARAS: mantida (7.420 kg).
+  Conferido depois no histórico (status 3 = concluído).

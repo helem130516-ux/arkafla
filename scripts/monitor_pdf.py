@@ -549,7 +549,11 @@ lotes = [itens.get(f"Produção média do lote {lt} (DP)") for lt in range(1, 8)
 v_lote = [num(it["vals"][-1]) if it else None for it in lotes]
 e_lote = [dp(it["vals"][-1]) if it else None for it in lotes]
 g_lote = caixa(f"Produção por lote em {ultimo:%d/%m}",
-               "Média em kg/vaca · traço = ± desvio padrão (quanto maior, mais desigual o lote)",
+               (f"kg/vaca · traço = ± DP · lotes 1–7: <b>MS {v_ult('Consumo de MS médio (lotes 1 a 7)', '0.0')} kg</b>"
+                f" · sobra {v_ult('Sobra média (lotes 1 a 7)', '0.0%')}"
+                f" · <b>rum. {v_ult('Ruminação média (lotes 1 a 7)', '0')} min</b>"
+                if itens.get("Consumo de MS médio (lotes 1 a 7)") else
+                "Média em kg/vaca · traço = ± desvio padrão (quanto maior, mais desigual o lote)"),
                grafico_barras([f"Lote {i}" for i in range(1, 8)], v_lote, G2W - 10, GH1, "0.0", erros=e_lote,
                               cores=[COR_LOTE[i] for i in range(1, 8)]),
                G2W)

@@ -1226,3 +1226,13 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - Usuária (04/12): sobra lançada de 3.500 kg nos lotes 4 e 5 (03/12) deveria ser 350 kg (erro de digitação).
   Com 350 kg: lote 4 ≈ 18,9 e lote 5 ≈ 25,1 kg MS/vaca. Perguntado se corrige no OneFeed.
   Obs.: contagem do OneFeed difere do BoviSync no lote 15 (100 × 167) e 14 (135 × 128) – "Sincronizar contagem do lote".
+- 04/12 – sincronização de lotes no OneFeed: vinculados 13→13, 15→15, 16→16 (antes sem vínculo HMS; secas com 100
+  em vez de 167). Ficam sem vínculo 17, 20, 30. Contagem atualiza na próxima sincronização automática (~06h31).
+  Regra da usuária: "manter sempre a quantidade do BoviSync".
+- 04/12 – NOVO scripts/baixa_alimentacao.py [7|30]: OneFeed (relatório Consumo de Alimento: MS e MN por cabeça,
+  Sobras, Contagem) + SenseHub (Consistência: ruminação média diária por grupo) → dados/alimentacao.json.
+  Usuária: consumo = "MS real com a sobra, que vem do sistema"; linha só com a sobra (%) – sobra ÷ fornecido (MN).
+- 04/12 – EXEMPLO (opção A, aguardando aprovação): planilha com 3 linhas por lote abaixo da produção de cada lote
+  (Consumo de MS, Sobra %, Ruminação) + médias dos lotes 1–7 (ponderadas pelas vacas); PDF página 1: médias no
+  subtítulo do gráfico "Produção por lote". Lotes 4 e 5 em 02/12 (16,7 e 11,1 kg) e 03/12 (sobra de 3.500 kg)
+  ainda com cargas/sobras a revisar no OneFeed.

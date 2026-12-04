@@ -272,3 +272,21 @@ os dias).
 - Partos de 28/10: 4 no relatório (mais 2 lançados à tarde, que entram no relatório seguinte).
 - Novilhas gestantes: 547 (+20). Vazias com IA > 35 d: 66.
 - Leite comercializado até 27/10 (68.233 kg, +2,9%); média de 10 dias −0,6%.
+
+
+## Consumo (OneFeed) e ruminação (SenseHub) por lote – desde 04/12/2026 (aprovado pela usuária: "assim ficou perfeito")
+- Coleta: `python3 scripts/baixa_alimentacao.py [7|30]` → `dados/alimentacao.json` (só leitura nos dois sistemas).
+  - OneFeed (https://onemilc.com, `FEED_USER`/`FEED_PASS`; a variável de e-mail está com "2" no lugar do "@" e o
+    script corrige em memória): relatório Consumo de Alimento → MS real por vaca (fornecido − sobra, como o sistema
+    calcula), MN por vaca, Sobras (kg MN) e Contagem, por lote e dia.
+  - SenseHub (https://st.scrdairy.com, `SENSEHUB_USER`/`SENSEHUB_PASS`/`SENSEHUB_FARM`): Grupos → grupo →
+    Consistência → ruminação média diária do grupo (min/dia). Grupos = lotes.
+- Planilha: abaixo da "Produção média do lote X", 3 linhas por lote: Consumo de MS (kg/vaca), Sobra (% = sobra ÷
+  fornecido em MN) e Ruminação (min/dia); no fim, médias dos lotes 1–7 ponderadas pelas vacas.
+- PDF página 1: gráfico "Produção por lote" com MS kg / Sobra / Rum. min embaixo de cada barra e as médias no título.
+- Contagem de vacas: a usuária quer sempre a do BoviSync. No OneFeed os lotes 1–8, 10, 13, 14, 15, 16 estão
+  vinculados ao HMS (sincronização automática ~06h31); 17, 20 e 30 sem vínculo.
+- Cargas do OneFeed (opção c, o Claude corrige): água faltando → previsto da receita; carga de um lote sem baixa →
+  100% do carregado; carga dividida → programado de cada lote; sempre encerrar; carga repetida no mesmo trato →
+  baixa em só uma; primeira vez listar e aplicar só com o ok. Sobras com erro de digitação (ex.: 3.500 em vez de
+  350) → avisar a usuária.

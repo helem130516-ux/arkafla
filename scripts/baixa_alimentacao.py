@@ -196,9 +196,16 @@ async def sensehub(p):
 
 async def main():
     base = json.load(open(ARQ)) if os.path.exists(ARQ) else {}
-    async with async_playwright() as p:
-        feed = await onefeed(p)
-        rum = await sensehub(p)
+    feed, rum = {}, {}
+    async with async_playwright() as p:  # um sistema fora do ar não impede o outro nem o relatório
+        try:
+            feed = await onefeed(p)
+        except BaseException as e:
+            print(f"AVISO OneFeed: não consegui ler o consumo ({str(e)[:150]})")
+        try:
+            rum = await sensehub(p)
+        except BaseException as e:
+            print(f"AVISO SenseHub: não consegui ler a ruminação ({str(e)[:150]})")
     hoje = dt.date.today().isoformat()  # o dia de hoje ainda está incompleto
     for dia, lotes in feed.items():
         if dia >= hoje:

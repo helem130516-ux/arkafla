@@ -1223,3 +1223,6 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   1 523 · 2 539 · 3 532 · 4 546 · 5 551 · 6 583 · 7 545 · 10 515 · 14 532 · 15 595.
 - Usuária (04/12): "por enquanto vou manter esses valores" → usar o consumo do OneFeed como está (com as sobras
   lançadas, inclusive 3.500 kg nos lotes 4 e 5). Aguardando ok do formato no relatório.
+- Usuária (04/12): sobra lançada de 3.500 kg nos lotes 4 e 5 (03/12) deveria ser 350 kg (erro de digitação).
+  Com 350 kg: lote 4 ≈ 18,9 e lote 5 ≈ 25,1 kg MS/vaca. Perguntado se corrige no OneFeed.
+  Obs.: contagem do OneFeed difere do BoviSync no lote 15 (100 × 167) e 14 (135 × 128) – "Sincronizar contagem do lote".

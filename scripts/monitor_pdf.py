@@ -585,15 +585,18 @@ def alim_media(tipo):
 
 rodape_lote = []
 if dia_alim:
-    for rot, tipo, nf_ in (("MS kg", "ms", "0.0"), ("Sobra", "sobra", "0%"), ("Rum. min", "rum", "0")):
+    for rot, tipo, nf_ in (("MS kg", "ms", "0.0"), ("Sobra", "sobra", "0%"), ("Rum. min", "rum", "0"),
+                           ("Ofeg. min", "ofeg", "0")):
         rodape_lote.append((rot, [fmt(alim_lote(lt, tipo), nf_) if alim_lote(lt, tipo) is not None else "–"
                                   for lt in range(1, 8)]))
 v_lote = [num(it["vals"][-1]) if it else None for it in lotes]
 e_lote = [dp(it["vals"][-1]) if it else None for it in lotes]
 g_lote = caixa(f"Produção por lote em {ultimo:%d/%m}",
-               (f"kg/vaca · traço = ± DP · lotes 1–7: <b>MS {fmt(alim_media('ms'), '0.0')} kg</b>"
-                f" · sobra {fmt(alim_media('sobra'), '0.0%')}"
-                f" · <b>rum. {fmt(alim_media('rum'), '0')} min</b>"
+               (f"kg/vaca ± DP · média lotes 1–7: <b>MS {fmt(alim_media('ms'), '0.0')} kg</b> · "
+                f"sobra {fmt(alim_media('sobra'), '0%')} · <b>rum. {fmt(alim_media('rum'), '0')}</b> · "
+                f"ofeg. {fmt(alim_media('ofeg'), '0')} min"
+                + (f" · <b>saúde {fmt(dia_alim['fazenda']['saude'], '0%')}</b>"
+                   if dia_alim.get("fazenda", {}).get("saude") is not None else "")
                 if dia_alim and alim_media("ms") is not None else
                 "Média em kg/vaca · traço = ± desvio padrão (quanto maior, mais desigual o lote)"),
                grafico_barras([f"Lote {i}" for i in range(1, 8)], v_lote, G2W - 10, GH1, "0.0", erros=e_lote,

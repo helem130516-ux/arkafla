@@ -1248,3 +1248,7 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   ao que era); PDF lê dados/alimentacao.json direto para o gráfico por lote; histórico em
   monitoramento/historico/Consumo_Sobra_Ruminacao_ARCAFLA.xlsx (scripts/historico_alimentacao.py).
 - Pedidos novos: SenseHub → linha de "taxa de saúde" e "média de ofegação (estresse térmico) dos lotes".
+- 04/12 – SenseHub: ofegação média diária por grupo (Gráficos tendências → estresse térmico, "averageDailyPanting",
+  tratada como min/dia – confirmar com a usuária) e taxa de saúde do painel (HealthRate, só valor atual → guardado
+  no dia do relatório a cada coleta). Gráfico por lote: linha "Ofeg. min"; título com médias e "saúde 97%".
+  Histórico: abas Ofegação e Taxa de saúde em monitoramento/historico/Consumo_Sobra_Ruminacao_ARCAFLA.xlsx.

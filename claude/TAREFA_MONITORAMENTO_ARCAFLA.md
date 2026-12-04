@@ -284,7 +284,8 @@ os dias).
 - NÃO entram na planilha principal nem na página 2 (pedido da usuária: "somente guardar o histórico em outra
   pasta"): histórico em monitoramento/historico/Consumo_Sobra_Ruminacao_ARCAFLA.xlsx (scripts/historico_alimentacao.py;
   abas Consumo de MS, Sobra, Ruminação e Tudo; médias dos lotes 1–7 ponderadas pelas vacas).
-- PDF página 1: gráfico "Produção por lote" com MS kg / Sobra / Rum. min embaixo de cada barra e as médias no título.
+- PDF página 1: gráfico "Produção por lote" com MS kg / Sobra / Rum. min / Ofeg. min embaixo de cada barra e, no
+  título, as médias dos lotes 1–7 e a taxa de saúde do SenseHub (só o valor do dia; sem histórico no sistema).
 - Contagem de vacas: a usuária quer sempre a do BoviSync. No OneFeed os lotes 1–8, 10, 13, 14, 15, 16 estão
   vinculados ao HMS (sincronização automática ~06h31); 17, 20 e 30 sem vínculo.
 - Cargas do OneFeed (opção c, o Claude corrige): água faltando → previsto da receita; carga de um lote sem baixa →

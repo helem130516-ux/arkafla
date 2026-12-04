@@ -3,10 +3,13 @@
 OneFeed (https://onemilc.com, login nas variáveis FEED_USER / FEED_PASS):
   - Painel → Consumo de Alimento (Consumo Diário MS e MN por cabeça, Sobras, Contagem), por lote e dia.
 SenseHub (https://st.scrdairy.com, login em SENSEHUB_USER / SENSEHUB_PASS / SENSEHUB_FARM):
-  - Grupos → grupo → Gráficos tendências → Consistência → ruminação média diária do grupo (min/dia).
+  - Grupos → grupo → Gráficos tendências → Consistência → ruminação média diária do grupo (min/dia);
+  - Grupos → grupo → Gráficos tendências → estresse térmico → ofegação média diária do grupo;
+  - Painel → Taxa de saúde (só o valor atual; pedido da usuária em 04/12/2026).
 
 Grava dados/alimentacao.json: {"AAAA-MM-DD": {"lote": {"ms": kg MS/vaca (real, já sem a sobra), "mn": kg MN/vaca,
-"sobra": kg MN do lote, "vacas": contagem do OneFeed, "rum": min/dia}}} – valores como o próprio sistema calcula
+"sobra": kg MN do lote, "vacas": contagem do OneFeed, "rum": ruminação min/dia, "ofeg": ofegação média diária
+do grupo}, "fazenda": {"saude": taxa de saúde do SenseHub (só o valor do dia, guardado a cada coleta)}}} – valores como o próprio sistema calcula
 (pedido da usuária em 04/12/2026: "consumo de MS real com a sobra, que vem do sistema" e uma linha só com a sobra).
 
 Uso:
@@ -141,11 +144,12 @@ async def sensehub(p):
     ultimo = {}
 
     async def on_resp(r):
-        if "/graphs/5" in r.url:
-            try:
-                ultimo["j"] = await r.json()
-            except Exception:
-                pass
+        for chave, trecho in (("j", "/graphs/5"), ("of", "/graphs/7?"), ("kpi", "dashboardkpis")):
+            if trecho in r.url:
+                try:
+                    ultimo[chave] = await r.json()
+                except Exception:
+                    pass
 
     pg.on("response", lambda r: asyncio.ensure_future(on_resp(r)))
     await pg.goto("https://st.scrdairy.com/", wait_until="load")
@@ -155,13 +159,19 @@ async def sensehub(p):
     await pg.fill("input[name=farmId]", os.environ["SENSEHUB_FARM"])
     await pg.click("input[type=submit]")
     await pg.wait_for_timeout(12000)
+    saude = None
+    for k in (ultimo.get("kpi") or {}).get("result", []):
+        if k.get("name") == "HealthRate":
+            saude = float(k["mainValue"]["value"]) / 100
+    print(f"SenseHub: taxa de saúde {saude}")
     await pg.mouse.click(41, 270)  # menu: animais/grupos
     await pg.wait_for_timeout(6000)
     await pg.click("text=Grupos >> nth=0")
     await pg.wait_for_timeout(7000)
     rum = defaultdict(dict)
     for g in GRUPOS:
-        ultimo.clear()
+        ultimo.pop("j", None)
+        ultimo.pop("of", None)
         ok = False
         for _ in range(8):
             try:
@@ -181,7 +191,17 @@ async def sensehub(p):
         for x in (ultimo.get("j") or {}).get("result", {}).get("series", [])[-35:]:
             dia = dt.datetime.fromtimestamp(x["x"], dt.timezone.utc).date().isoformat()
             if x.get("averageDailyRumination") not in (None, ""):
-                rum[dia][g] = float(x["averageDailyRumination"])
+                rum[dia].setdefault(g, {})["rum"] = float(x["averageDailyRumination"])
+        # ofegação: Gráficos tendências → estresse térmico (média diária do grupo)
+        try:
+            await pg.get_by_text("estresse térmico", exact=True).nth(1).click()
+            await pg.wait_for_timeout(6000)
+            for x in (ultimo.get("of") or {}).get("result", {}).get("series", [])[-35:]:
+                dia = dt.datetime.fromtimestamp(x["x"], dt.timezone.utc).date().isoformat()
+                if x.get("averageDailyPanting") not in (None, ""):
+                    rum[dia].setdefault(g, {})["ofeg"] = float(x["averageDailyPanting"])
+        except Exception as e:
+            print(f"SenseHub: grupo {g} sem ofegação ({str(e)[:80]})")
         await pg.keyboard.press("Escape")
         await pg.wait_for_timeout(1500)
         await pg.mouse.click(1437, 95)  # fecha o cartão do grupo
@@ -189,8 +209,11 @@ async def sensehub(p):
         await pg.mouse.move(800, 600)
         await pg.mouse.wheel(0, -5000)
         await pg.wait_for_timeout(1000)
-    print(f"SenseHub: ruminação de {len({g for d in rum.values() for g in d})} grupos, {len(rum)} dias")
+    print(f"SenseHub: ruminação/ofegação de {len({g for d in rum.values() for g in d})} grupos, {len(rum)} dias")
     await b.close()
+    if saude is not None:  # o SenseHub só mostra a taxa de saúde atual: guarda no dia do relatório (ontem)
+        ontem = (dt.date.today() - dt.timedelta(days=1)).isoformat()
+        rum[ontem].setdefault("fazenda", {})["saude"] = saude
     return rum
 
 
@@ -217,7 +240,7 @@ async def main():
         if dia >= hoje:
             continue
         for g, v in grupos.items():
-            base.setdefault(dia, {}).setdefault(g, {})["rum"] = v
+            base.setdefault(dia, {}).setdefault(g, {}).update(v)
     base = {k: base[k] for k in sorted(base)}
     json.dump(base, open(ARQ, "w"), ensure_ascii=False, indent=1)
     print(f"{ARQ}: {len(base)} dias ({min(base)} a {max(base)})")

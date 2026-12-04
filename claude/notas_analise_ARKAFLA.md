@@ -1214,3 +1214,10 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   · 17h27 BOIS lote 16: descarga 0 → 2.415 kg → Concluído.
   · 10h04 SECAS lote 15: não alterada (carga repetida; vale a das 10h20). 13h05 PRIMIPARAS: mantida (7.420 kg).
   Conferido depois no histórico (status 3 = concluído).
+- 04/12 – consumo e ruminação de 03/12 (primeira leitura):
+  OneFeed (Painel → Consumo de Alimento → "Ontem", MS kg/cab = (fornecido − sobra) × %MS ÷ contagem do lote;
+  contagem já igual ao BoviSync): lote 1 28,9 · 2 31,9 · 3 31,7 · 4 14,2 · 5 20,5 · 6 22,0 · 7 22,5 · 10 28,4 ·
+  14 16,8 · 15 19,5. Sobras lançadas em 03/12: lote 4 = 3.500 kg e lote 5 = 3.500 kg (valores redondos e altos →
+  perguntar). Sem as sobras: lote 4 ≈ 19,4 e lote 5 ≈ 25,6 kg MS/vaca.
+  SenseHub (Grupos → grupo → Gráficos tendências → Consistência, "averageDailyRumination", min/dia):
+  1 523 · 2 539 · 3 532 · 4 546 · 5 551 · 6 583 · 7 545 · 10 515 · 14 532 · 15 595.

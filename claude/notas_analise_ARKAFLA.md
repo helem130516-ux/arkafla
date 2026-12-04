@@ -1221,3 +1221,5 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   perguntar). Sem as sobras: lote 4 ≈ 19,4 e lote 5 ≈ 25,6 kg MS/vaca.
   SenseHub (Grupos → grupo → Gráficos tendências → Consistência, "averageDailyRumination", min/dia):
   1 523 · 2 539 · 3 532 · 4 546 · 5 551 · 6 583 · 7 545 · 10 515 · 14 532 · 15 595.
+- Usuária (04/12): "por enquanto vou manter esses valores" → usar o consumo do OneFeed como está (com as sobras
+  lançadas, inclusive 3.500 kg nos lotes 4 e 5). Aguardando ok do formato no relatório.

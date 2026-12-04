@@ -1194,3 +1194,14 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - Carga dividida entre lotes (usuária, 04/12): lançar em cada descarga o valor PROGRAMADO para cada lote.
   Regra final das cargas: (1) água faltando → previsto da receita; (2) carga de um lote só sem baixa → 100% do
   carregado; (3) carga dividida → valor programado de cada lote; em todos os casos encerrar a carga.
+- 04/12: acesso ao OneFeed funcionando (onemilc.com → módulo feed: Cargas, Histórico de cargas, Lotes, Relatórios).
+  Obs.: FEED_USER está salvo com "2" no lugar do "@" (usado corrigido só em memória; pedir para a usuária ajustar).
+  Leitura do Histórico de cargas de 03/12 (horário de Brasília), 20 cargas; com problema:
+  · 08h00 PRÉ PARTO lote 14: carregado 4.870 kg, descarga não registrada (0 kg).
+  · 09h03 PRIMIPARAS lote 4: carregado 3.720 de 5.000 kg previstos; 1 ingrediente com 0 kg (previsto 1.292 kg,
+    provavelmente a água); descarga não registrada.
+  · 10h04 SECAS lote 15: carregado 6.315 kg, descarga 0 – mas às 10h20 outra carga de SECAS (6.300 kg) foi
+    descarregada no 15: pode ser carga repetida → perguntar antes de dar baixa.
+  · 17h27 BOIS lote 16: carregado 2.415 kg, descarga 0.
+  · 13h05 PRIMIPARAS lotes 1/10/7: carregado 5.590 kg e descarregado 7.420 kg (mais que o carregado) – conferir.
+  Nada foi alterado no OneFeed.

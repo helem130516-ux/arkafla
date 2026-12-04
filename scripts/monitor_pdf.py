@@ -333,9 +333,11 @@ def grafico_linhas(series, w, h, nf, nf_rot=None, zero=False, area=False, valore
     return d
 
 
-def grafico_barras(rotulos, vals, w, h, nf, cor=S1, erros=None, destaque_ult=False, cores=None):
+def grafico_barras(rotulos, vals, w, h, nf, cor=S1, erros=None, destaque_ult=False, cores=None, rodape=None):
+    """rodape: linhas de texto embaixo dos rótulos [(rótulo, [texto por barra]), ...] (ex.: consumo e ruminação)."""
     d = Drawing(w, h)
-    x0, y0, larg, alt = 30, 14, w - 30 - 6, h - 28
+    rodape = rodape or []
+    x0, y0, larg, alt = 30, 14 + 10 * len(rodape), w - 30 - 6, h - 28 - 10 * len(rodape)
     topo = [(v or 0) + ((erros[i] or 0) if erros else 0) for i, v in enumerate(vals)]
     lo, hi = escala(topo + [0], zero=True, folga=0.16)
     grade_y(d, x0, y0, larg, alt, lo, hi, nf.replace(".0", "") if "%" not in nf else nf)
@@ -359,6 +361,13 @@ def grafico_barras(rotulos, vals, w, h, nf, cor=S1, erros=None, destaque_ult=Fal
             d.add(Line(cx - 2.5, y0 + hb + e, cx + 2.5, y0 + hb + e, strokeColor=TINTA2, strokeWidth=0.7))
             topo_txt = y0 + hb + e + 2
         d.add(String(cx, topo_txt, fmt(v, nf), fontName="LibB", fontSize=10, fillColor=TINTA, textAnchor="middle"))
+    for k, (rot, txts) in enumerate(rodape):
+        y = y0 - 10 - 10 * (k + 1)
+        d.add(String(2, y, rot, fontName="Lib", fontSize=6.6, fillColor=TINTA2))
+        for i, t in enumerate(txts):
+            if t:
+                d.add(String(x0 + larg * (i + 0.5) / n, y, t, fontName="LibB", fontSize=7.4, fillColor=TINTA,
+                             textAnchor="middle"))
     return d
 
 
@@ -546,6 +555,14 @@ g_prod = caixa("Produção por vaca nos últimos dias",
                                ("ecm", serie("Média de leite ECM (gordura e proteína do tanque)"), S3)],
                               G1W - 10, GH1, "0.0", area="todas", valores=True), G1W)
 lotes = [itens.get(f"Produção média do lote {lt} (DP)") for lt in range(1, 8)]
+# consumo de MS, sobra e ruminação de cada lote no último dia (OneFeed / SenseHub), embaixo das barras
+rodape_lote = []
+for rot, chave, nf_ in (("MS kg", "Consumo de MS do lote", "0.0"), ("Sobra", "Sobra do lote", "0%"),
+                        ("Rum. min", "Ruminação do lote", "0")):
+    its = [itens.get(f"{chave} {lt}") for lt in range(1, 8)]
+    if any(its):
+        rodape_lote.append((rot, [fmt(it["vals"][-1], nf_) if it and isinstance(it["vals"][-1], (int, float))
+                                  else "–" for it in its]))
 v_lote = [num(it["vals"][-1]) if it else None for it in lotes]
 e_lote = [dp(it["vals"][-1]) if it else None for it in lotes]
 g_lote = caixa(f"Produção por lote em {ultimo:%d/%m}",
@@ -555,7 +572,7 @@ g_lote = caixa(f"Produção por lote em {ultimo:%d/%m}",
                 if itens.get("Consumo de MS médio (lotes 1 a 7)") else
                 "Média em kg/vaca · traço = ± desvio padrão (quanto maior, mais desigual o lote)"),
                grafico_barras([f"Lote {i}" for i in range(1, 8)], v_lote, G2W - 10, GH1, "0.0", erros=e_lote,
-                              cores=[COR_LOTE[i] for i in range(1, 8)]),
+                              cores=[COR_LOTE[i] for i in range(1, 8)], rodape=rodape_lote),
                G2W)
 
 G3W = LARG * 0.22 - 6      # gráficos menores da 2ª fileira

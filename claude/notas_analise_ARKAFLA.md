@@ -1236,3 +1236,5 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   (Consumo de MS, Sobra %, Ruminação) + médias dos lotes 1–7 (ponderadas pelas vacas); PDF página 1: médias no
   subtítulo do gráfico "Produção por lote". Lotes 4 e 5 em 02/12 (16,7 e 11,1 kg) e 03/12 (sobra de 3.500 kg)
   ainda com cargas/sobras a revisar no OneFeed.
+- 04/12 – pedido "colocar no gráfico produção por lote": embaixo das barras, 3 linhas por lote (MS kg, Sobra %,
+  Rum. min) do último dia (grafico_barras com rodape=). Exemplo enviado; aguardando aprovação.

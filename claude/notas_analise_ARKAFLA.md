@@ -1184,3 +1184,7 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - Ingrediente que costuma faltar: ÁGUA (falha de operação/conexão de internet). Regra proposta: completar a água com o
   peso previsto na receita para aquela carga. Água não tem matéria seca: não muda o kg de MS fornecido, mas acerta o
   peso total da carga e a proporção de MS de cada descarga.
+- Descarga sem baixa: lançar o VALOR PREVISTO da descarga e ENCERRAR a carga (usuária, 04/12).
+- Regra completa das cargas no OneFeed: (1) água faltando → completar com o previsto da receita; (2) descarga sem
+  baixa → lançar o previsto e encerrar a carga. Primeira vez: mandar a lista e aplicar só depois do ok. Depois,
+  calcular kg de MS/vaca/dia por lote para a linha nova do relatório (layout só muda depois de aprovado).

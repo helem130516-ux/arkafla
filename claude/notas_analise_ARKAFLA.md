@@ -1191,3 +1191,6 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - CORREÇÃO da regra (usuária, 04/12): nas descargas sem baixa, lançar o VALOR CARREGADO e descarregar 100% da carga
   (não o previsto); depois encerrar a carga. Regra final: (1) água faltando → previsto da receita;
   (2) descarga sem baixa → 100% do peso carregado, e encerrar a carga.
+- Carga dividida entre lotes (usuária, 04/12): lançar em cada descarga o valor PROGRAMADO para cada lote.
+  Regra final das cargas: (1) água faltando → previsto da receita; (2) carga de um lote só sem baixa → 100% do
+  carregado; (3) carga dividida → valor programado de cada lote; em todos os casos encerrar a carga.

@@ -1177,3 +1177,5 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   sem instrução explícita; primeiro só ler e mostrar as cargas suspeitas. Aguardando ela explicar o que corrigir.
 - Erros típicos nas cargas do OneFeed (usuária, 04/12): ingredientes faltando na carga e descargas sem baixa
   (descarga não registrada no lote). Conferir isso antes de calcular consumo por lote.
+- Usuária escolheu a opção (c): o Claude corrige as cargas no OneFeed seguindo uma regra. Combinado: na primeira vez,
+  listar as correções propostas e só aplicar depois de ela confirmar a regra; nunca apagar cargas.

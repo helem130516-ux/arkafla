@@ -1179,3 +1179,5 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
   (descarga não registrada no lote). Conferir isso antes de calcular consumo por lote.
 - Usuária escolheu a opção (c): o Claude corrige as cargas no OneFeed seguindo uma regra. Combinado: na primeira vez,
   listar as correções propostas e só aplicar depois de ela confirmar a regra; nunca apagar cargas.
+- Linha do relatório: consumo em kg de MATÉRIA SECA por vaca/dia por lote (usuária, 04/12).
+  Pendente confirmar a regra de correção (ingrediente faltando; descarga sem baixa).

@@ -1263,3 +1263,12 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - Sólidos: só 5 análises do tanque em novembro → indicativo (proteína × ruminação +0,82, p 0,09).
 - Pedido "colocar na linha de alertas": "Atenção hoje" ganhou até 3 avisos por lote (ruminação −30 min, ofegação
   +30 min ou consumo de MS −10% vs média dos 7 dias anteriores do lote), dentro dos 6 do quadro.
+
+## 04/12/2026 (rotina de 05/12)
+- Lactação 1.610 (+4), tanque 1.533 (−12); produção 45,1 kg (−0,2), ECM 46,8; DairyPlan × comercializado no período −0,7%.
+- Lote 10: 77 (+16 entradas: 5 do lote 5, 5 do 7, 2 do 1, 1 dos lotes 2/3/4/14); descarte 2.120 kg. Vacas < 20 kg: 43 (+7).
+- Partos: 1 em 04/12; os 3 partos atrasados de 03/12 entraram (03/12 agora com 5).
+- OneFeed (lotes 1–7): MS média 28,4 kg, sobra 7%. Lotes 4 e 5 oscilam muito dia a dia (lote 5: 11,1 → 25,1 → 37,3 kg) – cargas divididas entre os dois; sobra igual nos dois (1.750 kg em 04/12). Sobras de 03/12 já aparecem como 350 kg (corrigidas no sistema).
+- SenseHub: ruminação 507–577 min, ofegação 14–32 min, taxa de saúde 97%. Grupo 10 falhou (timeout) – sem efeito no relatório.
+- OneFeed lote 15: 100 vacas × 167 no BoviSync – contagem ainda não bate.
+- baixa_alimentacao.py: SenseHub agora recarrega o painel e o menu a cada grupo (a navegação falhava em "Consistência").

@@ -164,51 +164,48 @@ async def sensehub(p):
         if k.get("name") == "HealthRate":
             saude = float(k["mainValue"]["value"]) / 100
     print(f"SenseHub: taxa de saúde {saude}")
-    await pg.mouse.click(41, 270)  # menu: animais/grupos
-    await pg.wait_for_timeout(6000)
-    await pg.click("text=Grupos >> nth=0")
-    await pg.wait_for_timeout(7000)
     rum = defaultdict(dict)
     for g in GRUPOS:
         ultimo.pop("j", None)
         ultimo.pop("of", None)
-        ok = False
-        for _ in range(8):
-            try:
-                await pg.get_by_text(g, exact=True).first.click(timeout=2500)
-                ok = True
-                break
-            except Exception:
-                await pg.mouse.move(800, 600)
-                await pg.mouse.wheel(0, 500)
-                await pg.wait_for_timeout(1200)
-        if not ok:
-            print(f"SenseHub: grupo {g} não encontrado")
-            continue
-        await pg.wait_for_timeout(6000)
-        await pg.click("text=Consistência >> nth=0")
-        await pg.wait_for_timeout(6000)
-        for x in (ultimo.get("j") or {}).get("result", {}).get("series", [])[-35:]:
-            dia = dt.datetime.fromtimestamp(x["x"], dt.timezone.utc).date().isoformat()
-            if x.get("averageDailyRumination") not in (None, ""):
-                rum[dia].setdefault(g, {})["rum"] = float(x["averageDailyRumination"])
-        # ofegação: Gráficos tendências → estresse térmico (média diária do grupo)
         try:
-            await pg.get_by_text("estresse térmico", exact=True).nth(1).click()
+            # volta para a lista de grupos pelo menu a cada grupo (fechar o cartão às vezes falha)
+            await pg.keyboard.press("Escape")
+            await pg.goto("https://st.scrdairy.com/8.3.3.396/#/dashboard", wait_until="load")
+            await pg.wait_for_timeout(5000)
+            await pg.mouse.click(41, 270)  # menu: animais/grupos
+            await pg.wait_for_timeout(6000)
+            await pg.click("text=Grupos >> nth=0")
+            await pg.wait_for_timeout(7000)
+            ok = False
+            for _ in range(8):
+                try:
+                    await pg.get_by_text(g, exact=True).first.click(timeout=2500)
+                    ok = True
+                    break
+                except Exception:
+                    await pg.mouse.move(800, 600)
+                    await pg.mouse.wheel(0, 500)
+                    await pg.wait_for_timeout(1200)
+            if not ok:
+                print(f"SenseHub: grupo {g} não encontrado")
+                continue
+            await pg.wait_for_timeout(6000)
+            await pg.click("text=Consistência >> nth=0", timeout=15000)
+            await pg.wait_for_timeout(6000)
+            for x in (ultimo.get("j") or {}).get("result", {}).get("series", [])[-35:]:
+                dia = dt.datetime.fromtimestamp(x["x"], dt.timezone.utc).date().isoformat()
+                if x.get("averageDailyRumination") not in (None, ""):
+                    rum[dia].setdefault(g, {})["rum"] = float(x["averageDailyRumination"])
+            # ofegação: Gráficos tendências → estresse térmico (média diária do grupo)
+            await pg.get_by_text("estresse térmico", exact=True).nth(1).click(timeout=15000)
             await pg.wait_for_timeout(6000)
             for x in (ultimo.get("of") or {}).get("result", {}).get("series", [])[-35:]:
                 dia = dt.datetime.fromtimestamp(x["x"], dt.timezone.utc).date().isoformat()
                 if x.get("averageDailyPanting") not in (None, ""):
                     rum[dia].setdefault(g, {})["ofeg"] = float(x["averageDailyPanting"])
         except Exception as e:
-            print(f"SenseHub: grupo {g} sem ofegação ({str(e)[:80]})")
-        await pg.keyboard.press("Escape")
-        await pg.wait_for_timeout(1500)
-        await pg.mouse.click(1437, 95)  # fecha o cartão do grupo
-        await pg.wait_for_timeout(3000)
-        await pg.mouse.move(800, 600)
-        await pg.mouse.wheel(0, -5000)
-        await pg.wait_for_timeout(1000)
+            print(f"SenseHub: grupo {g} com falha ({str(e)[:80]})")
     print(f"SenseHub: ruminação/ofegação de {len({g for d in rum.values() for g in d})} grupos, {len(rum)} dias")
     await b.close()
     if saude is not None:  # o SenseHub só mostra a taxa de saúde atual: guarda no dia do relatório (ontem)

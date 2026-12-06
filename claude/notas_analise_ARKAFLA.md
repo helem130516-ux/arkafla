@@ -1272,3 +1272,11 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - SenseHub: ruminação 507–577 min, ofegação 14–32 min, taxa de saúde 97%. Grupo 10 falhou (timeout) – sem efeito no relatório.
 - OneFeed lote 15: 100 vacas × 167 no BoviSync – contagem ainda não bate.
 - baixa_alimentacao.py: SenseHub agora recarrega o painel e o menu a cada grupo (a navegação falhava em "Consistência").
+
+## 05/12/2026 (rotina de 06/12)
+- Pesagens normais (Leite ÷ Leite7 1,00–1,05). Lactação 1.614 (+4), tanque 1.537; produção 44,9 (−0,2), ECM 46,6.
+- Partos: 0 em 05/12 (sábado – pode entrar atrasado). Os 4 partos atrasados de 04/12 (3150, 4877, 5399, 5432; lote 14 → 7) entraram: 04/12 agora com 5.
+- Lote 10: 77, sem entradas/saídas; descarte 2.025 kg. Vacas < 20 kg: 51 (+8). Lote 1 −1,2 kg, lote 6 −1,0 kg.
+- OneFeed (lotes 1–7): MS 27,5 kg, sobra 4%; lotes 4, 5 e 6 com sobra 0 (provavelmente sobra não lançada). Fora do relatório: lote 14 (pré-parto) MS 0,0 → carga sem baixa provável; lote 15 MS 9,0 com 210 vacas na contagem do OneFeed (BoviSync 167); lote 10 sobra 860 kg = mesma do lote 7 (possível digitação).
+- SenseHub: todos os 10 grupos lidos; ruminação 519–618 min, ofegação 13–35 min, taxa de saúde 97%.
+- Usuária prefere a ofegação como média diária (06/12); gráfico de rotina do SenseHub tem dados a cada 5 min, não usado.

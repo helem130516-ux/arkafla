@@ -1280,3 +1280,11 @@ Este é o modelo oficial do PDF diário. Não mudar o layout sem pedido do usuá
 - OneFeed (lotes 1–7): MS 27,5 kg, sobra 4%; lotes 4, 5 e 6 com sobra 0 (provavelmente sobra não lançada). Fora do relatório: lote 14 (pré-parto) MS 0,0 → carga sem baixa provável; lote 15 MS 9,0 com 210 vacas na contagem do OneFeed (BoviSync 167); lote 10 sobra 860 kg = mesma do lote 7 (possível digitação).
 - SenseHub: todos os 10 grupos lidos; ruminação 519–618 min, ofegação 13–35 min, taxa de saúde 97%.
 - Usuária prefere a ofegação como média diária (06/12); gráfico de rotina do SenseHub tem dados a cada 5 min, não usado.
+
+## 07/12/2026 – correções no OneFeed (pedido "corrigir lançamentos no one feed")
+Aplicadas pelas regras já combinadas (água prevista; descarga 100% do carregado em carga de 1 lote; carga encerrada):
+- 06/12 07:57 PRIMÍPARAS lote 4: AGUA 2.126 kg; descarga 8.406 kg.
+- 06/12 14:22 FINAL DE LACTAÇÃO lote 6: AGUA 466 kg; descarga 3.916 kg.
+- 06/12 14:57 MÉDIA PRODUÇÃO lote 5: AGUA 1.452 kg; descarga 6.047 kg.
+- Sem descarga (ingredientes completos): 05/12 09:27 BOIS 16 (2.760), 05/12 09:45 PRÉ PARTO 14 (4.165), 06/12 08:17 NOVILHAS PRENHAS 8 (8.530), 06/12 09:16 PRÉ PARTO 14 (4.235), 06/12 10:28 BOIS 16 (2.640).
+Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens (05 e 06/12) e bezerras (05 e 06/12); 5 premixes de 05/12 sem baixa; duplicadas vazias 05/12 10:00 PRÉ PARTO e 06/12 14:35 FINAL DE LACTAÇÃO ficam sem baixa.

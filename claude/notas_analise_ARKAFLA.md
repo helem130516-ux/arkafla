@@ -1288,3 +1288,12 @@ Aplicadas pelas regras já combinadas (água prevista; descarga 100% do carregad
 - 06/12 14:57 MÉDIA PRODUÇÃO lote 5: AGUA 1.452 kg; descarga 6.047 kg.
 - Sem descarga (ingredientes completos): 05/12 09:27 BOIS 16 (2.760), 05/12 09:45 PRÉ PARTO 14 (4.165), 06/12 08:17 NOVILHAS PRENHAS 8 (8.530), 06/12 09:16 PRÉ PARTO 14 (4.235), 06/12 10:28 BOIS 16 (2.640).
 Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens (05 e 06/12) e bezerras (05 e 06/12); 5 premixes de 05/12 sem baixa; duplicadas vazias 05/12 10:00 PRÉ PARTO e 06/12 14:35 FINAL DE LACTAÇÃO ficam sem baixa.
+- Respostas da usuária (07/12): novilhas/bezerras "fazer igual na água" → valor previsto + descarga 100% (05/12 06:00 e 06/12 06:04 novilhas jovens; 05/12 11:22 e 06/12 06:42 bezerras); premixes "encerrar valor previsto" → 5 premixes de 05/12 encerrados (16:07 8.872; 16:11 9.467; 16:50 recria 3.333 com farelo 2.708; 17:03 PX bezerras 5.360; 17:32 pré-parto 5.638 com os 4 minerais); sobras zeradas de 05/12 nos lotes 4/5/6: "provavelmente sobrou zerado mesmo" – mantidas. Só as 2 duplicadas vazias ficaram abertas.
+
+## 06/12/2026 (rotina de 07/12)
+- Pesagens normais (0,97–1,04). Lactação 1.622 (+8), tanque 1.543; produção 44,9 (−0,1), ECM 46,5; DairyPlan × comercializado no período +0,1% (06/12: +2,1%).
+- Partos: 0 em 05 e 06/12, mas 7 vacas Dry saíram do lote 14 (6 → lote 7, 1 → lote 10) com leite (1–16 kg) e sem data de parto nova → partos provavelmente ainda não lançados no BoviSync.
+- Diagnósticos de 06/12: 28 Bred→Prenha, 56 Bred→Vazia, 10 Prenha→Vazia; gestantes 56,5% (+1,0), vazias IA > 35 d 60 (+13).
+- Lote 10: 79 (9 entradas, 7 saídas → lotes 5 e 6); descarte 1.914 kg. Vacas < 20 kg 63 (+12; 16 novas no lote 6, 6 no lote 7 = as vacas vindas do pré-parto).
+- OneFeed (já com as correções): MS 1–7 média 27,7 kg, sobra 8%; lote 7 sobra 2.000 kg (27%) – conferir se não é 200. Lote 15: 212 vacas no OneFeed × BoviSync.
+- SenseHub: grupo 6 falhou 3 vezes (ruminação/ofegação do lote 6 em 06/12 em branco); saúde 96%.

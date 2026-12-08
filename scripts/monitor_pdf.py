@@ -598,12 +598,14 @@ def variacao_7d(lt, tipo):
     ant = [x for x in (alim_lote_dia(lt, tipo, d) for d in dias_ant) if x is not None]
     if hoje is None or len(ant) < 3:
         return None
-    return hoje - sum(ant) / len(ant)
+    return hoje - sum(ant) / len(ant), sum(ant) / len(ant)
 
 
-# vermelho embaixo das barras (pedido da usuária em 08/12/2026): queda de ruminação ou aumento de ofegação de 20 min
-# ou mais contra a média dos 7 dias anteriores do lote (mais sensível que os alertas de "Atenção hoje", que usam 30)
-PIORA = {"rum": lambda x: x <= -20, "ofeg": lambda x: x >= 20}
+# vermelho embaixo das barras (pedidos da usuária em 08/12/2026): queda de ruminação ou aumento de ofegação de 20 min
+# ou mais (os alertas de "Atenção hoje" usam 30) e queda de 10% ou mais no consumo de MS, sempre contra a média dos
+# 7 dias anteriores do lote
+PIORA = {"rum": lambda dif, med: dif <= -20, "ofeg": lambda dif, med: dif >= 20,
+         "ms": lambda dif, med: med > 0 and dif <= -0.10 * med}
 rodape_lote = []
 if dia_alim:
     for rot, tipo, nf_ in (("MS kg", "ms", "0.0"), ("Sobra", "sobra", "0%"), ("Rum. min", "rum", "0"),
@@ -613,7 +615,7 @@ if dia_alim:
             v = alim_lote(lt, tipo)
             txt = fmt(v, nf_) if v is not None else "–"
             dv = variacao_7d(lt, tipo) if tipo in PIORA else None
-            linha.append((txt, colors.HexColor("#B42D2D")) if dv is not None and PIORA[tipo](dv) else txt)
+            linha.append((txt, colors.HexColor("#B42D2D")) if dv is not None and PIORA[tipo](*dv) else txt)
         rodape_lote.append((rot, linha))
 v_lote = [num(it["vals"][-1]) if it else None for it in lotes]
 e_lote = [dp(it["vals"][-1]) if it else None for it in lotes]

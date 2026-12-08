@@ -1297,3 +1297,10 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Lote 10: 79 (9 entradas, 7 saídas → lotes 5 e 6); descarte 1.914 kg. Vacas < 20 kg 63 (+12; 16 novas no lote 6, 6 no lote 7 = as vacas vindas do pré-parto).
 - OneFeed (já com as correções): MS 1–7 média 27,7 kg, sobra 8%; lote 7 sobra 2.000 kg (27%) – conferir se não é 200. Lote 15: 212 vacas no OneFeed × BoviSync.
 - SenseHub: grupo 6 falhou 3 vezes (ruminação/ofegação do lote 6 em 06/12 em branco); saúde 96%.
+
+## 07/12/2026 (rotina de 08/12)
+- Pesagens normais (0,95–1,06). Lactação 1.626 (+4), tanque 1.551; produção 46,1 (+1,3), ECM 47,9 – alta nos lotes 1, 3 e 4 (+2,1 kg).
+- Partos: 2 em 07/12; os 8 atrasados de 05–06/12 entraram (05/12 = 2, 06/12 = 6).
+- Lote 10: 75 (5 entradas, 9 saídas: 8 → lote 6, 1 → lote 1); descarte 1.920 kg. Vacas < 20 kg: 65 (+2).
+- SenseHub: ofegação subiu muito em 07/12 (lotes 2–5: 67–83 min; média 64) – calor; ruminação do lote 4 caiu para 489. Saúde 96%. Grupo 5 falhou na 1ª tentativa e foi lido na 2ª; lote 6 de 06/12 preenchido.
+- OneFeed 07/12: cargas sem baixa → MS baixo nos lotes 1 (8,5), 5 (17,6), 6 (8,7) e 14 (0). Cargas: 06:20 PRIMÍPARAS lote 1 (falta AGUA 1.749), 08:30 MÉDIA PRODUÇÃO lote 5 (AGUA 2.057), 09:05 FINAL DE LACTAÇÃO lote 6 (AGUA 670), 09:44 PRÉ PARTO 14 (completa, sem descarga), 17:01 BOIS 16 (falta ingrediente 2.151); duplicadas vazias 08:43 e 09:17. Aguardando ok da usuária para corrigir.

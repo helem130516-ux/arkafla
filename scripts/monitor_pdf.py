@@ -366,8 +366,9 @@ def grafico_barras(rotulos, vals, w, h, nf, cor=S1, erros=None, destaque_ult=Fal
         y = y0 - 10 - 10 * (k + 1)
         d.add(String(2, y, rot, fontName="Lib", fontSize=6.6, fillColor=TINTA2))
         for i, t in enumerate(txts):
+            t, cor_t = t if isinstance(t, tuple) else (t, TINTA)  # (texto, cor): vermelho = piora do lote
             if t:
-                d.add(String(x0 + larg * (i + 0.5) / n, y, t, fontName="LibB", fontSize=7.4, fillColor=TINTA,
+                d.add(String(x0 + larg * (i + 0.5) / n, y, t, fontName="LibB", fontSize=7.4, fillColor=cor_t,
                              textAnchor="middle"))
     return d
 
@@ -590,12 +591,30 @@ def alim_media(tipo):
     return tot / peso if peso else None
 
 
+def variacao_7d(lt, tipo):
+    """Último dia − média dos 7 dias anteriores do mesmo lote (None com menos de 3 dias de base)."""
+    dias_ant = [d for d in sorted(ALIM) if d < ultimo.strftime("%Y-%m-%d")][-7:]
+    hoje = alim_lote(lt, tipo)
+    ant = [x for x in (alim_lote_dia(lt, tipo, d) for d in dias_ant) if x is not None]
+    if hoje is None or len(ant) < 3:
+        return None
+    return hoje - sum(ant) / len(ant)
+
+
+# vermelho embaixo das barras (pedido da usuária em 08/12/2026): queda de ruminação ou aumento de ofegação de 20 min
+# ou mais contra a média dos 7 dias anteriores do lote (mais sensível que os alertas de "Atenção hoje", que usam 30)
+PIORA = {"rum": lambda x: x <= -20, "ofeg": lambda x: x >= 20}
 rodape_lote = []
 if dia_alim:
     for rot, tipo, nf_ in (("MS kg", "ms", "0.0"), ("Sobra", "sobra", "0%"), ("Rum. min", "rum", "0"),
                            ("Ofeg. min", "ofeg", "0")):
-        rodape_lote.append((rot, [fmt(alim_lote(lt, tipo), nf_) if alim_lote(lt, tipo) is not None else "–"
-                                  for lt in range(1, 8)]))
+        linha = []
+        for lt in range(1, 8):
+            v = alim_lote(lt, tipo)
+            txt = fmt(v, nf_) if v is not None else "–"
+            dv = variacao_7d(lt, tipo) if tipo in PIORA else None
+            linha.append((txt, colors.HexColor("#B42D2D")) if dv is not None and PIORA[tipo](dv) else txt)
+        rodape_lote.append((rot, linha))
 v_lote = [num(it["vals"][-1]) if it else None for it in lotes]
 e_lote = [dp(it["vals"][-1]) if it else None for it in lotes]
 g_lote = caixa(f"Produção por lote em {ultimo:%d/%m}",

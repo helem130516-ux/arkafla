@@ -20,6 +20,10 @@ import os
 
 import matplotlib
 import pandas as pd
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from alim_util import lote as alim_ajustado  # noqa: E402
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -90,10 +94,12 @@ ALIM = json.load(open("dados/alimentacao.json")) if os.path.exists("dados/alimen
 
 
 def ms_produto(d, prod):
+    """MS média ponderada pelas vacas dos lotes do produto. Lote 7: sobra pesada junto com a do hospital (lote 10),
+    então usa o consumo conjunto 7 + 10 (scripts/alim_util.py)."""
     v = ALIM.get(d.strftime("%Y-%m-%d"), {})
     lotes = [lt for lt, p in PRODUTO.items() if p == prod and (lt != 7 or d >= LOTE7_DESDE)]
-    xs = [(v[str(lt)]["ms"], v[str(lt)].get("vacas") or 0) for lt in lotes
-          if str(lt) in v and v[str(lt)].get("ms") and v[str(lt)].get("vacas")]
+    aj = {lt: alim_ajustado(v, lt) for lt in lotes}
+    xs = [(aj[lt]["ms"], aj[lt].get("vacas") or 0) for lt in lotes if aj[lt].get("ms") and aj[lt].get("vacas")]
     peso = sum(w for _, w in xs)
     return sum(x * w for x, w in xs) / peso if peso else None
 

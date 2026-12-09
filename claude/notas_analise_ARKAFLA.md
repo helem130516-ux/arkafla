@@ -1322,3 +1322,9 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - 09/12: somatotropina – "fazer uma média do período e depois ir acompanhando nos próximos ciclos": referência fixa = média dos ciclos 20/10–30/11 (PERIODO_ATE em somatotropina.py); ciclos a partir de 10/12 aparecem como linha cheia contra a média (tracejada) e na tabela "Leite vs média do período". Ciclo vai até o dia 10 (meses de 31 dias).
 - 09/12: "pode colocar um resumo curto no relatório" → linha "Somatotropina" no rodapé do quadro Atenção hoje (dia do ciclo, leite das tratadas vs véspera × média do período no mesmo dia, próxima aplicação e elegíveis). Gráficos da página 1 encolheram 10 pt (GH1 148, GH2 124) para caber em 2 páginas. Rotina das 10h48 atualizada para rodar somatotropina.py antes do PDF.
 - 09/12: sobras de 08/12 lançadas pela usuária: lote 7 com 3.015 kg (35%) → MS 19,5 – conferir.
+
+### 09/12/2026 – lote 7 + hospital e cartão da somatotropina
+- A sobra do lote 7 é pesada junto com a do hospital (lote 10). Por isso o consumo do lote 7 (MS, MN e sobra %) agora é calculado com os lotes 7 e 10 juntos, ponderado pelas vacas (scripts/alim_util.py). Isso vale no relatório diário e na análise da bST. A usuária disse que "às vezes pode dar essa divergência".
+  - 08/12: lote 7 com 21,6 kg MS e 24% de sobra, em vez de 19,5 kg e 35% calculados só com o lote 7.
+- Página 1: mini cartão "Somatotropina" no estilo dos cartões do topo, ao lado do quadro "Atenção hoje". Mostra o leite das tratadas vs véspera por produto, a média do período no mesmo dia do ciclo e um mini gráfico D0–D10 (linha cheia = ciclo atual, tracejada = média). Ele substitui a linha de texto da bST.
+- A página 3 detalhada da bST só sai com `--bst-pagina`.

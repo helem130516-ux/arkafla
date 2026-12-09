@@ -563,30 +563,27 @@ ALIM = json.load(open("dados/alimentacao.json")) if os.path.exists("dados/alimen
 dia_alim = ALIM.get(ultimo.strftime("%Y-%m-%d"), {})
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from alim_util import lote as alim_ajustado  # noqa: E402  (lote 7 + hospital: sobra pesada junto)
+
+
 def alim_lote(lt, tipo):
-    v = dia_alim.get(str(lt), {})
-    if tipo == "sobra":
-        if "sobra" in v and "mn" in v and v.get("vacas"):
-            forn = v["mn"] * v["vacas"] + v["sobra"]
-            return v["sobra"] / forn if forn > 0 else None
-        return None
-    return v.get(tipo)
+    v = alim_ajustado(dia_alim, lt)
+    return v.get("sobra_pct") if tipo == "sobra" else v.get(tipo)
 
 
 def alim_lote_dia(lt, tipo, dia):
-    v = ALIM.get(dia, {}).get(str(lt), {})
-    if tipo == "sobra":
-        return None
-    return v.get(tipo)
+    v = alim_ajustado(ALIM.get(dia, {}), lt)
+    return v.get("sobra_pct") if tipo == "sobra" else v.get(tipo)
 
 
 def alim_media(tipo):
     tot = peso = 0.0
     for lt in range(1, 8):
-        v, x = dia_alim.get(str(lt), {}), alim_lote(lt, tipo)
+        v, x = alim_ajustado(dia_alim, lt), alim_lote(lt, tipo)
         if x is None or not v.get("vacas"):
             continue
-        w = (v["mn"] * v["vacas"] + v["sobra"]) if tipo == "sobra" else v["vacas"]
+        w = v.get("fornecido", 0) * v["vacas"] / (v.get("vacas_conjunto") or v["vacas"]) if tipo == "sobra" else v["vacas"]
         tot, peso = tot + x * w, peso + w
     return tot / peso if peso else None
 
@@ -758,26 +755,6 @@ def resumo_somatotropina():
               f"{resumo.get('Elegíveis Boostin (lotes 5, 6)', '')} Boostin)" if resumo.get("Próxima aplicação") else ""))
     return txt
 
-
-at_alim = alertas_alimentacao() if dia_alim else []
-at = atencao(6 - len(at_alim)) + at_alim
-if at:  # duas colunas para ocupar menos altura
-    meio = (len(at) + 1) // 2
-    col_at = [Paragraph("<br/>".join(at[:meio]), st_at), Paragraph("<br/>".join(at[meio:]), st_at)]
-else:
-    col_at = [Paragraph("Nenhum indicador piorou em relação ao dia anterior.", st_at), ""]
-bst_txt = resumo_somatotropina()
-quadro_at = Table([[Paragraph('<font name="Sym">⚠</font> Atenção hoje', st_ath), ""], col_at]
-                  + ([[Paragraph(bst_txt, st_at), ""]] if bst_txt else []),
-                  colWidths=[LARG / 2, LARG / 2])
-quadro_at.setStyle(TableStyle([("SPAN", (0, 0), (-1, 0)), ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                               ("SPAN", (0, 2), (-1, 2)) if bst_txt else ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                               ("LINEABOVE", (0, 2), (-1, 2), 0.4, colors.HexColor("#F2C9C9")) if bst_txt
-                               else ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                               ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FDF0F0")),
-                               ("BOX", (0, 0), (-1, -1), 0.5, colors.HexColor("#F2C9C9")),
-                               ("ROUNDEDCORNERS", [7, 7, 7, 7]), ("LEFTPADDING", (0, 0), (-1, -1), 10),
-                               ("TOPPADDING", (0, 0), (-1, -1), 2), ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
 
 linha1 = Table([[g_prod, g_lote]], colWidths=[G1W + 6, G2W + 6])
 linha2 = Table([[g_leite, g_20, g_gest, g_rep]], colWidths=[GLW + 6] + [G3W + 6] * 3)
@@ -957,19 +934,277 @@ def rodape(c, d):
     c.setFillColor(TINTA3)
     c.drawString(MARG, 2.2 * MM, "ARCAFLA · Monitoramento diário · fonte: relatório zootécnico (BoviSync/DairyPlan), "
                                  "coletas e análises do laticínio")
-    c.drawRightString(PAG[0] - MARG, 2.2 * MM, f"página {d.page} de 2")
+    c.drawRightString(PAG[0] - MARG, 2.2 * MM, f"página {d.page} de {NPAG}")
     c.restoreState()
+
+
+# ---------------------------------------------------------------- página 3: somatotropina (pedido de 09/12/2026)
+COR_PROD = {"Lactotropin": S1, "Boostin": S2}
+MEDIA_COR = colors.HexColor("#7A8087")
+
+
+def bst_ler():
+    arq = "monitoramento/analises/Somatotropina_ARCAFLA.xlsx"
+    if not os.path.exists(arq):
+        return None
+    wb_s = load_workbook(arq, read_only=True)
+
+    def linhas(aba):
+        if aba not in wb_s.sheetnames:
+            return []
+        rows = list(wb_s[aba].iter_rows(values_only=True))
+        return [dict(zip(rows[0], r)) for r in rows[1:]]
+
+    b = {"leite": linhas("Leite por ciclo"), "cons": linhas("Consumo por ciclo"),
+         "ml": {(r["Grupo"], r["Dia do ciclo"]): r["Média do período (kg/vaca)"] for r in linhas("Média do período – leite")},
+         "mc": {(r["Grupo"], r["Dia do ciclo"]): r["Média do período (kg MS/vaca)"]
+                for r in linhas("Média do período – consumo")},
+         "ciclos": linhas("Resumo por ciclo"), "resumo": {r["Item"]: r["Valor"] for r in linhas("Resumo")}}
+    if not b["leite"]:
+        return None
+    b["aplics"] = sorted({r["Aplicação"] for r in b["leite"]}, key=lambda x: datetime.strptime(x, "%d/%m/%Y"))
+    return b
+
+
+def grafico_ciclo(series, w, h, nf, k_hoje=None):
+    """Eixo x = dia do ciclo (0 = dia da aplicação, até 10). series: [(nome, {k: valor}, cor, estilo)] com estilo
+    'media' (tracejada, referência), 'atual' (linha cheia com valores) ou 'antigo' (linha fina clara)."""
+    d = Drawing(w, h)
+    NK = 11
+    x0, y0, larg, alt = 34, 16, w - 34 - 58, h - 16 - 10
+    todos = [v for _, vs, _, _ in series for v in vs.values() if v is not None] + [0]
+    lo, hi = escala(todos)
+    grade_y(d, x0, y0, larg, alt, lo, hi, nf)
+    yz = y0 + alt * (0 - lo) / (hi - lo)
+    d.add(Line(x0, yz, x0 + larg, yz, strokeColor=TINTA3, strokeWidth=0.8))  # zero = igual à véspera
+    px = lambda k: x0 + larg * (k + 0.5) / NK  # noqa: E731
+    if k_hoje is not None and 0 <= k_hoje < NK:
+        d.add(Rect(px(k_hoje) - larg / NK / 2, y0, larg / NK, alt, fillColor=HOJE, strokeColor=None))
+    for k in range(NK):
+        d.add(String(px(k), y0 - 10, f"D{k}", fontName="LibB" if k == k_hoje else "Lib", fontSize=7.4,
+                     fillColor=TINTA if k == k_hoje else TINTA2, textAnchor="middle"))
+    rotulos = []
+    for nome, vs, cor, estilo in sorted(series, key=lambda s: {"antigo": 0, "media": 1, "atual": 2}[s[3]]):
+        ks = sorted(k for k, v in vs.items() if v is not None and 0 <= k < NK)
+        pts = [(px(k), y0 + alt * (vs[k] - lo) / (hi - lo)) for k in ks]
+        if len(pts) < 1:
+            continue
+        if estilo == "media":
+            if len(pts) >= 2:
+                d.add(PolyLine([c for pt in pts for c in pt], strokeColor=cor, strokeWidth=1.6,
+                               strokeDashArray=[4, 2.5], strokeLineCap=1, strokeLineJoin=1))
+            for x, y in pts:
+                d.add(Circle(x, y, 1.6, fillColor=cor, strokeColor=None))
+        elif estilo == "antigo":
+            if len(pts) >= 2:
+                d.add(curva(pts, clarear(cor, 0.55), largura=1.2))
+        else:
+            if len(pts) >= 2:
+                d.add(curva(pts, cor, largura=2.2))
+            for (x, y), k in zip(pts, ks):
+                d.add(Circle(x, y, 2.4, fillColor=cor, strokeColor=colors.white, strokeWidth=0.8))
+                ref = [s[1].get(k) for s in series if s[3] == "media" and s[1].get(k) is not None]
+                dy = 6 if not ref or vs[k] >= ref[0] else -11
+                d.add(String(x, y + dy, fmt(vs[k], nf, sinal=True), fontName="LibB", fontSize=7.4,
+                             fillColor=TINTA, textAnchor="middle"))
+        if estilo != "antigo":
+            rotulos.append([pts[-1][1], nome, cor])
+    rotulos.sort(key=lambda r: r[0])
+    for i in range(1, len(rotulos)):
+        if rotulos[i][0] - rotulos[i - 1][0] < 10:
+            rotulos[i][0] = rotulos[i - 1][0] + 10
+    for y, nome, cor in rotulos:
+        d.add(String(x0 + larg + 4, y - 3, nome, fontName="LibB", fontSize=7.4, fillColor=TINTA2))
+    return d
+
+
+
+def cartao_bst(w, h):
+    """Mini cartão da somatotropina no estilo dos cartões do topo (pedido de 09/12/2026): resposta do leite das
+    tratadas hoje vs véspera da aplicação, média do período no mesmo dia do ciclo e mini gráfico D0–D10
+    (linha cheia = ciclo atual, tracejada = média do período)."""
+    b = bst_ler()
+    d = Drawing(w, h)
+    if not b:
+        return None
+    D_atual = b["aplics"][-1]
+    k_hoje = (datetime(ultimo.year, ultimo.month, ultimo.day) - datetime.strptime(D_atual, "%d/%m/%Y")).days
+    x, dir_ = 10, w - 6
+    d.add(Rect(0, 6, 3, h - 12, fillColor=colors.HexColor("#9AA0A6"), strokeColor=None, rx=1.5, ry=1.5))
+    d.add(String(x, h - 13, "SOMATOTROPINA", fontName="LibB", fontSize=TIT_TAM, fillColor=TINTA2))
+    prox = b["resumo"].get("Próxima aplicação")
+    d.add(String(dir_, h - 13, f"D{k_hoje}" + (f" · próx. {prox[:5]}" if prox else ""), fontName="Lib",
+                 fontSize=6.2, fillColor=TINTA3, textAnchor="end"))
+    series = {}
+    for i, prod in enumerate(("Boostin", "Lactotropin")):
+        cor = COR_PROD[prod]
+        atual = {r["Dia do ciclo"]: r["Resposta (kg/vaca)"] for r in b["leite"]
+                 if r["Aplicação"] == D_atual and r["Grupo"] == prod}
+        media = {k: b["ml"].get((prod, k)) for k in range(11) if b["ml"].get((prod, k)) is not None}
+        series[prod] = (atual, media, cor)
+        y = h - 28 - 11 * i
+        v, m = atual.get(k_hoje), media.get(k_hoje)
+        texto(d, x, y, [("●", False, cor)], 7)
+        texto(d, x + 9, y, [(f"{prod} ", False, TINTA2), (f"{fmt(v, '0.0', sinal=True)} kg" if v is not None else "–",
+                                                        True, TINTA)], 7.8)
+        d.add(String(dir_, y, f"méd. {fmt(m, '0.0', sinal=True)}" if m is not None else "", fontName="Lib",
+                     fontSize=6.6, fillColor=TINTA3, textAnchor="end"))
+    # mini gráfico D0–D10, um eixo (kg vs véspera) para os dois produtos
+    gx, gy, gw, gh = x, 4, dir_ - x, h - 47
+    vals = [v for a, m, _ in series.values() for v in list(a.values()) + list(m.values()) if v is not None] + [0]
+    lo, hi = escala(vals, folga=0.05)
+    px = lambda k: gx + gw * k / 10  # noqa: E731
+    py = lambda v: gy + gh * (v - lo) / (hi - lo)  # noqa: E731
+    if 0 <= k_hoje <= 10:
+        d.add(Rect(px(k_hoje) - gw / 22, gy, gw / 11, gh, fillColor=HOJE, strokeColor=None))
+    d.add(Line(gx, py(0), gx + gw, py(0), strokeColor=LINHA, strokeWidth=0.6))
+    for prod, (atual, media, cor) in series.items():
+        pm = [(px(k), py(media[k])) for k in sorted(media)]
+        if len(pm) >= 2:
+            d.add(PolyLine([c for pt in pm for c in pt], strokeColor=clarear(cor, 0.45), strokeWidth=1,
+                           strokeDashArray=[2.5, 1.8]))
+        pa = [(px(k), py(atual[k])) for k in sorted(atual) if 0 <= k <= 10 and atual[k] is not None]
+        if len(pa) >= 2:
+            d.add(curva(pa, cor, largura=1.6))
+        if pa:
+            d.add(Circle(pa[-1][0], pa[-1][1], 2.6, fillColor=cor, strokeColor=colors.white, strokeWidth=1))
+    return d
+
+
+def pagina_bst():
+    b = bst_ler()
+    if not b:
+        return []
+    D_atual = b["aplics"][-1]
+    Dt = datetime.strptime(D_atual, "%d/%m/%Y")
+    k_hoje = (datetime(ultimo.year, ultimo.month, ultimo.day) - Dt).days
+    ate = datetime(2026, 11, 30)  # fim do período de referência (scripts/somatotropina.py: PERIODO_ATE)
+    novos = [a for a in b["aplics"] if datetime.strptime(a, "%d/%m/%Y") > ate]
+    ref_txt = b["resumo"].get("Referência", "Média do período")
+    GW = (LARG - 8) / 2
+    GHB = 132
+    caixas = []
+    for tipo, chave, nf, rot, med in (("leite", "Resposta (kg/vaca)", "0.0", "leite das vacas tratadas", "ml"),
+                                      ("cons", "Variação MS (kg/vaca)", "0.0", "consumo de MS dos lotes", "mc")):
+        linha = []
+        for prod in ("Lactotropin", "Boostin"):
+            cor = COR_PROD[prod]
+            ser = [("média", {k: b[med].get((prod, k)) for k in range(11)}, MEDIA_COR, "media")]
+            for a in novos:
+                if a != D_atual:
+                    ser.append((a[:5], {r["Dia do ciclo"]: r[chave] for r in b[tipo]
+                                        if r["Aplicação"] == a and r["Grupo"] == prod}, cor, "antigo"))
+            ser.append((f"ciclo {D_atual[:5]}", {r["Dia do ciclo"]: r[chave] for r in b[tipo]
+                                                 if r["Aplicação"] == D_atual and r["Grupo"] == prod}, cor, "atual"))
+            lotes = "lotes 1, 2, 3, 4 e 7" if prod == "Lactotropin" else "lotes 5 e 6"
+            un = "kg leite/vaca" if tipo == "leite" else "kg MS/vaca"
+            linha.append(caixa(f'<font color="{hexa(cor)}">{prod}</font> · {rot} ({lotes})',
+                               f"{un} vs véspera da aplicação · "
+                               + legenda_series([(f"ciclo {D_atual[:5]}", cor)])
+                               + ' <font color="#7A8087">- - -</font> média do período'
+                               + (f' · <font color="{hexa(clarear(cor, 0.55))}">━</font> ciclos anteriores' if len(novos) > 1 else ""),
+                               grafico_ciclo(ser, GW - 10, GHB, nf, k_hoje), GW))
+        t = Table([linha], colWidths=[GW + 8, GW])
+        t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (0, 0), 8),
+                               ("RIGHTPADDING", (1, 0), (1, 0), 0), ("TOPPADDING", (0, 0), (-1, -1), 0),
+                               ("BOTTOMPADDING", (0, 0), (-1, -1), 0), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
+        caixas.append(t)
+
+    # tabela: média do período + ciclos (os mais recentes primeiro)
+    def media_d19(chave, prod):
+        xs = [b[chave].get((prod, k)) for k in range(1, 10)]
+        xs = [x for x in xs if x is not None]
+        return sum(xs) / len(xs) if xs else None
+
+    cab = ["Aplicação", "Produto", "Vacas", "Dias medidos", "Leite D1–D9 (kg/vaca)", "vs média do período",
+           "Pico (kg)", "Dia do pico", "MS D1–D9 (kg/vaca)"]
+    dados_t = [cab]
+    est_t = []
+    for prod in ("Lactotropin", "Boostin"):
+        dados_t.append([ref_txt.replace("Média do período ", "Média "), prod, "", "",
+                        fmt(media_d19("ml", prod), "0.0", sinal=True), "", "", "",
+                        fmt(media_d19("mc", prod), "0.0", sinal=True)])
+        est_t.append(("BACKGROUND", (0, len(dados_t) - 1), (-1, len(dados_t) - 1), MEDIA))
+    for r in sorted(b["ciclos"], key=lambda r: (datetime.strptime(r["Aplicação"], "%d/%m/%Y"), r["Produto"]),
+                    reverse=True)[:8]:
+        ref = media_d19("ml", r["Produto"])
+        lm = r["Leite médio D1–D9 (kg/vaca vs véspera)"]
+        dif = lm - ref if lm is not None and ref is not None else None
+        dados_t.append([r["Aplicação"], r["Produto"], r["Vacas"], r["Dias medidos"], fmt(lm, "0.0", sinal=True),
+                        fmt(dif, "0.0", sinal=True) if dif is not None else "",
+                        fmt(r["Pico (kg)"], "0.0", sinal=True), r["Dia do pico"],
+                        fmt(r["MS média D1–D9 (kg/vaca vs véspera)"], "0.0", sinal=True)])
+        i = len(dados_t) - 1
+        est_t.append(("TEXTCOLOR", (1, i), (1, i), COR_PROD[r["Produto"]]))
+        if r["Aplicação"] == D_atual:
+            est_t.append(("FONT", (0, i), (-1, i), "LibB", 8))
+    tab_b = Table(dados_t, colWidths=[w * LARG / 720 for w in (150, 70, 45, 55, 95, 95, 60, 55, 95)])
+    tab_b.setStyle(TableStyle([
+        ("FONT", (0, 0), (-1, -1), "Lib", 8), ("TEXTCOLOR", (0, 0), (-1, -1), TINTA),
+        ("FONT", (0, 0), (-1, 0), "LibB", 8), ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#4A5158")),
+        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white), ("ALIGN", (2, 0), (-1, -1), "RIGHT"),
+        ("FONT", (1, 1), (1, -1), "LibB", 8),
+        ("LINEBELOW", (0, 1), (-1, -1), 0.25, colors.HexColor("#E6E8EA")), ("BOX", (0, 0), (-1, -1), 0.5, LINHA),
+        ("BACKGROUND", (0, 1), (-1, -1), colors.white), ("ROUNDEDCORNERS", [6, 6, 6, 6]),
+        ("TOPPADDING", (0, 0), (-1, -1), 1.5), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5),
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE")] + est_t))
+    prox = b["resumo"].get("Próxima aplicação", "")
+    nota = (f"Dia {k_hoje} do ciclo de {D_atual[:5]} (faixa azul = hoje). Resposta = média das mesmas vacas tratadas no "
+            f"dia do ciclo menos a véspera da aplicação; consumo = MS média dos lotes do produto (lote 7 somado ao "
+            f"hospital, sobra pesada junto) menos a véspera. Tracejado = {ref_txt.lower()}, referência fixa; "
+            f"ciclos novos são comparados com ela. Critério: dias 10, 20 e 30; DEL &gt; 65; prenhez ≤ 210 dias."
+            + (f" Próxima aplicação {prox[:5]}: {b['resumo'].get('Elegíveis Lactotropin (lotes 1, 2, 3, 4, 7)', '')} "
+               f"Lactotropin, {b['resumo'].get('Elegíveis Boostin (lotes 5, 6)', '')} Boostin, "
+               f"{b['resumo'].get('Fora por prenhez > 210 dias (DEL > 65)', '')} fora por prenhez." if prox else ""))
+    cab3 = Table([[Paragraph("Monitoramento diário · <font size=10 color='#C9CDD1'>Somatotropina (bST) · ciclo de "
+                             "10 dias</font>", est("t3b", "LibB", 13, colors.white, 15)),
+                   Paragraph(f"Dados de {ultimo:%d/%m/%Y}", est("d3b", "LibB", 10, colors.white, 12, 2))]],
+                 colWidths=[LARG * 0.65, LARG * 0.35])
+    cab3.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), AZUL), ("ROUNDEDCORNERS", [8, 8, 8, 8]),
+                              ("LEFTPADDING", (0, 0), (-1, -1), 10), ("RIGHTPADDING", (0, 0), (-1, -1), 10),
+                              ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+                              ("VALIGN", (0, 0), (-1, -1), "MIDDLE")]))
+    return [PageBreak(), cab3, Spacer(1, 5), caixas[0], Spacer(1, 5), caixas[1], Spacer(1, 5), tab_b, Spacer(1, 3),
+            Paragraph(nota, est("nb", "LibI", 7, TINTA2, 8.6))]
+
+
+at_alim = alertas_alimentacao() if dia_alim else []
+at = atencao(6 - len(at_alim)) + at_alim
+if at:  # duas colunas para ocupar menos altura
+    meio = (len(at) + 1) // 2
+    col_at = [Paragraph("<br/>".join(at[:meio]), st_at), Paragraph("<br/>".join(at[meio:]), st_at)]
+else:
+    col_at = [Paragraph("Nenhum indicador piorou em relação ao dia anterior.", st_at), ""]
+CHB = 74  # altura do mini cartão da somatotropina
+c_bst = cartao_bst(CW - 7, CHB - 2)
+LAT = LARG - (CW if c_bst else 0) - (5 if c_bst else 0)
+quadro_at = Table([[Paragraph('<font name="Sym">⚠</font> Atenção hoje', st_ath), ""], col_at],
+                  colWidths=[LAT / 2, LAT / 2])
+quadro_at.setStyle(TableStyle([("SPAN", (0, 0), (-1, 0)), ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                               ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FDF0F0")),
+                               ("BOX", (0, 0), (-1, -1), 0.5, colors.HexColor("#F2C9C9")),
+                               ("ROUNDEDCORNERS", [7, 7, 7, 7]), ("LEFTPADDING", (0, 0), (-1, -1), 10),
+                               ("TOPPADDING", (0, 0), (-1, -1), 2), ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
+if c_bst:  # mini cartão da somatotropina à direita, igual aos cartões do topo
+    quadro_at = Table([[quadro_at, embrulha(c_bst, CW - 5, CHB)]], colWidths=[LAT + 5, CW])
+    quadro_at.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (0, 0), 5),
+                                   ("RIGHTPADDING", (1, 0), (1, 0), 5), ("TOPPADDING", (0, 0), (-1, -1), 0),
+                                   ("BOTTOMPADDING", (0, 0), (-1, -1), 0), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
+
+# página 3 detalhada da somatotropina: só com --bst-pagina (a usuária preferiu o mini cartão na página 1)
+p3 = pagina_bst() if "--bst-pagina" in sys.argv else []
+NPAG = 3 if p3 else 2
 
 
 OUT = os.path.join(os.path.dirname(XLSX), f"Monitoramento_Diario_ARCAFLA_{ultimo:%Y-%m-%d}.pdf")
 doc = SimpleDocTemplate(OUT, pagesize=PAG, leftMargin=MARG, rightMargin=MARG, topMargin=5 * MM,
                         bottomMargin=5 * MM, title=f"ARCAFLA – Monitoramento diário {ultimo:%d/%m/%Y}")
 doc.build([cabecalho_p1(), Spacer(1, 4), painel, Spacer(1, 5), linha1, Spacer(1, 5), linha2, Spacer(1, 5),
-           quadro_at, PageBreak(), cabecalho_p2(), Spacer(1, 2), tab, Spacer(1, 2), legenda],
+           quadro_at, PageBreak(), cabecalho_p2(), Spacer(1, 2), tab, Spacer(1, 2), legenda] + p3,
           onFirstPage=rodape, onLaterPages=rodape)
 from pypdf import PdfReader  # noqa: E402
 
 npag = len(PdfReader(OUT).pages)
 print(f"{OUT}: {npag} página(s)")
-if npag != 2 and "--sem-checar" not in sys.argv:
-    raise SystemExit("O PDF deveria ter 2 páginas")
+if npag != NPAG and "--sem-checar" not in sys.argv:
+    raise SystemExit(f"O PDF deveria ter {NPAG} páginas")

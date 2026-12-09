@@ -549,7 +549,7 @@ painel.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING
 
 # ---------------------------------------------------------------- página 1: gráficos
 G1W, G2W = LARG * 0.58 - 3, LARG * 0.42 - 3
-GH1 = 158
+GH1 = 148  # 158 até 09/12/2026; menor para caber a linha da somatotropina
 g_prod = caixa("Produção por vaca nos últimos dias",
                legenda_series([("Produção média 24 h", S1), ("Leite ECM (gordura e proteína do tanque)", S3)])
                + " · kg/vaca",
@@ -633,7 +633,7 @@ g_lote = caixa(f"Produção por lote em {ultimo:%d/%m}",
 
 G3W = LARG * 0.22 - 6      # gráficos menores da 2ª fileira
 GLW = LARG * 0.34 - 6      # leite DairyPlan × comercializado (kg), mais largo (dois conjuntos de valores)
-GH2 = 134
+GH2 = 124  # 134 até 09/12/2026
 # média acumulada desde o 1º dia do período (pedido da usuária em 11/11/2026): cada ponto é a média do 1º dia até
 # aquele dia; o comercializado e a "dif." só nos dias com coleta (a dif. é Σ DairyPlan ÷ Σ comercializado − 1 desses
 # dias, e o último ponto é igual ao cartão)
@@ -718,6 +718,47 @@ def alertas_alimentacao(max_n=3):
     return [t for _, t in out[:max_n]]
 
 
+def resumo_somatotropina():
+    """Linha curta da somatotropina (pedido da usuária em 09/12/2026), lida de
+    monitoramento/analises/Somatotropina_ARCAFLA.xlsx (scripts/somatotropina.py): dia do ciclo atual, leite das
+    vacas tratadas vs véspera da aplicação nesse dia do ciclo × média do período no mesmo dia, e próxima aplicação."""
+    arq = "monitoramento/analises/Somatotropina_ARCAFLA.xlsx"
+    if not os.path.exists(arq):
+        return None
+    wb_s = load_workbook(arq, read_only=True)
+    if "Leite por ciclo" not in wb_s.sheetnames:
+        return None
+
+    def linhas(aba):
+        if aba not in wb_s.sheetnames:
+            return []
+        rows = list(wb_s[aba].iter_rows(values_only=True))
+        return [dict(zip(rows[0], r)) for r in rows[1:]]
+
+    aplics = [datetime(ultimo.year, ultimo.month, d) for d in (10, 20, 30) if d <= ultimo.day]
+    if not aplics:  # antes do dia 10: ciclo do dia 30 do mês anterior
+        m, a = (ultimo.month - 2) % 12 + 1, ultimo.year - (ultimo.month == 1)
+        aplics = [datetime(a, m, 30 if m != 2 else 20)]
+    D = aplics[-1]
+    k = (datetime(ultimo.year, ultimo.month, ultimo.day) - D).days
+    resumo = {r["Item"]: r["Valor"] for r in linhas("Resumo")}
+    media_p = {(r["Grupo"], r["Dia do ciclo"]): r["Média do período (kg/vaca)"] for r in linhas("Média do período – leite")}
+    partes = []
+    for prod in ("Boostin", "Lactotropin"):
+        r = [x for x in linhas("Leite por ciclo") if x["Aplicação"] == D.strftime("%d/%m/%Y") and x["Grupo"] == prod
+             and x["Dia do ciclo"] == k]
+        if r:
+            mp = media_p.get((prod, k))
+            partes.append(f"<b>{prod} {fmt(r[0]['Resposta (kg/vaca)'], '0.0', sinal=True)} kg</b>"
+                          + (f" (período {fmt(mp, '0.0', sinal=True)})" if mp is not None else ""))
+    txt = (f'<font name="LibB" color="#2A6FDB">Somatotropina</font> · dia {k} do ciclo de {D:%d/%m} · leite das tratadas '
+           f'vs véspera: ' + (" · ".join(partes) if partes else "sem dados do dia")
+           + (f" · próxima aplicação {resumo.get('Próxima aplicação', '')[:5]} "
+              f"({resumo.get('Elegíveis Lactotropin (lotes 1, 2, 3, 4, 7)', '')} Lactotropin, "
+              f"{resumo.get('Elegíveis Boostin (lotes 5, 6)', '')} Boostin)" if resumo.get("Próxima aplicação") else ""))
+    return txt
+
+
 at_alim = alertas_alimentacao() if dia_alim else []
 at = atencao(6 - len(at_alim)) + at_alim
 if at:  # duas colunas para ocupar menos altura
@@ -725,9 +766,14 @@ if at:  # duas colunas para ocupar menos altura
     col_at = [Paragraph("<br/>".join(at[:meio]), st_at), Paragraph("<br/>".join(at[meio:]), st_at)]
 else:
     col_at = [Paragraph("Nenhum indicador piorou em relação ao dia anterior.", st_at), ""]
-quadro_at = Table([[Paragraph('<font name="Sym">⚠</font> Atenção hoje', st_ath), ""], col_at],
+bst_txt = resumo_somatotropina()
+quadro_at = Table([[Paragraph('<font name="Sym">⚠</font> Atenção hoje', st_ath), ""], col_at]
+                  + ([[Paragraph(bst_txt, st_at), ""]] if bst_txt else []),
                   colWidths=[LARG / 2, LARG / 2])
 quadro_at.setStyle(TableStyle([("SPAN", (0, 0), (-1, 0)), ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                               ("SPAN", (0, 2), (-1, 2)) if bst_txt else ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                               ("LINEABOVE", (0, 2), (-1, 2), 0.4, colors.HexColor("#F2C9C9")) if bst_txt
+                               else ("VALIGN", (0, 0), (-1, -1), "TOP"),
                                ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FDF0F0")),
                                ("BOX", (0, 0), (-1, -1), 0.5, colors.HexColor("#F2C9C9")),
                                ("ROUNDEDCORNERS", [7, 7, 7, 7]), ("LEFTPADDING", (0, 0), (-1, -1), 10),

@@ -1309,3 +1309,11 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - 08/12: "pode corrigir" → OneFeed 07/12: 06:20 PRIMÍPARAS lote 1 AGUA 1.749, descarga 6.934; 08:30 MÉDIA PRODUÇÃO lote 5 AGUA 2.057, descarga 8.612; 09:05 FINAL DE LACTAÇÃO lote 6 AGUA 670, descarga 5.395; 09:44 PRÉ PARTO 14 descarga 4.255; 17:01 BOIS 16 SILAGEM DE MILHO 2.151, descarga 3.300. Duplicadas vazias 08:43 e 09:17 sem baixa. MS 07/12 corrigido: lote 1 26,9; 5 30,7; 6 21,4; média 1–7 28,6.
 - 08/12: "marcar queda no consumo tbm" → MS em vermelho quando cai ≥ 10% vs média 7 dias do lote.
 - 08/12: análises do tanque de 04/12 (tanques 1, 3, 4) e 07/12 (tanque 2) gravadas (sem ácidos graxos); ECM de 07/12 47,6.
+
+## 08/12/2026 (rotina de 09/12)
+- Pesagens normais (0,92–1,07). Lactação 1.612 (−14), tanque 1.551; produção 45,1 (−1,0), ECM 46,5. DairyPlan × comercializado 08/12 +2,4%; período −0,8%.
+- Reorganização de lotes em 08/12 (159 mudanças entre lotes 2–7; 7 do lote 6 para secas). Lote 6 caiu para 24,2 kg (−2,7).
+- 9 saídas adultas (7 do lote 10, 2 do lote 6; 4 DNB). Lote 10: 61 (6 entradas, 20 saídas); descarte 843 kg. Vacas < 20 kg: 72 (+7).
+- Partos: 1 em 08/12; 07/12 agora com 3 (4285 atrasado entrou).
+- SenseHub: ofegação muito alta (lote 4 121 min, +65; lote 5 99, +45; média 76) – calor. Ruminação estável (543). Saúde 96%. 10 grupos lidos.
+- OneFeed 08/12: sobras ainda não lançadas (0 em todos os lotes). Cargas abertas: 06:07 PRIMÍPARAS lote 1 (7.200, completa) → MS lote 1 10,7; 07:44 PRÉ PARTO 14 (3.940, completa); 18:02 BOIS 16 (3.240); 05:57 NOVILHAS JOVEM 13 (falta silagem de aveia 3.493); 10:12 BEZERRAS 17 (falta 1.077); premixes 15:44 PX BEZERRAS (5.215) e 15:46 PREMIX RECRIA (3.830). Aguardando ok.

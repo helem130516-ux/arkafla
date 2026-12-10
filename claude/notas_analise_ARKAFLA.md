@@ -1328,3 +1328,12 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - 08/12: lote 7 com 21,6 kg MS e 24% de sobra, em vez de 19,5 kg e 35% calculados só com o lote 7.
 - Página 1: mini cartão "Somatotropina" no estilo dos cartões do topo, ao lado do quadro "Atenção hoje". Mostra o leite das tratadas vs véspera por produto, a média do período no mesmo dia do ciclo e um mini gráfico D0–D10 (linha cheia = ciclo atual, tracejada = média). Ele substitui a linha de texto da bST.
 - A página 3 detalhada da bST só sai com `--bst-pagina`.
+
+## 09/12/2026 (rotina de 10/12)
+- Pesagens normais (Leite ÷ Leite7 entre 0,92 e 1,08 nos lotes 1–7).
+- Lactação 1.621 (+9). Produção 24 h 44,9 kg (−0,2) e ECM 46,3 kg. Partos: 5 em 08/12 (3053, 4615, 4897, 5556 e 5895, lançados depois do relatório de ontem) e 5 em 09/12 (4038, 4524, 4594, 5170 e 5357). 9 animais novos (bezerros), nenhuma saída. 31 vacas foram do lote 15 para o 14 e 12 do 11 para o 8.
+- Vacas < 20 kg: 88 (+16). 8 são recém-paridas no lote 7 (DEL 1–2); o resto é queda no lote 6 (razão 0,92) e algumas do lote 5. 14 vacas saíram da faixa abaixo de 20 kg.
+- OneFeed, lotes 1–7: MS 28,3 kg e sobra 7%. Lote 7 + hospital: 25,7 kg e 16%. Lotes 5 e 6 com sobra baixa (3% e 1%). Fora do relatório: lote 14 com MS 10,5 e lote 15 com 0,0 (possível carga sem baixa).
+- SenseHub: ruminação 546 min, ofegação 37 min, saúde 96%. O grupo 10 falhou duas vezes e ficou sem ruminação em 09/12. Ele não entra no gráfico.
+- Somatotropina, D9 do ciclo de 30/11 (fim do ciclo, PDF enviado): Boostin −1,3 kg (média do período −1,0) e Lactotropin +1,5 kg (média −0,7). Aplicação hoje, 10/12: 815 Lactotropin e 465 Boostin. É o primeiro ciclo comparado com a média do período.
+- Quarta-feira: produção −0,2 kg/vaca vs terça. A média das quartas é −0,99.

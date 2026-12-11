@@ -57,7 +57,7 @@ def dia(d):
 def grupos(t, d):
     """Tratadas por produto e referência, pelos critérios do protocolo, no relatório do dia d."""
     lotes = [1, 2, 3, 4, 5, 6] + ([7] if d >= LOTE7_DESDE else [])
-    lac = t[t.Lote.isin(lotes)]
+    lac = t[t.Lote.isin(lotes) & ~t.StatRepro.astype(str).str.startswith("Dry")]  # secas ainda no lote não recebem
     acima = lac[lac.DEL > DEL_MIN]
     prenhez_alta = acima.DDP.fillna(0) > DDP_MAX
     trat = acima[~prenhez_alta]

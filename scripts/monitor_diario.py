@@ -286,9 +286,11 @@ for i, row in enumerate(dados.itertuples(index=False), 2):
                              f'{x["DtÚltParto"]}>IF({x["DiaNº"]}=1,{x["Data"]}-1,INDEX(DATAS,{x["DiaNº"]}-1))),1,0),"")'),
         "DiaNº": f"=MATCH({x['Data']},DATAS,0)",
         # lote 7: lote de secas até 02/11/2026; a partir de 03/11/2026 é lote de lactação (pedido da usuária)
-        "Lactação": (f"=IF(AND({lac}>0,OR(AND({lt}>=1,{lt}<=6),{lt}=10,"
+        # vacas já secas (StatRepro Dry, Dry Bred, Dry DNB) que ainda estão num lote de lactação não contam
+        # (11/12/2026: o BoviSync mostrava 1.608 em lactação e o relatório 1.624 por causa delas)
+        "Lactação": (f'=IF(AND({lac}>0,LEFT({h},3)<>"Dry",OR(AND({lt}>=1,{lt}<=6),{lt}=10,'
                      f"AND({lt}=7,{x['Data']}>=DATE(2026,11,3)))),1,0)"),
-        "Lote10": f"=IF(AND({lac}>0,{lt}=10),1,0)",
+        "Lote10": f'=IF(AND({lac}>0,{lt}=10,LEFT({h},3)<>"Dry"),1,0)',
         "Lactação ant.": f'=IF({ontem},{a["Lactação"]},"")',
         "Lote10 ant.": f'=IF({ontem},{a["Lote10"]},"")',
         "Iniciou lactação": f'=IF({x["DiaNº"]}=1,"",IF(AND({x["Lactação"]}=1,{x["Lactação ant."]}<>1),1,0))',
@@ -428,7 +430,7 @@ GRUPOS = [
         ("Vacas adultas", "cab", cont(ADULTO), N0, ""),
         ("Vacas em lactação (lotes 1 a 7 e 10)", "cab", cont(LAC), N0, ""),
         ("   Em lactação no tanque (lotes 1 a 7)", "cab", cont(*TANQUE), N0, "↑"),
-        ("   Animais em tratamento (lote 10)", "cab", cont(ADULTO, ("Lote", 10)), N0, "↓"),
+        ("   Animais em tratamento (lote 10)", "cab", cont(LAC, ("Lote", 10)), N0, "↓"),
         ("Vacas secas (adultas fora da lactação)", "cab", cont(ADULTO, ("Lactação", 0)), N0, ""),
         ("Vacas paridas há até 21 dias (DEL ≤ 21)", "cab", cont(LAC, ("DEL", "<=21")), N0, ""),
         ("Vacas que começaram a lactação (partos)", "cab", partos, N0, ""),
@@ -657,8 +659,9 @@ notas = [
     ("Adultos / jovens", "Adultas: LACT > 0. Jovens: LACT = 0."),
     ("Lotes 20 e 30", "Desde 19/10/2026, o lote 20 é contado como lote 2 e o lote 30 como lote 3 (troca feita na "
                       "carga dos dados; a aba Dados já mostra 2 e 3)."),
-    ("Vacas em lactação", "Adultas (LACT > 0) nos lotes 1, 2, 3, 4, 5, 6 e 10. O lote 10 são vacas "
-                          "em tratamento com leite descartado."),
+    ("Vacas em lactação", "Adultas (LACT > 0) nos lotes 1 a 7 e 10 (o 7 desde 03/11/2026), sem as vacas já secas "
+                          "(StatRepro Dry, Dry Bred ou Dry DNB) que ainda não mudaram de lote (desde 11/12/2026). "
+                          "O lote 10 são vacas em tratamento com leite descartado."),
     ("DEL médio", "Média de DEL das vacas em lactação."),
     ("Produção 24 h", "Média da coluna Leite das vacas em lactação com Leite > 0 (lotes 1 a 7 e 10; o 7 só a partir de 03/11/2026). "
                       "Por lote: adultas do lote com Leite > 0."),

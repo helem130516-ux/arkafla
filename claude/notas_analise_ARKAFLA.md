@@ -1356,3 +1356,4 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - BEZERRAS DESMAMA, 10:49: silagem de milho 1.077 kg e descarga de 3.800 kg.
   - Na releitura, 0 cargas abertas. A sobra do lote 6 entrou mais tarde (300 kg, 2,9%).
 - Relatório refeito: lote 5 com 30,0 kg de MS (antes 20,9); média dos lotes 1–7 com 27,6 kg. Passou a ficar em vermelho o lote 3: 27,3 kg (−4,7 vs média de 7 dias), com 17% de sobra.
+- 11/12: a planilha "Produção por lote" do BoviSync mostrava 1.608 vacas em lactação e o relatório 1.624. Diferença: 18 vacas já secas (StatRepro Dry) ainda nos lotes 6 (15), 10 (2) e 3 (1), e 2 partos de 11/12 já na planilha (4236, 6269). Com o ok da usuária, as vacas secas saíram da lactação, do lote 10 e das médias por lote (monitor_diario.py, coluna Lactação e Lote10), da somatotropina, da tabela de produção e das quartas e quintas. O dia 10/12 ficou com 1.606 em lactação, 44 no lote 10, produção de 44,5 kg e lote 6 com 22,2 kg.

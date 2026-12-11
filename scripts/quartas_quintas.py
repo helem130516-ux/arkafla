@@ -32,7 +32,7 @@ def dia(arquivo):
     t = t[t.StatRepro != "Male"]
     lote = t.Lote.replace({20: 2, 30: 3})
     lotes = list(range(1, 7)) + ([7] if d >= LOTE7_DESDE else [])
-    tq = t[(t.LACT > 0) & lote.isin(lotes)]
+    tq = t[(t.LACT > 0) & lote.isin(lotes) & ~t.StatRepro.astype(str).str.startswith("Dry")]
     leite = tq.Leite[tq.Leite > 0]
     return {"Data": d, "Dia da semana": DIAS[d.weekday()], "Vacas no tanque": len(tq),
             "Vacas com pesagem": len(leite), "Produção média (kg/vaca)": leite.mean(),

@@ -46,7 +46,7 @@ for a in arqs:
     t = t[t.StatRepro != "Male"]
     lote = t.Lote.replace({20: 2, 30: 3})
     lot_tq = list(range(1, 7)) + ([7] if d >= LOTE7_DESDE else [])
-    lac = t[(t.LACT > 0) & (lote.isin(lot_tq) | (lote == 10))]
+    lac = t[(t.LACT > 0) & (lote.isin(lot_tq) | (lote == 10)) & ~t.StatRepro.astype(str).str.startswith("Dry")]
     tq = lac[lote[lac.index] != 10]
     com = lac[lac.Leite > 0]
     v = vendido.get(d.strftime("%Y-%m-%d"))

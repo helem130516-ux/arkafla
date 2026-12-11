@@ -1348,3 +1348,11 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - SenseHub: o grupo 7 falhou 3 vezes, então o lote 7 ficou sem ruminação e ofegação em 10/12. O grupo 10 voltou (09/12: 548 min; 10/12: 530 min). Ofegação alta no lote 4 (121 min, +71) e no lote 5 (81 min); ruminação do lote 4 em 481 min (−44).
 - Somatotropina: D0 do ciclo de 10/12, o primeiro comparado com a média do período. Boostin −1,3 kg (média −0,1) e Lactotropin −0,6 kg (média 0,0). 817 Lactotropin, 457 Boostin, 49 fora por prenhez.
 - Quinta-feira (10/12): produção −0,5 kg/vaca vs quarta.
+- 11/12, correções no OneFeed de 10/12 feitas com o ok da usuária:
+  - Lote 5, 15:00: descarga de 6.270 kg.
+  - PREMIX ALTA: 15:47 encerrada com 9.082 kg e 16:39 com 9.042 kg.
+  - BOIS, 17:29: descarga de 2.775 kg.
+  - NOVILHAS JOVEM, 05:49: silagem de aveia 3.479 kg e descarga de 4.979 kg.
+  - BEZERRAS DESMAMA, 10:49: silagem de milho 1.077 kg e descarga de 3.800 kg.
+  - Na releitura, 0 cargas abertas. A sobra do lote 6 entrou mais tarde (300 kg, 2,9%).
+- Relatório refeito: lote 5 com 30,0 kg de MS (antes 20,9); média dos lotes 1–7 com 27,6 kg. Passou a ficar em vermelho o lote 3: 27,3 kg (−4,7 vs média de 7 dias), com 17% de sobra.

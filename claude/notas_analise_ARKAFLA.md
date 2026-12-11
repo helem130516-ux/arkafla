@@ -1337,3 +1337,14 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - SenseHub: ruminação 546 min, ofegação 37 min, saúde 96%. O grupo 10 falhou duas vezes e ficou sem ruminação em 09/12. Ele não entra no gráfico.
 - Somatotropina, D9 do ciclo de 30/11 (fim do ciclo, PDF enviado): Boostin −1,3 kg (média do período −1,0) e Lactotropin +1,5 kg (média −0,7). Aplicação hoje, 10/12: 815 Lactotropin e 465 Boostin. É o primeiro ciclo comparado com a média do período.
 - Quarta-feira: produção −0,2 kg/vaca vs terça. A média das quartas é −0,99.
+
+## 10/12/2026 (rotina de 11/12)
+- Pesagens normais (Leite ÷ Leite7 entre 0,92 e 1,06).
+- Lactação 1.624 (+3). Produção 24 h 44,4 kg (−0,5) e ECM 45,8 kg. Partos: 2 de 09/12 lançados depois do relatório, 1 de 10/12 e 1 com data de 11/12. 3 animais novos, nenhuma saída.
+- Lote 10: 46 (−15). Saíram 21 (19 para o lote 6, 1 para o 1 e 1 para o 7) e entraram 6 (4 do lote 5). Descarte 920 kg.
+- Vacas < 20 kg: 82 (−6).
+- 79 vacas foram de Vazia para Bred (inseminações). Por isso as vazias com IA > 35 d caíram de 59 para 40. Gestantes 987 (−4, partos).
+- OneFeed 10/12: a carga das 15:00 do lote 5 (MÉDIA PRODUÇÃO, 6.270 kg) ficou sem descarga (NOT_STARTED), o que explica a MS de 20,9 kg no lote 5 (−9,0 vs a média de 7 dias). Também ficaram abertas 2 PREMIX ALTA (15:47 com 9.082 kg e 16:39 com 9.042 kg), BOIS 17:29 (2.775 kg), NOVILHAS JOVEM 05:49 (sem silagem, sem descarga) e BEZERRAS DESMAMA 10:49. Nada corrigido: aguarda o ok da usuária.
+- SenseHub: o grupo 7 falhou 3 vezes, então o lote 7 ficou sem ruminação e ofegação em 10/12. O grupo 10 voltou (09/12: 548 min; 10/12: 530 min). Ofegação alta no lote 4 (121 min, +71) e no lote 5 (81 min); ruminação do lote 4 em 481 min (−44).
+- Somatotropina: D0 do ciclo de 10/12, o primeiro comparado com a média do período. Boostin −1,3 kg (média −0,1) e Lactotropin −0,6 kg (média 0,0). 817 Lactotropin, 457 Boostin, 49 fora por prenhez.
+- Quinta-feira (10/12): produção −0,5 kg/vaca vs quarta.

@@ -1370,3 +1370,11 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - Nada corrigido: aguarda o ok da usuária.
 - SenseHub: os 10 grupos vieram (o grupo 7 de 10/12 também). Ruminação 547 min, ofegação 83 min, saúde 96%. Ofegação alta: lotes 4 e 5 com 120 min, lote 7 com 84, lote 2 com 74 (calor).
 - Somatotropina, D1 do ciclo de 10/12: Boostin +0,9 kg (média +2,0) e Lactotropin −0,8 kg (média +0,2).
+- 12/12, correções no OneFeed de 11/12 com o ok da usuária ("corrigir cargas"):
+  - PRÉ PARTO 09:48: descarga de 4.340 kg.
+  - NOVILHAS JOVEM 05:47: silagem de aveia 3.468 kg e descarga de 4.963 kg.
+  - PREMIX RECRIA 10:14: encerrada com 5.675 kg.
+  - PREMIX PRÉ PARTO 10:30: 5 ingredientes pelo previsto (356, 128, 285, 144 e 86 kg) e descarga de 5.000 kg.
+  - PX BEZERRAS DESMAMA 11:08: encerrada com 5.530 kg.
+  - BOIS 17:23: premix recria 235 kg e descarga de 2.655 kg.
+  - Na releitura, 0 cargas abertas. O lote 14 passou de 0 para 18,8 kg de MS. Os lotes 4 e 5 seguem com sobra 0.

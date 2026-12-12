@@ -1357,3 +1357,16 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - Na releitura, 0 cargas abertas. A sobra do lote 6 entrou mais tarde (300 kg, 2,9%).
 - Relatório refeito: lote 5 com 30,0 kg de MS (antes 20,9); média dos lotes 1–7 com 27,6 kg. Passou a ficar em vermelho o lote 3: 27,3 kg (−4,7 vs média de 7 dias), com 17% de sobra.
 - 11/12: a planilha "Produção por lote" do BoviSync mostrava 1.608 vacas em lactação e o relatório 1.624. Diferença: 18 vacas já secas (StatRepro Dry) ainda nos lotes 6 (15), 10 (2) e 3 (1), e 2 partos de 11/12 já na planilha (4236, 6269). Com o ok da usuária, as vacas secas saíram da lactação, do lote 10 e das médias por lote (monitor_diario.py, coluna Lactação e Lote10), da somatotropina, da tabela de produção e das quartas e quintas. O dia 10/12 ficou com 1.606 em lactação, 44 no lote 10, produção de 44,5 kg e lote 6 com 22,2 kg.
+
+## 11/12/2026 (rotina de 12/12)
+- Pesagens normais (Leite ÷ Leite7 entre 1,00 e 1,04). Primeiro dia rodado pela rotina com as secas fora da lactação.
+- Lactação 1.608 (+2). Produção 24 h 45,3 kg (+0,8) e ECM 46,7 kg. 4 partos em 11/12 (4236, 4298, 4683 e 6269), 5 animais novos (bezerros) e 2 saídas (4947, lote 10; 5651, lote 4, vazia).
+- As 18 vacas secas continuam nos lotes 3 (1), 6 (15) e 10 (2) no BoviSync; a usuária vai mudar de lote.
+- Lote 10: 52 (+8; entraram 12 e saíram 3). Descarte 1.355 kg. Vacas < 20 kg: 64 (−18).
+- Vazias com IA > 35 d: 40 → 78. Não é piora: são 39 vacas inseminadas em 05/11 que completaram 36 dias sem diagnóstico (já estavam vazias em 10/12).
+- OneFeed 11/12, lotes 1–7: MS 28,2 kg e sobra 6%. Lotes 4 e 5 com sobra 0 (provavelmente ainda não lançada).
+  - Lote 14 com MS 0: a carga do PRÉ PARTO das 09:48 (4.340 kg) ficou sem descarga.
+  - Também ficaram abertas: NOVILHAS JOVEM 05:47 (sem silagem de aveia), PREMIX RECRIA 10:14 (5.675 kg), PREMIX PRÉ PARTO 10:30 (5 ingredientes zerados, 3.945 kg), PX BEZERRAS DESMAMA 11:08 (5.530 kg) e BOIS 17:23 (um ingrediente zerado, 2.420 kg).
+  - Nada corrigido: aguarda o ok da usuária.
+- SenseHub: os 10 grupos vieram (o grupo 7 de 10/12 também). Ruminação 547 min, ofegação 83 min, saúde 96%. Ofegação alta: lotes 4 e 5 com 120 min, lote 7 com 84, lote 2 com 74 (calor).
+- Somatotropina, D1 do ciclo de 10/12: Boostin +0,9 kg (média +2,0) e Lactotropin −0,8 kg (média +0,2).

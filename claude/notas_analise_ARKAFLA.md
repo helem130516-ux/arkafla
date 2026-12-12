@@ -1378,3 +1378,4 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - PX BEZERRAS DESMAMA 11:08: encerrada com 5.530 kg.
   - BOIS 17:23: premix recria 235 kg e descarga de 2.655 kg.
   - Na releitura, 0 cargas abertas. O lote 14 passou de 0 para 18,8 kg de MS. Os lotes 4 e 5 seguem com sobra 0.
+- 12/12: sobras de 11/12 atualizadas pela usuária. Lote 4: 1.250 kg (6,5%), MS 26,9 kg. Lote 5: 1.250 kg (5,8%), MS 29,6 kg. Relatório refeito.

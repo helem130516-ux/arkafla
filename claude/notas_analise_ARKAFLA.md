@@ -1391,3 +1391,10 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - SenseHub: ruminação 557 min, ofegação 37 min (caiu de 83), saúde 96%.
 - Somatotropina, D2 do ciclo de 10/12: Boostin +0,8 kg (média +3,5) e Lactotropin −1,4 kg (média +0,1). Os dois estão abaixo da média do período.
 - Coletas do laticínio só até 10/12 (último PDF em 11/12).
+- 13/12, correções no OneFeed de 12/12 com o ok da usuária ("Sim corrigir"):
+  - SECAS 08:59: descarga de 5.915 kg.
+  - NOVILHAS JOVEM 06:07: silagem de aveia 3.284 kg e descarga de 4.700 kg.
+  - BEZERRAS DESMAMA 11:15: descarga de 3.800 kg.
+  - BOIS 15:56: descarga de 2.740 kg.
+  - NOVILHAS JOVEM 11:56 (vazia, duplicada) ficou sem baixa, pela regra.
+  - Lote 15 passou para 10,6 kg de MS. Lotes 1–7 sem mudança; as sobras de 12/12 seguem zeradas.

@@ -1379,3 +1379,15 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - BOIS 17:23: premix recria 235 kg e descarga de 2.655 kg.
   - Na releitura, 0 cargas abertas. O lote 14 passou de 0 para 18,8 kg de MS. Os lotes 4 e 5 seguem com sobra 0.
 - 12/12: sobras de 11/12 atualizadas pela usuária. Lote 4: 1.250 kg (6,5%), MS 26,9 kg. Lote 5: 1.250 kg (5,8%), MS 29,6 kg. Relatório refeito.
+
+## 12/12/2026 (rotina de 13/12)
+- Pesagens normais (Leite ÷ Leite7 entre 0,99 e 1,04).
+- Lactação 1.608 (=). Produção 24 h 44,9 kg (−0,4) e ECM 46,3 kg. Nenhum parto, animal novo ou saída em 12/12 (sábado; podem entrar atrasados).
+- As 18 secas foram para o lote 15 e já não sobra nenhuma seca em lote de lactação. 7 novilhas foram do lote 13 para o 11.
+- Lote 10: 52 (=), descarte de 1.464 kg. Vacas < 20 kg: 70 (+6). Vazias com IA > 35 d: 78 (=).
+- OneFeed 12/12: todas as sobras estão zeradas, ainda não lançadas, por isso a MS fica alta (30,4 kg). Lote 15 com MS 0: a carga das SECAS das 08:59 (5.915 kg) ficou sem descarga.
+  - Também abertas: NOVILHAS JOVEM 06:07 (sem silagem de aveia, 1.416 kg), BEZERRAS DESMAMA 11:15 (3.800 kg), NOVILHAS JOVEM 11:56 (vazia, 0 kg, programada 499 kg) e BOIS 15:56 (2.740 kg).
+  - Nada corrigido: aguarda o ok da usuária.
+- SenseHub: ruminação 557 min, ofegação 37 min (caiu de 83), saúde 96%.
+- Somatotropina, D2 do ciclo de 10/12: Boostin +0,8 kg (média +3,5) e Lactotropin −1,4 kg (média +0,1). Os dois estão abaixo da média do período.
+- Coletas do laticínio só até 10/12 (último PDF em 11/12).

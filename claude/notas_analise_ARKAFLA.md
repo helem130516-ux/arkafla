@@ -1398,3 +1398,14 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - BOIS 15:56: descarga de 2.740 kg.
   - NOVILHAS JOVEM 11:56 (vazia, duplicada) ficou sem baixa, pela regra.
   - Lote 15 passou para 10,6 kg de MS. Lotes 1–7 sem mudança; as sobras de 12/12 seguem zeradas.
+
+## 13/12/2026 (rotina de 14/12)
+- Pesagens normais (mediana Leite ÷ Leite7: 1,00 a 1,07 nos lotes 1–7).
+- Lactação 1.622 (+14): 8 partos em 13/12 (6189, 6212, 6267, 3784, 4477, 4665, 4703, 5418), 3 partos tardios de 12/12 (3223, 5176, 5347) e 2 de 14/12 já no arquivo (6235, 6307).
+- Produção 45,4 kg (+0,6), ECM 46,9; comercializado 72.201 kg (inclui leite da tarde de 12/12, coletado em 13/12); DairyPlan × comercializado −2,1% no dia, +1,5% na média de 10 dias.
+- Lote 10: 49 (8 entradas, 11 saídas: 10 voltaram ao lote 6 e 1 ao lote 7). DNB 59 (+6). Vazias IA > 35 d 81 (+3). Gestantes 56,5% (+22 vacas).
+- Sobras de 12/12 foram lançadas e atualizadas (lote 1 1.200, lote 2 500, lote 3 300, lote 4 750, lote 5 750, lote 6 1.600, lote 7 1.300).
+- OneFeed 13/12: MS lotes 2 e 3 em 11,8 e 11,9 kg porque as cargas da manhã (ALTA 07:34, 7.115 kg; MÉDIA ALTA 08:00, 6.895 kg) estão sem descarga. Também sem baixa: NOVILHAS PRENHAS 07:22, PRÉ PARTO 09:18, SECAS 09:43, BOIS 16:37; NOVILHAS JOVEM 05:56 e BEZERRAS DESMAMA 06:35 sem ingrediente; NOVILHAS JOVEM 12:54 (211 de 700 kg). Sobras dos lotes 4, 5 e 6 ainda zeradas. Correção aguardando ok da usuária.
+- Ofegação alta no lote 4 (206 min, +125 vs média 7 dias) e lotes 2/3 (160/146).
+- Somatotropina ciclo de 10/12, D3: Boostin +1,2 kg (média do período +3,5); Lactotropin −0,4 kg (média −0,6).
+- Análise do tanque ainda de 07/12.

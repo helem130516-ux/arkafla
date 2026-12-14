@@ -1409,5 +1409,3 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Ofegação alta no lote 4 (206 min, +125 vs média 7 dias) e lotes 2/3 (160/146).
 - Somatotropina ciclo de 10/12, D3: Boostin +1,2 kg (média do período +3,5); Lactotropin −0,4 kg (média −0,6).
 - Análise do tanque ainda de 07/12.
-- Correções no OneFeed de 13/12 com ok da usuária ("descarregar"): ALTA 07:34 → 7.115; MÉDIA ALTA 08:00 → 6.895; NOVILHAS PRENHAS 07:22 → 8.830; PRÉ PARTO 09:18 → 3.869; SECAS 09:43 → 7.040; BOIS 16:37 → 2.765; NOVILHAS JOVEM 05:56 aveia 3.249, descarga 4.650; BEZERRAS DESMAMA 06:35 silagem de milho 1.077, descarga 3.800. NOVILHAS JOVEM 12:54 (211 de 700 kg) ficou sem baixa.
-- Relatório refeito: MS lote 2 29,5, lote 3 29,4. Sobras lançadas depois: lotes 4 e 5 com 3.835 kg cada (20% e 17%; MS 23,3 e 28,1, valor igual nos dois, conferir); lote 6 ainda zero.

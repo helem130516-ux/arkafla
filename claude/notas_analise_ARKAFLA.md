@@ -1412,3 +1412,14 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Correções no OneFeed de 13/12 com ok da usuária ("descarregar"): ALTA 07:34 → 7.115; MÉDIA ALTA 08:00 → 6.895; NOVILHAS PRENHAS 07:22 → 8.830; PRÉ PARTO 09:18 → 3.869; SECAS 09:43 → 7.040; BOIS 16:37 → 2.765; NOVILHAS JOVEM 05:56 aveia 3.249, descarga 4.650; BEZERRAS DESMAMA 06:35 silagem de milho 1.077, descarga 3.800. NOVILHAS JOVEM 12:54 (211 de 700 kg) ficou sem baixa.
 - Um pedido de "desfazer" apareceu na conversa sem ter sido escrito pela usuária (bug); a reversão foi descartada e o relatório refeito.
 - Relatório refeito: MS lote 2 29,5, lote 3 29,4. Sobras lançadas depois: lotes 4 e 5 com 3.835 kg cada (20% e 17%, valor igual nos dois, conferir); lote 6 1.960 kg no OneFeed (a usuária informou 1.980), MS 18,2.
+
+## 14/12/2026 (rotina de 15/12)
+- Container novo: foi preciso instalar playwright e matplotlib (pip). Ferramentas do scratchpad (leitura/edição de cargas do OneFeed) se perderam; sense_grupo.py recriado.
+- Pesagens normais (mediana Leite ÷ Leite7 0,96 a 1,06).
+- Lactação 1.626 (+4). 10 partos em 14/12 (6235, 6241, 6294, 6305, 6307, 4305, 4314, 4590, 5383, 6067); nenhum parto tardio até 13/12; 2 partos já em 15/12 (6278, 4593). 7 saídas de adultas (2988, 3526, 4302, 4768, 5240, 5246, 6132).
+- Produção 43,7 kg (−1,7), ECM 45,1. Nas mesmas vacas, queda de 2,8 / 1,9 / 2,6 / 2,4 kg nos lotes 2, 3, 4, 5; lotes 1, 6 e 7 estáveis. Os lotes que caíram são os de ofegação alta desde 13/12 (lote 2 147, lote 3 151, lote 4 183, lote 5 149 min): queda por estresse térmico, não falha de pesagem.
+- DairyPlan 68.267 × comercializado 72.279 kg (−5,6%): a coleta da tarde foi às 19:34 (em 13/12 às 17:03), então o tanque de 14/12 tem cerca de 2,5 h a mais de ordenha.
+- Lote 10: 51 (10 entradas, 8 saídas, 3 delas saídas do rebanho). Vacas < 20 kg 66 (+4). DNB 57, vazias IA > 35 d 81, gestantes 56,1%.
+- MS média 26,5 kg, sobra 12%; lotes 4 e 7 com 16% de sobra. Nenhum lote com MS muito baixo; não foram listadas cargas.
+- SenseHub: grupo 10 falhou 2× (clique em "Consistência"); ruminação/ofegação do lote 10 em 14/12 ficou em branco. Saúde 96%.
+- Somatotropina ciclo de 10/12, D4: Boostin −0,6 kg (média +3,1); Lactotropin −2,6 kg (média −0,5), provavelmente pelo calor.

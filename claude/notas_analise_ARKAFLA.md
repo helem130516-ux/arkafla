@@ -1423,3 +1423,13 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - MS média 26,5 kg, sobra 12%; lotes 4 e 7 com 16% de sobra. Nenhum lote com MS muito baixo; não foram listadas cargas.
 - SenseHub: grupo 10 falhou 2× (clique em "Consistência"); ruminação/ofegação do lote 10 em 14/12 ficou em branco. Saúde 96%.
 - Somatotropina ciclo de 10/12, D4: Boostin −0,6 kg (média +3,1); Lactotropin −2,6 kg (média −0,5), provavelmente pelo calor.
+
+## 15/12/2026 (rotina de 16/12)
+- Pesagens normais (mediana Leite ÷ Leite7 1,01 a 1,07). SenseHub com os 10 grupos.
+- Lactação 1.606 (−20): 20 vacas foram secas e passaram para o lote 15 (19 do lote 6, 1 do lote 2); grande reorganização de lotes (147 vacas em lactação trocaram de lote em 15/12). Secas 233 (+20).
+- 2 partos em 15/12 (6278, 4593); 1 já em 16/12 (4941); nenhum tardio. Lote 10: 54 (3 entradas, 3784, 4298 e 5383, do lote 7; nenhuma saída).
+- Produção 44,9 kg (+1,2), ECM 48,3: o ECM agora usa as análises do tanque de 11/12 (gordura 3,79%, ST 12,85%), a partir de 11/12.
+- Comercializado de 15/12 pendente (dados/leite_vendido_pendente.json): a coleta da manhã não aconteceu porque o caminhão tombou; aguardando o volume que a indústria vai considerar.
+- OneFeed 15/12: MS lote 2 18,6 e lote 4 17,4 por cargas sem baixa: ALTA PRODUÇÃO 07:42 (6.460 kg, sem descarga), PRIMIPARAS 08:23 lote 4 (descarga 60 de 8.090). Também sem baixa: NOVILHAS JOVEM 06:30 (4.598) e BOIS 16:51 (3.820). Sobras de 15/12 todas zeradas. Correção aguardando ok da usuária.
+- Ferramentas do OneFeed recriadas no scratchpad (leitura de cargas pelo filtro "Ontem"/"Últimos 7 dias" do Histórico de Alimentação).
+- Somatotropina ciclo de 10/12, D5: Boostin +0,3 kg (média +1,9); Lactotropin −1,2 kg (média −0,9).

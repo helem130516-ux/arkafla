@@ -1433,3 +1433,8 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - OneFeed 15/12: MS lote 2 18,6 e lote 4 17,4 por cargas sem baixa: ALTA PRODUÇÃO 07:42 (6.460 kg, sem descarga), PRIMIPARAS 08:23 lote 4 (descarga 60 de 8.090). Também sem baixa: NOVILHAS JOVEM 06:30 (4.598) e BOIS 16:51 (3.820). Sobras de 15/12 todas zeradas. Correção aguardando ok da usuária.
 - Ferramentas do OneFeed recriadas no scratchpad (leitura de cargas pelo filtro "Ontem"/"Últimos 7 dias" do Histórico de Alimentação).
 - Somatotropina ciclo de 10/12, D5: Boostin +0,3 kg (média +1,9); Lactotropin −1,2 kg (média −0,9).
+
+## Perfil de ácidos graxos – aviso de mudança (pedido da usuária em 16/12/2026)
+- Regra: "sempre que tiver mudança no perfil de ácidos graxos, avisar". Toda vez que chegar PDF de análise do tanque (salvar em dados/analise_tanque/), rodar /usr/bin/python3 scripts/acidos_graxos.py e avisar a usuária das datas novas marcadas como MUDANÇA.
+- O script junta de novo, misto, pré-formado, saturados, insaturados, mono/poli, esteárico, oleico e palmítico de todos os PDFs em dados/acidos_graxos.json e compara cada data nova (média dos tanques) com os 30 dias anteriores: avisa variação ≥ 15% em de novo, misto, pré-formado, saturados ou insaturados, ou ≥ 3 p.p. na participação de de novo/misto/pré-formado. (Com 10% e 2 p.p. todas as datas davam aviso, só ruído entre tanques.)
+- Histórico (out a 10/12): começo de novembro com queda de de novo (0,77 → 0,62–0,66) e alta de misto/pré-formado; em dezembro o pré-formado caiu (≈1,55 → 1,25–1,44) e o de novo voltou a subir (0,70–0,76 em 09–10/12), com mais participação de de novo + misto.

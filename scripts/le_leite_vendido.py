@@ -86,6 +86,13 @@ coletas = {b: c for b, c in coletas.items() if c["data"] < corte}
 vendido = {}
 for c in coletas.values():
     vendido[c["data"]] = vendido.get(c["data"], 0) + c["volume"]
+# Dias pendentes (pedido da usuária em 16/12/2026: em 15/12 o caminhão da coleta da manhã tombou e a fazenda espera o
+# volume que a indústria vai considerar): ficam fora do leite vendido até a usuária informar o volume.
+PEND = "dados/leite_vendido_pendente.json"
+pendentes = json.load(open(PEND)) if os.path.exists(PEND) else {}
+for d in pendentes:
+    vendido.pop(d, None)
 json.dump(dict(sorted(vendido.items())), open(JSON, "w"), indent=1)
 json.dump(sorted(coletas.values(), key=lambda c: (c["data"], c["hora"])), open(COLETAS, "w"), indent=1)
-print(f"{JSON}: {len(vendido)} dias completos ({min(vendido)} a {max(vendido)}; corte do PDF mais recente: {corte})")
+print(f"{JSON}: {len(vendido)} dias completos ({min(vendido)} a {max(vendido)}; corte do PDF mais recente: {corte})"
+      + (f"; pendentes: {', '.join(sorted(pendentes))}" if pendentes else ""))

@@ -1440,3 +1440,13 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Histórico (out a 10/12): começo de novembro com queda de de novo (0,77 → 0,62–0,66) e alta de misto/pré-formado; em dezembro o pré-formado caiu (≈1,55 → 1,25–1,44) e o de novo voltou a subir (0,70–0,76 em 09–10/12), com mais participação de de novo + misto.
 - 15/12 – correções no OneFeed com ok da usuária ("sim corrigir"): ALTA PRODUÇÃO 07:42 → descarga 6.460; PRIMIPARAS 08:23 (lote 4) → 8.090; NOVILHAS JOVEM 06:30 → 4.598; BOIS 16:51 → 3.820. Sem cargas abertas depois.
 - Sobras lançadas pela usuária. Relatório refeito: MS lote 2 32,3, lote 4 27,3; média lotes 1–7 27,8 kg, sobra 7%. Sobra dos lotes 4 e 5 de novo igual (1.440 kg cada, como 3.835 em 13/12): pode ser pesada junto e dividida. Lote 6 com sobra zero.
+
+## 16/12/2026 (rotina de 17/12) – quarta-feira
+- Pesagens normais (0,98 a 1,06). Arquivo com 3.830 animais (−209): saíram 207 animais fora da lactação (192 machos, 13 estéreis, quase todos do lote 21) – provável venda; não afeta o relatório.
+- Lactação 1.612 (+6). 4 partos em 16/12; os 3 partos tardios de 15/12 (3513, 4008, 5397) entraram (partos de 15/12 agora 5).
+- Produção 44,3 kg (−0,6, quarta-feira), ECM 47,7. Comercializado 16/12: 65.476 L (67.571 kg); 15/12 segue pendente (caminhão tombou).
+- Lote 10: 59 (7 entradas: 1075, 1202, 3223, 3666, 3803, 5536, 5569; 2 saídas). Leite descartado 1.277 kg (+595).
+- Vazias IA > 35 d 83 → 67: 37 vacas vazias foram inseminadas (Vazia → Bred).
+- MS lote 6 11,2 kg: FINAL DE LACTAÇÃO 14:35 sem descarga (3.378 kg) e com 1 ingrediente zerado (previsto 473). Outras cargas abertas: PREMIX ALTA 10:42 (ingrediente 0/1.373, sem descarga), PREMIX RECRIA 15:26 (7.385, sem descarga), PX BEZERRAS DESMAMA 15:52 (ingrediente 20/499, sem descarga), BOIS 16:50 (3.710, sem descarga). Sobras dos lotes 4, 5 e 6 zeradas. Correção aguardando ok da usuária.
+- SenseHub: grupo 5 falhou 2×; ruminação/ofegação do lote 5 em branco. Saúde 96%.
+- Somatotropina ciclo de 10/12, D6: Boostin −1,4 kg (média +2,6); Lactotropin −1,8 kg (média 0).

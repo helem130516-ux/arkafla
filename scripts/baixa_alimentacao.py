@@ -180,9 +180,18 @@ async def sensehub(p):
             ok = False
             for _ in range(8):
                 try:
-                    await pg.get_by_text(g, exact=True).first.click(timeout=2500)
-                    ok = True
-                    break
+                    # só o número na 1ª coluna da tabela de grupos: o contador de alertas do topo ("5 ALERTS")
+                    # também tem o texto do número e era clicado no lugar do grupo (falhas dos grupos 5 e 10)
+                    els = pg.get_by_text(g, exact=True)
+                    for k in range(await els.count()):
+                        bb = await els.nth(k).bounding_box()
+                        if bb and bb["y"] > 280 and bb["x"] < 340:
+                            await els.nth(k).click(timeout=2500)
+                            ok = True
+                            break
+                    if ok:
+                        break
+                    raise RuntimeError("grupo fora da tela")
                 except Exception:
                     await pg.mouse.move(800, 600)
                     await pg.mouse.wheel(0, 500)

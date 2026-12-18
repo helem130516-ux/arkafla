@@ -1454,3 +1454,12 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - SenseHub corrigido em scripts/baixa_alimentacao.py: o clique no grupo pegava o contador de alertas do topo ("5 ALERTS") quando o número de alertas era igual ao número do grupo (falhas dos grupos 5 e 10). Agora só clica no número da 1ª coluna da tabela de grupos. Grupos 5 e 10 recuperados (inclusive o lote 10 de 14/12).
 - Sobras dos lotes 4, 5 e 6 de 16/12 ainda zeradas.
 - 16/12 – sobras lançadas depois (17/12 à tarde): lotes 4 e 5 com 1.736 kg cada (de novo o mesmo valor nos dois), MS 27,0 e 31,5; lote 6 continua com sobra zero. Média lotes 1–7 27,8 kg, sobra 7%. Relatório refeito.
+
+## 17/12/2026 (rotina de 18/12) – quinta-feira
+- Pesagens normais (0,99 a 1,05). SenseHub com os 10 grupos (depois da correção do clique). Saúde 95%.
+- Lactação 1.612 (=). Nenhum parto lançado em 17/12 nem 18/12 até agora (último DtÚltParto 16/12) – provável lançamento atrasado; conferir na rotina da tarde.
+- Produção 44,6 kg (+0,3, quinta-feira), ECM 48,1. Comercializado de 17/12 ainda sem PDF; 15/12 segue pendente.
+- Lote 10: 66 (+7: 2791, 3583, 3853, 4052, 4104, 4378, 5596; nenhuma saída). Vacas < 20 kg 72 (+8).
+- Vazias IA > 35 d 67 → 47: 29 vacas vazias inseminadas.
+- OneFeed 17/12: MS lote 5 42,3 kg porque MÉDIA PRODUÇÃO 14:51 tem descarga 12.905 para carga de 7.345 (digitação). Abertas: NOVILHAS JOVEM 06:11 (4.568), BEZERRAS DESMAMA 06:51 (ingrediente 0/1.134), NOVILHAS PRENHAS 09:32 (7.855), PREMIX ALTA 10:25 (ingrediente 0/3.433), NOVILHAS JOVEM 14:59 (206 de 685), BOIS 17:45 (ingrediente 0/351). Sobras dos lotes 4, 5 e 6 zeradas. Correção aguardando ok.
+- Somatotropina ciclo de 10/12, D7: Boostin −1,2 kg (média +1,4); Lactotropin −1,1 kg (média −0,1).

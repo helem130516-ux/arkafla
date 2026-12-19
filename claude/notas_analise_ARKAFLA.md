@@ -1469,3 +1469,10 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Análise do tanque de 17/12 (tanques 1, 3, 4; PDF emitido 18/12): gordura 4,11/3,61/4,14; proteína 3,29/3,38/3,51; CCS 268/237/319; CPP 11/22/14; ureia 14,5/15,4/15,5. Média: CCS 275 (+47), CPP 16 (+8), ureia 15,1 (+2,2), gordura 3,95. ECM 49,0.
 - Ácidos graxos 15–16/12: MUDANÇA em 16/12 (tanque 4): de novo 0,85 (+24% vs 0,69) e insaturados 1,37 (+19%). 15/12 sem mudança relevante na média (tanque 1 de novo 0,84, tanque 3 0,68). Misto alto (1,32–1,46).
 - 17/12 – correções no OneFeed com ok da usuária ("Corrigir as 6 cargas"): MÉDIA PRODUÇÃO 14:51 descarga 12.905 → 7.345; NOVILHAS JOVEM 06:11 → 4.568; BEZERRAS DESMAMA 06:51 silagem de milho 1.134, descarga 4.000; NOVILHAS PRENHAS 09:32 → 7.855; PREMIX ALTA 10:25 caroço de algodão 3.433, descarga 9.225; BOIS 17:45 premix 351, descarga 4.016. NOVILHAS JOVEM 14:59 (206 de 685) sem baixa. MS lote 5 38,0 → 29,7; média lotes 1–7 27,3 kg, sobra 9%. Relatório refeito.
+
+## 18/12/2026 (rotina de 19/12)
+- Lactação 1.615 (+3); produção 43,8 kg (−0,9), ECM 48,1; DairyPlan +0,4%. Pesagens normais (Leite/Leite7 0,95–1,05).
+- Sem partos de 18/12 no arquivo (conferir na checagem da tarde). Lote 10: 41 (−25; 13→6, 4→7, 4→1, 1→4, 3 saíram do arquivo). 64 novilhas 8→14 (pré-parto) e 9 do 8→15.
+- Sobras de 18/12 ainda zeradas no OneFeed → MS média 30,8 kg inflada (lote 2 34,9; lote 5 33,9). Cargas abertas (só leitura): NOVILHAS JOVEM 06:04 (falta silagem 3.174), BEZERRAS DESMAMA 06:48 (falta 1.134), PRÉ PARTO 07:42, NOVILHAS PRENHAS 09:55, PREMIX BAIXA 10:49 (falta 198), PREMIX ALTA 10:54 (falta núcleo 1.373), BOIS 17:35. Aguardando ok.
+- Ofegação alta nos lotes 4 (126 min) e 5 (111); < 20 kg 95 (+23); vazias IA > 35 d 59 (+12).
+- Somatotropina ciclo 10/12, D8: Boostin −0,3 vs média (+1,2 vs base), Lactotropin −1,4 (−0,5). PDF do ciclo enviado. Próxima aplicação 20/12.

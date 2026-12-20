@@ -1476,3 +1476,10 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Sobras de 18/12 ainda zeradas no OneFeed → MS média 30,8 kg inflada (lote 2 34,9; lote 5 33,9). Cargas abertas (só leitura): NOVILHAS JOVEM 06:04 (falta silagem 3.174), BEZERRAS DESMAMA 06:48 (falta 1.134), PRÉ PARTO 07:42, NOVILHAS PRENHAS 09:55, PREMIX BAIXA 10:49 (falta 198), PREMIX ALTA 10:54 (falta núcleo 1.373), BOIS 17:35. Aguardando ok.
 - Ofegação alta nos lotes 4 (126 min) e 5 (111); < 20 kg 95 (+23); vazias IA > 35 d 59 (+12).
 - Somatotropina ciclo 10/12, D8: Boostin −0,3 vs média (+1,2 vs base), Lactotropin −1,4 (−0,5). PDF do ciclo enviado. Próxima aplicação 20/12.
+
+## 19/12/2026 (rotina de 20/12)
+- Lactação 1.615 (=); produção 43,3 kg (−0,5), ECM 47,6; DairyPlan +0,7%. Pesagens normais (0,93–1,05).
+- Arquivo quase parado: nenhum parto de 18 e 19/12, nenhuma entrada/saída, só 3 mudanças (13→11); lote 10, vazias e gestantes iguais a 18/12. Provável falta de lançamentos no BoviSync (sexta/sábado).
+- MS lote 5 23,9 kg (−6,2 vs 7 d): carga MÉDIA PRODUÇÃO 14:59 (7.110) sem descarga (DROPPING). Outras abertas: NOVILHAS JOVEM 06:00 (falta silagem 3.174), NOVILHAS PRENHAS 06:51, SECAS 08:58, PRÉ PARTO 09:32. Sem correção (aguardando ok, junto com as 7 de 18/12).
+- Sobras de 18/12 já lançadas (lotes 4 e 5 de novo iguais, 3.325). Média MS lotes 1–7 27,8 kg, sobra 3%; ofegação baixa (33 min), saúde 95%.
+- Somatotropina ciclo 10/12, D9 (fim): Boostin −0,7 vs média do período, Lactotropin −1,5. Nova aplicação hoje, 20/12.

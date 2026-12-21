@@ -1486,3 +1486,11 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - 21/12 – correções no OneFeed com ok da usuária ("Corrigir as 12 cargas"; 11 salvas, conferidas sem carga aberta). 18/12: NOVILHAS JOVEM 06:04 silagem 3.174, desc. 4.542; BEZERRAS DESMAMA 06:48 1.134, desc. 4.000; PRÉ PARTO 07:42 → 4.240; NOVILHAS PRENHAS 09:55 → 7.755; PREMIX BAIXA 10:49 198, desc. 9.016; PREMIX ALTA 10:54 núcleo 1.373, desc. 8.980; BOIS 17:35 → 3.960. 19/12: NOVILHAS JOVEM 06:00 3.174, desc. 4.542; NOVILHAS PRENHAS 06:51 → 7.625; SECAS 08:58 → 6.750; PRÉ PARTO 09:32 → 5.465. MÉDIA PRODUÇÃO 14:59 já tinha sido descarregada (7.105) – sem mudança. Script de edição aceita FILTRO="Últimos 7 dias".
 - 19/12 refeito com sobras lançadas: lote 4 MS 24,4 (sobra 3.200), lote 5 29,6 (3.200 – de novo iguais), lote 6 23,1. PDF de 19/12 refeito saiu com 3 páginas (quadro Atenção hoje com 6 itens e 2 quebrando linha) → mantido o PDF anterior; os números corrigidos entram no relatório de 20/12.
 - Coletas emitidas 21/12 10:26: 18/12 63.010 L, 19/12 59.145 L (coleta das 16:18 só 24.854 L → DairyPlan +11,1%), 20/12 64.397 L. 15/12 continua pendente (manhã não aparece no PDF).
+
+## 20/12/2026 (rotina de 21/12)
+- Lactação 1.617 (+2); produção 43,8 kg (+0,5), ECM 48,2; DairyPlan +2,9%. Pesagens normais (0,97–1,05).
+- Ainda nenhum parto de 18, 19 ou 20/12 no BoviSync, mas 8 animais saíram do pré-parto (14) para lotes 1 e 7: novilhas 5963 e 6315 (LACT 0, DDP 272–273) no lote 1 e vacas 3923, 4481, 5407, 5445 ainda "Dry" com leite no lote 7 → partos não lançados.
+- Diagnósticos lançados: 28 Bred→Prenha, 45 Bred→Vazia → gestantes 56,9% (+1,4).
+- Lote 10: 51 (+10; entradas 5 do 5, 2 do 6, 4 do 7; saída 1 para o 4).
+- OneFeed 20/12 (domingo) com cargas divididas em duas partes: a 1ª (maior) sem descarga (NOT_STARTED) e a 2ª com os ingredientes restantes descarregada. MS do dia errada (lote 1 0, lote 4 3,9, lote 7 4,3, lotes 2/3/6 ~17). Sem cargas da manhã de lotes 3 e 5, pré-parto, secas e bois. Aguardando orientação/ok.
+- Somatotropina: aplicação de 20/12 (D0) – 446 Boostin, 810 Lactotropin.

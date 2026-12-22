@@ -1497,3 +1497,12 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - 21/12 – correções de 20/12 no OneFeed com ok da usuária ("Corrigir cargas de 20/12"), 15 cargas salvas e conferidas (nenhuma aberta). Causa: no domingo a ÁGUA entrou numa 2ª carga separada; a 1ª parte (todo o resto) ficou sem descarga. 1ª parte descarregada 100%: lote 1 06:13 5.160; lote 2 07:21 5.620; lote 4 07:57 6.200, 14:10 4.040, 14:53 4.420; lote 6 08:49 4.485; lote 3 14:03 4.880. Divididas (proporcional ao programado, total = carregado): 06:50 hospital 931 / pós-parto 4.699; 13:33 primíparas 2.799 / hospital 525 / pós-parto 2.406. Lote 5 15:11 sem 2ª parte: ÁGUA 1.761 e descarga 6.516. Novilhas: BEZERRAS 05:58 silagem 1.219, desc. 4.299; NOVILHAS JOVEM 06:43 2.795/4.001 e 07:13 2.571/3.680; NOVILHAS PRENHAS 10:14 7.795. PREMIX ALTA 15:23 núcleo 1.373 + caroço 3.433, desc. 9.473.
 - Depois: MS lotes 1–7 31,2 kg, sobra 9% (lote 1 25,4; 2 35,5; 3 33,5; 4 29,4; 5 33,3; 6 27,6; 7 33,2). Lotes 4 e 5 de novo com sobra igual (2.450). Ofegação lote 7 194 min e lote 1 99 min.
 - 21/12 tarde – "Levar os 7 partos": no Zootecnico_2026-12-20 oficial só DtÚltParto (texto) e LACT: 4481 → 2026-12-18 LACT 2; 3923 → 2026-12-19 LACT 4; 5407 e 5445 → 2026-12-19 LACT 2; 5963 → 2026-12-19 LACT 1; 6315 e 6328 → 2026-12-20 LACT 1. Lote não alterado (6328 segue no 8). Lactação 1.617 → 1.619 (5963 e 6315 no lote 1; as 4 vacas do lote 7 continuam "Dry" no StatRepro e fora da lactação). Gestantes 57,0%. Partos de 21/12 já lançados: 3394, 4186, 4432, 5419.
+
+## 21/12/2026 (rotina de 22/12)
+- Lactação 1.622 (+3); produção 45,2 kg (+1,4), ECM 49,7; DairyPlan +2,9%. Pesagens normais (1,02–1,07).
+- Partos no arquivo: 18/12 1, 19/12 4, 20/12 2, 21/12 5. 5 do pré-parto (14) para o 7. Vaca 4623 "Dry" com leite em lote de lactação.
+- Lote 10: 34 (−17): saíram 14→6, 2→1, 1→7 e 5 do arquivo; entraram 3 do 6, 1 do 3, 1 do 7.
+- Gestantes 56,4% (−0,6). Vacas < 20 kg 63 (−24).
+- Ofegação alta: lote 4 189, lote 5 165, lote 7 141 min; rum. 511 min; saúde 95%.
+- OneFeed 21/12 com sobras ainda não lançadas e cargas abertas (de novo água em carga separada): MÉDIA ALTA 08:19 (sem água 1.969, sem 2ª parte), PRIMIPARAS 08:32 (2ª parte 08:43), FINAL 09:07 (2ª parte 09:18), ALTA 13:18 (sem ingrediente 1.854, sem 2ª parte), NOVILHAS JOVEM 06:05 e 06:40 (sem silagem), BEZERRAS 07:30 (sem 1.219), PRÉ PARTO 10:02, NOVILHAS PRENHAS 10:23. Aguardando ok.
+- Somatotropina ciclo 20/12, D1: Boostin +2,4, Lactotropin +1,1 vs base.

@@ -1510,3 +1510,11 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - 22/12 – "corrigir cargas" (21/12), 9 cargas salvas e conferidas (nenhuma aberta): MÉDIA ALTA 08:19 ÁGUA 1.969, desc. 7.574; ALTA 13:18 ÁGUA 1.854, desc. 7.254; PRIMIPARAS 08:32 → 6.175; FINAL 09:07 → 4.635; NOVILHAS JOVEM 06:05 silagem 2.786, desc. 3.988 e 06:40 3.004/4.300; BEZERRAS 07:30 1.219/4.299; PRÉ PARTO 10:02 → 5.730; NOVILHAS PRENHAS 10:23 → 7.520. Sobras de 21/12 ainda não lançadas (MS lotes 1–7 31,5 kg com sobra 0).
 - Coletas emitidas 22/12 16:32: 21/12 só 1 coleta (15:52, 32.106 L, 7,9 °C); 22/12 07:58 36.660 L. 21/12 marcado como pendente em leite_vendido_pendente.json até confirmação.
 - 23/12 – Coletas emitidas 23/12 10:20: apareceu a coleta da manhã de 21/12 (07:00, 30.963 L, recebida em 22/12). Usuária pediu "Usar 32.106 L em 21/12" (antes de ver o novo PDF); com a coleta da manhã, 21/12 = 63.069 L (30.963 + 32.106). 21/12 saiu da lista de pendentes. 22/12 = 69.670 L (36.660 + 33.010). 15/12 segue pendente.
+
+## 22/12/2026 (rotina de 23/12)
+- Lactação 1.585 (−37): 15 primíparas do lote 1 saíram do arquivo (provável venda), 25 secagens 6→15 (+2 do 4, 1 do 10) e reagrupamento grande dos lotes 2–7 (3→2 18, 7→3 18, 5→6 15, 4→6 11, 5→3 9...). 28 do 15→14 (pré-parto).
+- Produção 45,0 kg (−0,2), ECM 49,4; DairyPlan +1,8% (comercializado 21/12 63.069 L com as 2 coletas, 22/12 69.670 L). Pesagens normais (0,98–1,08).
+- Partos: 19/12 4, 20/12 2, 21/12 7, 22/12 3. Lote 10: 37 (+3). Gestantes 56,5%. < 20 kg 63.
+- Ofegação alta: lote 4 176, lote 5 148, lote 6 92 min; saúde 95%.
+- Sobras de 22/12 ainda zeradas no OneFeed (as de 21/12 entraram: lote 1 2.327, 2 1.345, 3 1.920, 4 e 5 2.300 iguais de novo, 6 1.195, 7 1.070) → MS de 22/12 média 30,0 kg sem sobra. Cargas abertas 22/12 (só leitura): PRÉ PARTO 09:36, NOVILHAS PRENHAS 09:57, PREMIX RECRIA 11:04 (falta 1.167), BOIS 17:09. Aguardando ok.
+- Somatotropina ciclo 20/12, D2: Boostin +2,4, Lactotropin 0 vs base.

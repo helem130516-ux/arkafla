@@ -1518,3 +1518,4 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Ofegação alta: lote 4 176, lote 5 148, lote 6 92 min; saúde 95%.
 - Sobras de 22/12 ainda zeradas no OneFeed (as de 21/12 entraram: lote 1 2.327, 2 1.345, 3 1.920, 4 e 5 2.300 iguais de novo, 6 1.195, 7 1.070) → MS de 22/12 média 30,0 kg sem sobra. Cargas abertas 22/12 (só leitura): PRÉ PARTO 09:36, NOVILHAS PRENHAS 09:57, PREMIX RECRIA 11:04 (falta 1.167), BOIS 17:09. Aguardando ok.
 - Somatotropina ciclo 20/12, D2: Boostin +2,4, Lactotropin 0 vs base.
+- 23/12 – "Corrigir cargas de 22/12": 4 cargas salvas e conferidas (nenhuma aberta): PREMIX RECRIA 11:04 mineral 1.167, desc. 6.907; PRÉ PARTO 09:36 → 5.230; NOVILHAS PRENHAS 09:57 → 7.440; BOIS 17:09 → 2.985. Não mexem no consumo dos lotes 1–7; sobras de 22/12 ainda zeradas.

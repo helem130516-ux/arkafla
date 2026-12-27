@@ -1541,3 +1541,11 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Trato de 25/12 todo de madrugada/manhã (03:21–10:38). MS baixa lotes 4 18,3, 5 20,1, 6 13,2 por cargas sem descarga: MÉDIA PRODUÇÃO 08:31 (3.990, sem ÁGUA 970), PRIMIPARAS 09:04 (3.745, sem ÁGUA? 959), FINAL 06:54 (4.565; água na 2ª parte 07:08). Outras abertas: NOVILHAS JOVEM 03:21 (3.924) e 04:32 (1.001, pequena – sem baixa pela regra), BEZERRAS 03:54 (3.700), SECAS 09:42 (6.840). Sobras 24 e 25/12 não lançadas.
 - Pendentes de ok: cargas de 23/12 (9), 24/12 (9) e 25/12.
 - Somatotropina ciclo 20/12, D5: Boostin −0,9, Lactotropin −3,7 vs base.
+
+## 26/12/2026 (rotina de 27/12)
+- Lactação 1.602 (+5; partos atrasados de 24–25/12 entraram sozinhos); produção 42,1 kg (+0,3), ECM 46,2; DairyPlan +4,0% (comercializado até 22/12). Pesagens normais (0,94–1,03).
+- Lote 10: 42 (−5): 7 entradas (lotes 4,5,6,7), 12 altas para o lote 6. Descarte 239 kg. < 20 kg 108 (+14). Vazias IA > 35 d 54 (=). Gestantes 55,6%.
+- SenseHub: rum. 507 (lote 3 499), ofegação menor (média 119; lote 4 167, 5 137, 2 118); saúde 95%.
+- MS lote 6 17,9: FINAL DE LACTAÇÃO 14:20 carregou 5.700 e só 3.270 descarregados (programa 3.255). Cargas abertas (só leitura): PREMIX ALTA 10:49 (7.692, parece duplicata da 10:52), PREMIX ALTA 10:52 e PREMIX BAIXA 11:30 descarregadas mas sem o ingrediente de 1.373/1.286, BOIS 17:11 (3.095, ingrediente 1 −50/295). Sobras 24–26/12 não lançadas.
+- Pendentes de ok: cargas de 23, 24, 25 e 26/12.
+- Somatotropina ciclo 20/12, D6: Boostin −1,6, Lactotropin −2,9 vs base.

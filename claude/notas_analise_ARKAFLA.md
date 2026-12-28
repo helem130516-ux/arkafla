@@ -1569,4 +1569,4 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - Sem baixa de propósito: PREMIX ALTA 26/12 10:49 (duplicata), NJ 25/12 04:32 (pequena), MÉDIA PROD 23/12 14:48 (já descarregada).
 - MS depois: 23/12 lote 2 14,5→32,0; 24/12 lote 5 19,0→27,4; 25/12 lote 4 18,3→26,3, lote 5 20,1→28,5, lote 6 13,2→24,1; 26/12 lote 6 17,9→23,0.
 - Sobras baixadas de novo: 22, 24, 25 e 26/12 seguem zeradas no OneFeed; 23 e 27/12 sem mudança.
-- Usuária (28/12): sobras de 22, 24, 25 e 26/12 ficam zeradas.
+- Usuária (28/12): vai lançar as sobras de 22, 24, 25 e 26/12 no OneFeed; depois baixar de novo e refazer o relatório.

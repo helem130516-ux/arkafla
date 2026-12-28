@@ -1570,3 +1570,4 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - MS depois: 23/12 lote 2 14,5→32,0; 24/12 lote 5 19,0→27,4; 25/12 lote 4 18,3→26,3, lote 5 20,1→28,5, lote 6 13,2→24,1; 26/12 lote 6 17,9→23,0.
 - Sobras baixadas de novo: 22, 24, 25 e 26/12 seguem zeradas no OneFeed; 23 e 27/12 sem mudança.
 - Usuária (28/12): vai lançar as sobras de 22, 24, 25 e 26/12 no OneFeed; depois baixar de novo e refazer o relatório.
+- 28/12 (depois de conferir as datas): sobras de 21 a 27/12 todas lançadas. Valores novos em 21/12 (L1 1.300, L3 800, L4/L5 1.500, L6 300, L7 1.000) e 23/12 (L4 2.300, L5 2.500); 22/12 e 26/12 entraram; 24 e 25/12 mantidos. Relatório de 27/12 refeito (MS média 7 d ficou menor com as sobras).

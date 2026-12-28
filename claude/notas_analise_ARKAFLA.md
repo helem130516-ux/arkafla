@@ -1557,3 +1557,15 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Cargas abertas 27/12 (fora da lactação): BEZERRAS DESMAMA 07:20 (2.651, falta 1.049), SECAS 09:32 (1.370 carregado, falta 5.362; desc 1.670), PX BEZERRAS 15:24 (5.030), BOIS 15:56 (3.285).
 - Pendentes de ok: cargas de 23 a 27/12.
 - Somatotropina ciclo 20/12, D7: Boostin −1,3, Lactotropin −3,1 vs base. D9 = 29/12 → enviar PDF na rotina de 30/12.
+
+### Correções de 28/12 (pedido da usuária: "corrigir todas as cargas" + "atualizar as sobras")
+- Coletas_2026-12-28_1103: comercializado 23/12 60.164, 24/12 63.321, 25/12 61.755, 26/12 57.961, 27/12 63.807 L (todas com 2 coletas). DairyPlan × comercializado 10 dias: +1,5%.
+- OneFeed, 31 cargas salvas e conferidas:
+  - 23/12: NJ 05:54 silagem 2.771/desc 3.967; NJ 06:38 3.800; BEZ 07:09 1.219/4.299; NP 08:57 7.485; PRÉ 09:34 5.940; ALTA 13:12 7.375; PX BEZ 16:15 491+921/6.022; PREMIX PRÉ 16:29 3.994+1.398/6.947.
+  - 24/12: NJ 06:05 2.759/3.949; NJ 06:49 2.638/3.776; PRÉ 07:23 5.610; NP 09:09 7.690; SECAS 09:51 6.605; PREMIX BAIXA 10:50 198/9.326; MÉDIA PROD 14:42 ÁGUA 1.299/5.319; PREMIX ALTA 16:19 9.132; BOIS 16:57 3.335.
+  - 25/12: NJ 03:21 3.924; BEZ 03:54 3.700; FINAL 06:54 4.565 (água na 2ª parte 07:08); MÉDIA PROD 08:31 970/4.960; PRIM 09:04 959/4.704; SECAS 09:42 6.840.
+  - 26/12: PREMIX ALTA 10:52 1.373/9.000; PREMIX BAIXA 11:30 1.286/9.079; FINAL 14:20 5.700; BOIS 17:11 3.095.
+  - 27/12: BEZ 07:20 1.049/3.700; SECAS 09:32 silagem 5.362/6.732; PX BEZ 15:24 486/5.516; BOIS 15:56 3.285.
+  - Sem baixa de propósito: PREMIX ALTA 26/12 10:49 (duplicata), NJ 25/12 04:32 (pequena), MÉDIA PROD 23/12 14:48 (já descarregada).
+- MS depois: 23/12 lote 2 14,5→32,0; 24/12 lote 5 19,0→27,4; 25/12 lote 4 18,3→26,3, lote 5 20,1→28,5, lote 6 13,2→24,1; 26/12 lote 6 17,9→23,0.
+- Sobras baixadas de novo: 22, 24, 25 e 26/12 seguem zeradas no OneFeed; 23 e 27/12 sem mudança.

@@ -1586,3 +1586,4 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - Índice de eficiência = ECM ÷ MS (lotes 1–7, com sobras) em % da média; média 29/11–28/12: 1,74 kg ECM/kg MS; custo alimentar 0,96 por kg de leite (custo do cadastro OneFeed). 02/12 fora (consumo suspeito). Pior dia 20/12 (89; MS 31,2 após correções), melhores 01/12 (112), 13/12 (111).
   - Correlações (p < 0,05): leite total × vacas em lactação r 0,53; PREMIX-BAIXA 0,50 e silagem nova 0,56 com leite total (provável efeito de tendência – produção caiu no fim de dez.). MS/vaca sem relação com produção no período.
   - Variação: silagem de milho, fubá, premix-alta e premix alta estáveis (CV 5–6 %); farelo de soja, caroço, DDGS, canola, núcleos variam pelos dias de batida dos premixes.
+- 29/12: índice de eficiência fica só como análise separada (não entra no relatório diário), a pedido da usuária.

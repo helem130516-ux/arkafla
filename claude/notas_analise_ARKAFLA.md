@@ -453,3 +453,11 @@
 - Painel: nova aba fixa 'Indicadores ordenha' (2ª aba) com as folhas Ind1–Ind6 embutidas (iframe srcdoc, escala à largura, botão Imprimir). scripts/patch_painel_ordenha.py; monta_painel.py agora gera as folhas antes de aplicar os patches.
 - Meta CCS do tanque passa a '< 200' (folha Ind1, quadro geral e aba do painel).
 - Folhas Ind1–Ind6 com letra maior para o quadro de indicadores da fazenda (textos 16px, títulos 20–24px, gráficos 15–17px); meses só com o nome (ano no título); CCS com 'O que é CCS?' sob o gráfico.
+
+## Controle 18/12/2026 (12º de 2026; recebido 29/12/2026)
+- R22_70105_291226 → dados/apcbrh/R22_2026-12-18.xlsx. 1.422 vacas; "média CCS tanque" APCBRH 259,9 (nov 345,5).
+- **Relatório sem a coluna LOTE** (ordenado por APELIDO): lote gravado como "0"; estimativa sem lote 10 = indisponível (painel mostra "–" e aviso); folhas por lote mostram aviso. Pedir lista de lotes de 18/12 ou reexportar.
+- ≥200: 23,6% (336; −10,3 p.p.); NI 7,2% (94; taxa 10,6%, 28 d); crônicas 16,3% (212); recuperadas 15,3% (199); cura no seco 72,7%; NI no seco 19,0%.
+- Saíram 264 vacas desde 20/11 (130 com DEL ≥ 250; 44,7% delas ≥200 em 20/11); entraram 119 (108 com DEL ≤ 35). Melhora também nas que ficaram: ≥200 de 31,8% → 23,6% (1.303 vacas).
+- Eficiência de secagem: parto agora vem do Relatório 2.2 quando a exportação não traz (706 vacas avaliadas; set 71, out 60). Novilhas paridas em nov 41% (n=41), dez 30% (n=10).
+- Mastite clínica: registro só até 30/11 (período 20/11–18/12 incompleto).

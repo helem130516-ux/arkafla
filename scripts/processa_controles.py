@@ -47,7 +47,7 @@ def le_relatorio(path):
     while ws.cell(r, 2).value not in (None, ""):
         g = lambda col: ws.cell(r, col).value
         rows.append(dict(
-            seq=int(g(1)), vaca=str(g(2)).strip(), lote=str(g(3)).strip(),
+            seq=int(g(1)), vaca=str(g(2)).strip(), lote=str(g(3)).strip() if g(3) not in (None, "") else "0",
             parto=dt(g(4)), del_=int(g(5) or 0), idade=g(6), prod=float(g(7) or 0),
             ccs=float(g(9)) if g(9) not in (None, "") else None,
             pct=g(11), ccs_tq=g(13)))
@@ -121,7 +121,8 @@ def resumo(ctrls, recs):
         out.append(dict(
             ci=c["ci"], data=c["data"].isoformat(), reb=c["reb"], n_rel=c["n"], n_lin=len(rs),
             ccs_tq_apcbrh=round(c["ccs_tq"], 1), ccs_tq_calc=round(w, 1),
-            ccs_tq_sem10=round(sum(x["prod"] * x["ccs"] for x in s10) / tp10, 1),
+            ccs_tq_sem10=round(sum(x["prod"] * x["ccs"] for x in s10) / tp10, 1) if any(x["lote"] != "0" for x in rs) else None,
+            sem_lote=all(x["lote"] == "0" for x in rs),
             media_arit_sem10=round(sum(x["ccs"] for x in s10) / len(s10), 1),
             media_geo_sem10=round(math.exp(sum(math.log(max(x["ccs"], 1)) for x in s10) / len(s10)), 1),
             n_lote10=sum(1 for x in rs if x["lote"] == DESVIO),

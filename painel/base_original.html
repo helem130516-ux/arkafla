@@ -240,7 +240,7 @@ function agg(ci){
   const c = ctrls[ci-1], prev = ctrls[ci-2];
   return { n, cnt, prod: sp/n, arit: x.reduce((s,r)=>s+r.ccs,0)/n,
     geo: Math.exp(x.reduce((s,r)=>s+Math.log(Math.max(r.ccs,1)),0)/n),
-    pond: spc/sp, semDesvio: ypc/yp, apcbrh: c.apcbrh,
+    pond: spc/sp, semDesvio: x.every(r=>r.lote===0) ? null : ypc/yp, semLote: x.every(r=>r.lote===0), apcbrh: c.apcbrh,
     aritS: y.reduce((s,r)=>s+r.ccs,0)/y.length, geoS: Math.exp(y.reduce((s,r)=>s+Math.log(Math.max(r.ccs,1)),0)/y.length), nS: y.length,
     ge200: x.filter(r=>r.ccs>=LIM).length/n, ge500: x.filter(r=>r.ccs>=500).length/n, ge1000: x.filter(r=>r.ccs>=1000).length/n,
     f: [x.filter(r=>r.ccs<200).length, x.filter(r=>r.ccs>=200&&r.ccs<500).length, x.filter(r=>r.ccs>=500&&r.ccs<1000).length, x.filter(r=>r.ccs>=1000).length],

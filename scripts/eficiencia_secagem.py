@@ -33,6 +33,11 @@ sec = json.load(open("dados/registro_fazenda.json"))["secagem"]
 vacas, excl = [], defaultdict(int)
 for s in sec:
     ds, dp = date.fromisoformat(s["data"]), date.fromisoformat(s["parto"]) if s["parto"] else None
+    if not dp or dp <= ds:  # sem parto na exportação: usa o parto informado nos controles APCBRH depois da secagem
+        pp = [r["parto"] for r in por_vaca.get(s["vaca"], []) if r["data"] > ds and r["parto"] and r["parto"] > ds]
+        if pp:
+            dp = min(pp)
+            s = dict(s, parto=dp.isoformat(), parto_fonte="APCBRH")
     if not dp or dp <= ds:
         excl["sem parto depois da secagem"] += 1; continue
     seco = (dp - ds).days

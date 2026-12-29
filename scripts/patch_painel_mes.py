@@ -113,7 +113,7 @@ function renderPainel(){
   const ser = f => A.map(x=>x?f(x):null);
   // ---- blocos principais com tendência
   const hero = [
-    ['CCS estimada do tanque sem lote 10', fmt(a.semDesvio), 'mil/mL', deltaChip(a.semDesvio,p&&p.semDesvio,false,0,false), '"Média CCS tanque" APCBRH (com lote 10): '+fmt(a.apcbrh), sparkM(ser(x=>x.semDesvio),cur,false)],
+    ['CCS estimada do tanque sem lote 10', fmt(a.semDesvio), 'mil/mL', deltaChip(a.semDesvio,p&&p.semDesvio,false,0,false), (a.semLote?'<b>Relatório APCBRH sem a coluna de lote: não dá para tirar o lote 10.</b> ':'')+'"Média CCS tanque" APCBRH (com lote 10): '+fmt(a.apcbrh), sparkM(ser(x=>x.semDesvio),cur,false)],
     ['Vacas com CCS ≥ 200', pct(a.ge200), '', deltaChip(a.ge200,p&&p.ge200,true,1,false), fmt(a.f[1]+a.f[2]+a.f[3])+' de '+fmt(a.n)+' vacas', sparkM(ser(x=>x.ge200),cur,true)],
     ['Novas infecções', a.first?'–':pct(a.cnt.N/a.n4), '', a.first?'':deltaChip(a.cnt.N/a.n4,p&&!p.first?p.cnt.N/p.n4:null,true,1,false), a.first?'sem controle anterior':a.cnt.N+' vacas · taxa '+pct(a.taxaNI), sparkM(ser(x=>x.first?null:x.cnt.N/x.n4),cur,true)],
     ['Crônicas', a.first?'–':pct(a.cnt.C/a.n4), '', a.first?'':deltaChip(a.cnt.C/a.n4,p&&!p.first?p.cnt.C/p.n4:null,true,1,false), a.first?'sem controle anterior':a.cnt.C+' vacas · permanência '+pct(a.perman), sparkM(ser(x=>x.first?null:x.cnt.C/x.n4),cur,true)],

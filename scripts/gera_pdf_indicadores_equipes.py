@@ -135,6 +135,9 @@ def barras(serie, meta, alerta, unid, top, w=640, h=315, rotulo=lambda s: s, est
 
 
 def lotes_svg(chave, meta, alerta, unid, top, w=640, h=200, estrito=False):
+    if set(LOT) == {"0"}:  # relatório APCBRH sem a coluna de lote
+        return ('<div style="border:2px dashed #b8c0bb;border-radius:8px;padding:14px 16px;font-size:16px;color:#3e4a43;margin-top:6px">'
+                f'O relatório APCBRH de {dl(c["data"])} veio <b>sem a coluna de lote</b>. O resultado por lote volta quando a lista de lotes for enviada.</div>')
     ks = [k for k in sorted(LOT, key=lambda s: int(s) if s.isdigit() else 999) if k != "10" and LOT[k][chave] is not None]
     return barras([(k, LOT[k][chave]) for k in ks], meta, alerta, unid, top, w=w, h=h, estrito=estrito,
                   rotulo=lambda k: f"Lote {k}")

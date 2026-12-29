@@ -1579,3 +1579,4 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - MS lotes 1–7 29,8 (sobras de 28/12 ainda não lançadas); lote 10 43,1 (conta junto com o lote 7). Ofegação baixa (média 47), rum. 543, saúde 96%.
 - Cargas abertas 28/12 (só leitura, fora da lactação): NP 07:13 7.760, SECAS 09:11 6.910, PRÉ 09:33 4.795, BEZ 11:45 2.651 (falta 1.049), PREMIX ALTA 15:35 9.112 e 16:42 9.307, PREMIX BAIXA 16:09 8.953 (falta 198), BOIS 17:13 3.285.
 - Somatotropina ciclo 20/12, D8: Boostin −0,8, Lactotropin −2,4 vs base. D9 amanhã → enviar PDF na rotina de 30/12.
+- 29/12, com ok da usuária: 8 cargas de 28/12 corrigidas e conferidas (NP 07:13 7.760; SECAS 09:11 6.910; PRÉ 09:33 4.795; BEZ 11:45 1.049/3.700; PREMIX ALTA 15:35 9.112 e 16:42 9.307; PREMIX BAIXA 16:09 198/9.151; BOIS 17:13 3.285). Nenhuma carga aberta em 28/12.

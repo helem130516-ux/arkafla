@@ -1,0 +1,2242 @@
+{
+ "2026-11-29": {
+  "AGUA": {
+   "kg": 23815.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8270.0,
+   "custo": 6268.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7270.0,
+   "custo": 13886.0
+  },
+  "FUBÁ": {
+   "kg": 15445.0,
+   "custo": 19924.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 185.0,
+   "custo": 30.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1073.0,
+   "custo": 2418.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1500.0,
+   "custo": 4711.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 650.0,
+   "custo": 2322.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6365.0,
+   "custo": 19992.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2385.0,
+   "custo": 5759.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1331.0,
+   "custo": 2271.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 17664.0,
+   "custo": 2473.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 38202.0,
+   "custo": 8387.0
+  },
+  "silagem nova": {
+   "kg": 1305.0,
+   "custo": 41.0
+  }
+ },
+ "2026-11-30": {
+  "AGUA": {
+   "kg": 21155.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 7155.0,
+   "custo": 5423.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 165.0,
+   "custo": 577.0
+  },
+  "Canola": {
+   "kg": 1825.0,
+   "custo": 2792.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 3465.0,
+   "custo": 5509.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 110.0,
+   "custo": 266.0
+  },
+  "DDGS": {
+   "kg": 2040.0,
+   "custo": 3733.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 12275.0,
+   "custo": 23445.0
+  },
+  "FUBÁ": {
+   "kg": 14200.0,
+   "custo": 18318.0
+  },
+  "MINERAL RECRIA NUTRIVITAL": {
+   "kg": 525.0,
+   "custo": 2084.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 1385.0,
+   "custo": 13254.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 285.0,
+   "custo": 46.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 903.0,
+   "custo": 2035.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1400.0,
+   "custo": 4397.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 765.0,
+   "custo": 2733.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6305.0,
+   "custo": 19804.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2010.0,
+   "custo": 4854.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 17462.0,
+   "custo": 2445.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 34602.0,
+   "custo": 7597.0
+  },
+  "silagem nova": {
+   "kg": 1265.0,
+   "custo": 40.0
+  },
+  "SMARTAMINE": {
+   "kg": 27.0,
+   "custo": 2252.0
+  }
+ },
+ "2026-12-01": {
+  "AGUA": {
+   "kg": 22623.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 7355.0,
+   "custo": 5574.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 6890.0,
+   "custo": 13160.0
+  },
+  "FUBÁ": {
+   "kg": 14700.0,
+   "custo": 18963.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 370.0,
+   "custo": 59.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1073.0,
+   "custo": 2418.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1525.0,
+   "custo": 4790.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 740.0,
+   "custo": 2643.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6075.0,
+   "custo": 19081.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2110.0,
+   "custo": 5095.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 17217.0,
+   "custo": 2410.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 35672.0,
+   "custo": 7832.0
+  },
+  "silagem nova": {
+   "kg": 1435.0,
+   "custo": 45.0
+  }
+ },
+ "2026-12-02": {
+  "AGUA": {
+   "kg": 18015.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 6160.0,
+   "custo": 4669.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 1315.0,
+   "custo": 4601.0
+  },
+  "Canola": {
+   "kg": 3610.0,
+   "custo": 5523.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 11845.0,
+   "custo": 18834.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 418.0,
+   "custo": 1010.0
+  },
+  "DDG impasa": {
+   "kg": 2430.0,
+   "custo": 3523.0
+  },
+  "DDGS": {
+   "kg": 4135.0,
+   "custo": 7567.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 5915.0,
+   "custo": 11298.0
+  },
+  "FUBÁ": {
+   "kg": 13385.0,
+   "custo": 17267.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 1510.0,
+   "custo": 14451.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 295.0,
+   "custo": 47.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 840.0,
+   "custo": 1893.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1515.0,
+   "custo": 4759.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 880.0,
+   "custo": 3144.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 4735.0,
+   "custo": 14872.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 1580.0,
+   "custo": 3815.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 13755.0,
+   "custo": 1926.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 30995.0,
+   "custo": 6805.0
+  },
+  "silagem nova": {
+   "kg": 1290.0,
+   "custo": 41.0
+  },
+  "SMARTAMINE": {
+   "kg": 55.0,
+   "custo": 4505.0
+  }
+ },
+ "2026-12-03": {
+  "AGUA": {
+   "kg": 20082.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 7280.0,
+   "custo": 5517.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 6600.0,
+   "custo": 12606.0
+  },
+  "FUBÁ": {
+   "kg": 14504.0,
+   "custo": 18710.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 280.0,
+   "custo": 45.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 947.0,
+   "custo": 2134.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1530.0,
+   "custo": 4806.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 865.0,
+   "custo": 3090.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6070.0,
+   "custo": 19065.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2080.0,
+   "custo": 5023.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 18940.0,
+   "custo": 2652.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 35274.0,
+   "custo": 7744.0
+  },
+  "silagem nova": {
+   "kg": 1340.0,
+   "custo": 42.0
+  }
+ },
+ "2026-12-04": {
+  "AGUA": {
+   "kg": 28025.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8670.0,
+   "custo": 6571.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 528.0,
+   "custo": 1847.0
+  },
+  "Canola": {
+   "kg": 3955.0,
+   "custo": 6051.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 11955.0,
+   "custo": 19008.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 418.0,
+   "custo": 1010.0
+  },
+  "DDG impasa": {
+   "kg": 2395.0,
+   "custo": 3473.0
+  },
+  "DDGS": {
+   "kg": 4205.0,
+   "custo": 7695.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7437.0,
+   "custo": 14205.0
+  },
+  "FUBÁ": {
+   "kg": 15257.0,
+   "custo": 19682.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 2900.0,
+   "custo": 27753.0
+  },
+  "Nucleo de baixa nutrivital": {
+   "kg": 1207.0,
+   "custo": 8692.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 240.0,
+   "custo": 38.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 888.0,
+   "custo": 2001.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1550.0,
+   "custo": 4868.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 775.0,
+   "custo": 2768.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 5690.0,
+   "custo": 17872.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2941.0,
+   "custo": 7102.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1331.0,
+   "custo": 2271.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 18453.0,
+   "custo": 2583.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 38410.0,
+   "custo": 8433.0
+  },
+  "silagem nova": {
+   "kg": 1405.0,
+   "custo": 44.0
+  },
+  "SMARTAMINE": {
+   "kg": 55.0,
+   "custo": 4505.0
+  }
+ },
+ "2026-12-05": {
+  "Agroceres Alta": {
+   "kg": 159.0,
+   "custo": 6.0
+  },
+  "AGUA": {
+   "kg": 22145.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 7965.0,
+   "custo": 6037.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 330.0,
+   "custo": 1154.0
+  },
+  "BOVIGOLD PRÉ PARTO": {
+   "kg": 393.0,
+   "custo": 6092.0
+  },
+  "CALCARIO CALCITICO": {
+   "kg": 315.0,
+   "custo": 236.0
+  },
+  "Canola": {
+   "kg": 3470.0,
+   "custo": 5309.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 7985.0,
+   "custo": 12696.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 220.0,
+   "custo": 532.0
+  },
+  "COLINA VETAGRO": {
+   "kg": 94.0,
+   "custo": 4138.0
+  },
+  "DDG impasa": {
+   "kg": 850.0,
+   "custo": 1233.0
+  },
+  "DDGS": {
+   "kg": 5235.0,
+   "custo": 9580.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 14338.0,
+   "custo": 27386.0
+  },
+  "FUBÁ": {
+   "kg": 15505.0,
+   "custo": 20001.0
+  },
+  "MINERAL RECRIA NUTRIVITAL": {
+   "kg": 1255.0,
+   "custo": 4982.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 2905.0,
+   "custo": 27801.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 1065.0,
+   "custo": 170.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1088.0,
+   "custo": 2452.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1540.0,
+   "custo": 4837.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 1285.0,
+   "custo": 4590.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6060.0,
+   "custo": 19034.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2170.0,
+   "custo": 5240.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1331.0,
+   "custo": 2271.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 19194.0,
+   "custo": 2687.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 37367.0,
+   "custo": 8204.0
+  },
+  "silagem nova": {
+   "kg": 1390.0,
+   "custo": 44.0
+  },
+  "SMARTAMINE": {
+   "kg": 55.0,
+   "custo": 4505.0
+  },
+  "SULFATO DE MAGNESIO": {
+   "kg": 142.0,
+   "custo": 1173.0
+  }
+ },
+ "2026-12-06": {
+  "AGUA": {
+   "kg": 23424.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8510.0,
+   "custo": 6450.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7235.0,
+   "custo": 13819.0
+  },
+  "FUBÁ": {
+   "kg": 15670.0,
+   "custo": 20214.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 220.0,
+   "custo": 35.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1508.0,
+   "custo": 3398.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1565.0,
+   "custo": 4916.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 770.0,
+   "custo": 2751.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6545.0,
+   "custo": 20557.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2290.0,
+   "custo": 5530.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1331.0,
+   "custo": 2271.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 19565.0,
+   "custo": 2739.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 41359.0,
+   "custo": 9080.0
+  },
+  "silagem nova": {
+   "kg": 1275.0,
+   "custo": 40.0
+  }
+ },
+ "2026-12-07": {
+  "AGUA": {
+   "kg": 25531.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 7955.0,
+   "custo": 6029.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7285.0,
+   "custo": 13914.0
+  },
+  "FUBÁ": {
+   "kg": 14893.0,
+   "custo": 19212.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 305.0,
+   "custo": 49.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 841.0,
+   "custo": 1895.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1605.0,
+   "custo": 5041.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 760.0,
+   "custo": 2715.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6675.0,
+   "custo": 20966.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2415.0,
+   "custo": 5832.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 15540.0,
+   "custo": 2176.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 38246.0,
+   "custo": 8397.0
+  },
+  "silagem nova": {
+   "kg": 1295.0,
+   "custo": 41.0
+  }
+ },
+ "2026-12-08": {
+  "AGUA": {
+   "kg": 24240.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8708.0,
+   "custo": 6600.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 725.0,
+   "custo": 1153.0
+  },
+  "DDG impasa": {
+   "kg": 710.0,
+   "custo": 1030.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 12420.0,
+   "custo": 23722.0
+  },
+  "FUBÁ": {
+   "kg": 16280.0,
+   "custo": 21001.0
+  },
+  "MINERAL RECRIA NUTRIVITAL": {
+   "kg": 930.0,
+   "custo": 3692.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 720.0,
+   "custo": 115.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1118.0,
+   "custo": 2519.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1595.0,
+   "custo": 5010.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 685.0,
+   "custo": 2447.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6675.0,
+   "custo": 20966.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2095.0,
+   "custo": 5059.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1392.0,
+   "custo": 2375.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 20441.0,
+   "custo": 2862.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 40796.0,
+   "custo": 8957.0
+  },
+  "silagem nova": {
+   "kg": 1310.0,
+   "custo": 41.0
+  }
+ },
+ "2026-12-09": {
+  "AGUA": {
+   "kg": 24315.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8808.0,
+   "custo": 6676.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 4940.0,
+   "custo": 7855.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 198.0,
+   "custo": 479.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7580.0,
+   "custo": 14478.0
+  },
+  "FUBÁ": {
+   "kg": 15089.0,
+   "custo": 19465.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1212.0,
+   "custo": 2731.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1685.0,
+   "custo": 5292.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6525.0,
+   "custo": 20495.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2210.0,
+   "custo": 5337.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1392.0,
+   "custo": 2375.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 17113.0,
+   "custo": 2396.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 39366.0,
+   "custo": 8643.0
+  },
+  "silagem nova": {
+   "kg": 1320.0,
+   "custo": 42.0
+  }
+ },
+ "2026-12-10": {
+  "AGUA": {
+   "kg": 24295.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8583.0,
+   "custo": 6505.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 330.0,
+   "custo": 1154.0
+  },
+  "Canola": {
+   "kg": 3660.0,
+   "custo": 5600.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 6905.0,
+   "custo": 10979.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 220.0,
+   "custo": 532.0
+  },
+  "DDGS": {
+   "kg": 4150.0,
+   "custo": 7595.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7415.0,
+   "custo": 14163.0
+  },
+  "FUBÁ": {
+   "kg": 15028.0,
+   "custo": 19386.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 2805.0,
+   "custo": 26844.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 260.0,
+   "custo": 42.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1092.0,
+   "custo": 2461.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1710.0,
+   "custo": 5371.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 845.0,
+   "custo": 3019.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6490.0,
+   "custo": 20385.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2300.0,
+   "custo": 5554.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1392.0,
+   "custo": 2375.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 20452.0,
+   "custo": 2863.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 41147.0,
+   "custo": 9034.0
+  },
+  "silagem nova": {
+   "kg": 1285.0,
+   "custo": 40.0
+  },
+  "SMARTAMINE": {
+   "kg": 55.0,
+   "custo": 4505.0
+  }
+ },
+ "2026-12-11": {
+  "Agroceres Alta": {
+   "kg": 144.0,
+   "custo": 5.0
+  },
+  "AGUA": {
+   "kg": 24245.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8140.0,
+   "custo": 6169.0
+  },
+  "BOVIGOLD PRÉ PARTO": {
+   "kg": 356.0,
+   "custo": 5518.0
+  },
+  "CALCARIO CALCITICO": {
+   "kg": 285.0,
+   "custo": 214.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 865.0,
+   "custo": 1375.0
+  },
+  "COLINA VETAGRO": {
+   "kg": 86.0,
+   "custo": 3786.0
+  },
+  "DDG impasa": {
+   "kg": 910.0,
+   "custo": 1320.0
+  },
+  "DDGS": {
+   "kg": 940.0,
+   "custo": 1720.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 16920.0,
+   "custo": 32317.0
+  },
+  "FUBÁ": {
+   "kg": 16207.0,
+   "custo": 20907.0
+  },
+  "MINERAL RECRIA NUTRIVITAL": {
+   "kg": 1140.0,
+   "custo": 4526.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 765.0,
+   "custo": 122.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1146.0,
+   "custo": 2582.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1710.0,
+   "custo": 5371.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 790.0,
+   "custo": 2822.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6380.0,
+   "custo": 20039.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2350.0,
+   "custo": 5675.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 19668.0,
+   "custo": 2754.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 39632.0,
+   "custo": 8701.0
+  },
+  "silagem nova": {
+   "kg": 1365.0,
+   "custo": 43.0
+  },
+  "SULFATO DE MAGNESIO": {
+   "kg": 128.0,
+   "custo": 1057.0
+  }
+ },
+ "2026-12-12": {
+  "AGUA": {
+   "kg": 24235.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8813.0,
+   "custo": 6679.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7355.0,
+   "custo": 14048.0
+  },
+  "FUBÁ": {
+   "kg": 14831.0,
+   "custo": 19132.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 305.0,
+   "custo": 49.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1104.0,
+   "custo": 2488.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1690.0,
+   "custo": 5308.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 750.0,
+   "custo": 2679.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6335.0,
+   "custo": 19898.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2345.0,
+   "custo": 5663.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1392.0,
+   "custo": 2375.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 20602.0,
+   "custo": 2884.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 40538.0,
+   "custo": 8900.0
+  },
+  "silagem nova": {
+   "kg": 1330.0,
+   "custo": 42.0
+  }
+ },
+ "2026-12-13": {
+  "AGUA": {
+   "kg": 24455.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8748.0,
+   "custo": 6630.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7390.0,
+   "custo": 14115.0
+  },
+  "FUBÁ": {
+   "kg": 14986.0,
+   "custo": 19332.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 252.0,
+   "custo": 40.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1296.0,
+   "custo": 2920.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1685.0,
+   "custo": 5292.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 676.0,
+   "custo": 2415.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6335.0,
+   "custo": 19898.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2430.0,
+   "custo": 5868.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1392.0,
+   "custo": 2375.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 20942.0,
+   "custo": 2932.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 40923.0,
+   "custo": 8984.0
+  },
+  "silagem nova": {
+   "kg": 1375.0,
+   "custo": 43.0
+  }
+ },
+ "2026-12-14": {
+  "AGUA": {
+   "kg": 24260.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8165.0,
+   "custo": 6188.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7400.0,
+   "custo": 14134.0
+  },
+  "FUBÁ": {
+   "kg": 15293.0,
+   "custo": 19728.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 215.0,
+   "custo": 34.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1171.0,
+   "custo": 2639.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1655.0,
+   "custo": 5198.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 650.0,
+   "custo": 2322.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6370.0,
+   "custo": 20008.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2305.0,
+   "custo": 5566.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 15060.0,
+   "custo": 2108.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 39161.0,
+   "custo": 8598.0
+  },
+  "silagem nova": {
+   "kg": 1185.0,
+   "custo": 37.0
+  }
+ },
+ "2026-12-15": {
+  "AGUA": {
+   "kg": 23995.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8470.0,
+   "custo": 6419.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7420.0,
+   "custo": 14172.0
+  },
+  "FUBÁ": {
+   "kg": 15170.0,
+   "custo": 19569.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 210.0,
+   "custo": 34.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1198.0,
+   "custo": 2699.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1605.0,
+   "custo": 5041.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 645.0,
+   "custo": 2304.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6315.0,
+   "custo": 19835.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2330.0,
+   "custo": 5626.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 18502.0,
+   "custo": 2590.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 39163.0,
+   "custo": 8598.0
+  },
+  "silagem nova": {
+   "kg": 1195.0,
+   "custo": 38.0
+  }
+ },
+ "2026-12-16": {
+  "Agroceres Alta": {
+   "kg": 144.0,
+   "custo": 5.0
+  },
+  "AGUA": {
+   "kg": 24028.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8100.0,
+   "custo": 6139.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 330.0,
+   "custo": 1154.0
+  },
+  "BOVIGOLD PRÉ PARTO": {
+   "kg": 356.0,
+   "custo": 5526.0
+  },
+  "CALCARIO CALCITICO": {
+   "kg": 285.0,
+   "custo": 214.0
+  },
+  "Canola": {
+   "kg": 3660.0,
+   "custo": 5600.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 7625.0,
+   "custo": 12124.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 220.0,
+   "custo": 532.0
+  },
+  "COLINA VETAGRO": {
+   "kg": 86.0,
+   "custo": 3766.0
+  },
+  "DDG impasa": {
+   "kg": 765.0,
+   "custo": 1109.0
+  },
+  "DDGS": {
+   "kg": 5020.0,
+   "custo": 9187.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 18305.0,
+   "custo": 34963.0
+  },
+  "FUBÁ": {
+   "kg": 15905.0,
+   "custo": 20517.0
+  },
+  "MINERAL RECRIA NUTRIVITAL": {
+   "kg": 1734.0,
+   "custo": 6884.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 2883.0,
+   "custo": 27590.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 855.0,
+   "custo": 137.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 940.0,
+   "custo": 2118.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1560.0,
+   "custo": 4900.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 585.0,
+   "custo": 2090.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6455.0,
+   "custo": 20275.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2415.0,
+   "custo": 5832.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 15483.0,
+   "custo": 2168.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 38095.0,
+   "custo": 8364.0
+  },
+  "silagem nova": {
+   "kg": 1165.0,
+   "custo": 37.0
+  },
+  "SMARTAMINE": {
+   "kg": 55.0,
+   "custo": 4505.0
+  },
+  "SULFATO DE MAGNESIO": {
+   "kg": 128.0,
+   "custo": 1060.0
+  }
+ },
+ "2026-12-17": {
+  "AGUA": {
+   "kg": 24000.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8750.0,
+   "custo": 6632.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 165.0,
+   "custo": 577.0
+  },
+  "Canola": {
+   "kg": 1915.0,
+   "custo": 2930.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 3433.0,
+   "custo": 5458.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 110.0,
+   "custo": 266.0
+  },
+  "DDGS": {
+   "kg": 2155.0,
+   "custo": 3944.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7625.0,
+   "custo": 14564.0
+  },
+  "FUBÁ": {
+   "kg": 14895.0,
+   "custo": 19215.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 1420.0,
+   "custo": 13589.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 245.0,
+   "custo": 39.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1311.0,
+   "custo": 2954.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1580.0,
+   "custo": 4963.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 760.0,
+   "custo": 2715.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6395.0,
+   "custo": 20086.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2300.0,
+   "custo": 5554.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1465.0,
+   "custo": 2500.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 18657.0,
+   "custo": 2612.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 41022.0,
+   "custo": 9006.0
+  },
+  "silagem nova": {
+   "kg": 1200.0,
+   "custo": 38.0
+  },
+  "SMARTAMINE": {
+   "kg": 27.0,
+   "custo": 2252.0
+  }
+ },
+ "2026-12-18": {
+  "AGUA": {
+   "kg": 24630.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8835.0,
+   "custo": 6696.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 363.0,
+   "custo": 1270.0
+  },
+  "Canola": {
+   "kg": 1805.0,
+   "custo": 2762.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 8440.0,
+   "custo": 13420.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 308.0,
+   "custo": 745.0
+  },
+  "DDG impasa": {
+   "kg": 2370.0,
+   "custo": 3436.0
+  },
+  "DDGS": {
+   "kg": 2060.0,
+   "custo": 3770.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7610.0,
+   "custo": 14535.0
+  },
+  "FUBÁ": {
+   "kg": 15531.0,
+   "custo": 20035.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 1373.0,
+   "custo": 13140.0
+  },
+  "Nucleo de baixa nutrivital": {
+   "kg": 1250.0,
+   "custo": 9000.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 280.0,
+   "custo": 45.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1214.0,
+   "custo": 2736.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1605.0,
+   "custo": 5041.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 745.0,
+   "custo": 2661.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6545.0,
+   "custo": 20557.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2395.0,
+   "custo": 5783.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1465.0,
+   "custo": 2500.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 19205.0,
+   "custo": 2689.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 42147.0,
+   "custo": 9253.0
+  },
+  "silagem nova": {
+   "kg": 1180.0,
+   "custo": 37.0
+  },
+  "SMARTAMINE": {
+   "kg": 27.0,
+   "custo": 2252.0
+  }
+ },
+ "2026-12-19": {
+  "AGUA": {
+   "kg": 24905.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8365.0,
+   "custo": 6340.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7450.0,
+   "custo": 14230.0
+  },
+  "FUBÁ": {
+   "kg": 14481.0,
+   "custo": 18680.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 315.0,
+   "custo": 50.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 789.0,
+   "custo": 1778.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1625.0,
+   "custo": 5104.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 965.0,
+   "custo": 3447.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6575.0,
+   "custo": 20652.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2525.0,
+   "custo": 6097.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 19099.0,
+   "custo": 2674.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 39538.0,
+   "custo": 8680.0
+  },
+  "silagem nova": {
+   "kg": 1270.0,
+   "custo": 40.0
+  }
+ },
+ "2026-12-20": {
+  "AGUA": {
+   "kg": 23531.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 9142.0,
+   "custo": 6929.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 165.0,
+   "custo": 577.0
+  },
+  "Canola": {
+   "kg": 2300.0,
+   "custo": 3519.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 3433.0,
+   "custo": 5458.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 110.0,
+   "custo": 266.0
+  },
+  "DDGS": {
+   "kg": 2065.0,
+   "custo": 3779.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7780.0,
+   "custo": 14860.0
+  },
+  "FUBÁ": {
+   "kg": 15006.0,
+   "custo": 19358.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 1373.0,
+   "custo": 13140.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 330.0,
+   "custo": 53.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1244.0,
+   "custo": 2803.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1685.0,
+   "custo": 5292.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 905.0,
+   "custo": 3233.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6680.0,
+   "custo": 20981.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2180.0,
+   "custo": 5264.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1575.0,
+   "custo": 2688.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 22289.0,
+   "custo": 3120.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 40654.0,
+   "custo": 8925.0
+  },
+  "silagem nova": {
+   "kg": 1180.0,
+   "custo": 37.0
+  },
+  "SMARTAMINE": {
+   "kg": 27.0,
+   "custo": 2252.0
+  }
+ },
+ "2026-12-21": {
+  "AGUA": {
+   "kg": 25208.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8927.0,
+   "custo": 6766.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7780.0,
+   "custo": 14860.0
+  },
+  "FUBÁ": {
+   "kg": 15853.0,
+   "custo": 20450.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 430.0,
+   "custo": 69.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1388.0,
+   "custo": 3128.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1700.0,
+   "custo": 5340.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 1000.0,
+   "custo": 3572.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6750.0,
+   "custo": 21201.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2425.0,
+   "custo": 5856.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1575.0,
+   "custo": 2688.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 23293.0,
+   "custo": 3261.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 44126.0,
+   "custo": 9688.0
+  },
+  "silagem nova": {
+   "kg": 1100.0,
+   "custo": 35.0
+  }
+ },
+ "2026-12-22": {
+  "AGUA": {
+   "kg": 24170.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8270.0,
+   "custo": 6268.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 330.0,
+   "custo": 1154.0
+  },
+  "Canola": {
+   "kg": 3670.0,
+   "custo": 5615.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 6580.0,
+   "custo": 10462.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 220.0,
+   "custo": 532.0
+  },
+  "DDGS": {
+   "kg": 4150.0,
+   "custo": 7595.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 13045.0,
+   "custo": 24916.0
+  },
+  "FUBÁ": {
+   "kg": 15145.0,
+   "custo": 19537.0
+  },
+  "MINERAL RECRIA NUTRIVITAL": {
+   "kg": 1167.0,
+   "custo": 4633.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 2730.0,
+   "custo": 26126.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 265.0,
+   "custo": 42.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 820.0,
+   "custo": 1848.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1680.0,
+   "custo": 5277.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 930.0,
+   "custo": 3322.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6565.0,
+   "custo": 20620.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2365.0,
+   "custo": 5711.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 16470.0,
+   "custo": 2306.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 38895.0,
+   "custo": 8539.0
+  },
+  "silagem nova": {
+   "kg": 1070.0,
+   "custo": 34.0
+  },
+  "SMARTAMINE": {
+   "kg": 55.0,
+   "custo": 4505.0
+  }
+ },
+ "2026-12-23": {
+  "AGUA": {
+   "kg": 23475.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8392.0,
+   "custo": 6360.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 921.0,
+   "custo": 1464.0
+  },
+  "DDG impasa": {
+   "kg": 835.0,
+   "custo": 1211.0
+  },
+  "DDGS": {
+   "kg": 1390.0,
+   "custo": 2544.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 13009.0,
+   "custo": 24847.0
+  },
+  "FUBÁ": {
+   "kg": 15266.0,
+   "custo": 19693.0
+  },
+  "MINERAL RECRIA NUTRIVITAL": {
+   "kg": 350.0,
+   "custo": 1389.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 1026.0,
+   "custo": 164.0
+  },
+  "PRÉ PARTOP AGROCERES": {
+   "kg": 1398.0,
+   "custo": 0.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1040.0,
+   "custo": 2343.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1705.0,
+   "custo": 5355.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 1050.0,
+   "custo": 1531.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6265.0,
+   "custo": 19678.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 1645.0,
+   "custo": 3972.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1575.0,
+   "custo": 2688.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 22584.0,
+   "custo": 3162.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 38399.0,
+   "custo": 8430.0
+  },
+  "silagem nova": {
+   "kg": 1240.0,
+   "custo": 39.0
+  }
+ },
+ "2026-12-24": {
+  "AGUA": {
+   "kg": 21134.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 6975.0,
+   "custo": 5286.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 363.0,
+   "custo": 1270.0
+  },
+  "Canola": {
+   "kg": 1880.0,
+   "custo": 2876.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 8310.0,
+   "custo": 13213.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 308.0,
+   "custo": 745.0
+  },
+  "DDG impasa": {
+   "kg": 2365.0,
+   "custo": 3429.0
+  },
+  "DDGS": {
+   "kg": 2140.0,
+   "custo": 3916.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 6625.0,
+   "custo": 12654.0
+  },
+  "FUBÁ": {
+   "kg": 13764.0,
+   "custo": 17756.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 1335.0,
+   "custo": 12776.0
+  },
+  "Nucleo de baixa nutrivital": {
+   "kg": 1730.0,
+   "custo": 12456.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 440.0,
+   "custo": 70.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 1441.0,
+   "custo": 3247.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1585.0,
+   "custo": 4978.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 980.0,
+   "custo": 1429.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 5605.0,
+   "custo": 17605.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 1965.0,
+   "custo": 4745.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 20582.0,
+   "custo": 2881.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 36933.0,
+   "custo": 8108.0
+  },
+  "silagem nova": {
+   "kg": 1165.0,
+   "custo": 37.0
+  },
+  "SMARTAMINE": {
+   "kg": 27.0,
+   "custo": 2252.0
+  }
+ },
+ "2026-12-25": {
+  "AGUA": {
+   "kg": 22019.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 7897.0,
+   "custo": 5985.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 6905.0,
+   "custo": 13189.0
+  },
+  "FUBÁ": {
+   "kg": 13400.0,
+   "custo": 17286.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 315.0,
+   "custo": 50.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 834.0,
+   "custo": 1879.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1680.0,
+   "custo": 5277.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 940.0,
+   "custo": 1371.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6160.0,
+   "custo": 19348.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2005.0,
+   "custo": 4842.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1355.0,
+   "custo": 2312.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 20249.0,
+   "custo": 2835.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 37315.0,
+   "custo": 8192.0
+  },
+  "silagem nova": {
+   "kg": 1165.0,
+   "custo": 37.0
+  }
+ },
+ "2026-12-26": {
+  "AGUA": {
+   "kg": 22595.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 7730.0,
+   "custo": 5859.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 535.0,
+   "custo": 1871.0
+  },
+  "Canola": {
+   "kg": 3720.0,
+   "custo": 5692.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 11820.0,
+   "custo": 18794.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 418.0,
+   "custo": 1010.0
+  },
+  "DDG impasa": {
+   "kg": 2390.0,
+   "custo": 3465.0
+  },
+  "DDGS": {
+   "kg": 4175.0,
+   "custo": 7640.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 6965.0,
+   "custo": 13303.0
+  },
+  "FUBÁ": {
+   "kg": 14985.0,
+   "custo": 19331.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 1373.0,
+   "custo": 13140.0
+  },
+  "Nucleo de baixa nutrivital": {
+   "kg": 1286.0,
+   "custo": 9259.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 295.0,
+   "custo": 47.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 525.0,
+   "custo": 1183.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1585.0,
+   "custo": 4978.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 925.0,
+   "custo": 1349.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6335.0,
+   "custo": 19898.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 1965.0,
+   "custo": 4745.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 15980.0,
+   "custo": 2237.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 37515.0,
+   "custo": 8236.0
+  },
+  "silagem nova": {
+   "kg": 1155.0,
+   "custo": 36.0
+  },
+  "SMARTAMINE": {
+   "kg": 55.0,
+   "custo": 4505.0
+  }
+ },
+ "2026-12-27": {
+  "AGUA": {
+   "kg": 23035.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8177.0,
+   "custo": 6197.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 760.0,
+   "custo": 1208.0
+  },
+  "DDG impasa": {
+   "kg": 740.0,
+   "custo": 1073.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 14610.0,
+   "custo": 27905.0
+  },
+  "FUBÁ": {
+   "kg": 15625.0,
+   "custo": 20156.0
+  },
+  "MINERAL RECRIA NUTRIVITAL": {
+   "kg": 1801.0,
+   "custo": 7150.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 910.0,
+   "custo": 146.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 895.0,
+   "custo": 2017.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1575.0,
+   "custo": 4947.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 800.0,
+   "custo": 1167.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6395.0,
+   "custo": 20086.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2035.0,
+   "custo": 4914.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1355.0,
+   "custo": 2312.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 16676.0,
+   "custo": 2335.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 38614.0,
+   "custo": 8478.0
+  },
+  "silagem nova": {
+   "kg": 1170.0,
+   "custo": 37.0
+  }
+ },
+ "2026-12-28": {
+  "AGUA": {
+   "kg": 24035.0,
+   "custo": 0.0
+  },
+  "AZEVEM": {
+   "kg": 8392.0,
+   "custo": 6360.0
+  },
+  "BICARBONATO DE SÁDIO": {
+   "kg": 528.0,
+   "custo": 1847.0
+  },
+  "Canola": {
+   "kg": 3825.0,
+   "custo": 5852.0
+  },
+  "CAROÇO DE ALGODÃO": {
+   "kg": 11860.0,
+   "custo": 18857.0
+  },
+  "CLORETO DE POTASSIO": {
+   "kg": 418.0,
+   "custo": 1010.0
+  },
+  "DDG impasa": {
+   "kg": 2375.0,
+   "custo": 3444.0
+  },
+  "DDGS": {
+   "kg": 4135.0,
+   "custo": 7567.0
+  },
+  "FARELO DE SOJA": {
+   "kg": 7090.0,
+   "custo": 13542.0
+  },
+  "FUBÁ": {
+   "kg": 14690.0,
+   "custo": 18950.0
+  },
+  "nucleo Completo Nutrivital": {
+   "kg": 3010.0,
+   "custo": 28806.0
+  },
+  "Nucleo de baixa nutrivital": {
+   "kg": 1365.0,
+   "custo": 9828.0
+  },
+  "PALHA DE TRIGO": {
+   "kg": 310.0,
+   "custo": 50.0
+  },
+  "PREMIX -RECRIA": {
+   "kg": 860.0,
+   "custo": 1938.0
+  },
+  "PREMIX ALTA": {
+   "kg": 1585.0,
+   "custo": 4978.0
+  },
+  "PREMIX PRÉ-PARTO": {
+   "kg": 870.0,
+   "custo": 1269.0
+  },
+  "PREMIX-ALTA": {
+   "kg": 6510.0,
+   "custo": 20447.0
+  },
+  "PREMIX-BAIXA": {
+   "kg": 2095.0,
+   "custo": 5059.0
+  },
+  "PX BEZERRAS DESMAMA": {
+   "kg": 1355.0,
+   "custo": 2312.0
+  },
+  "SILAGEM DE AVEIA": {
+   "kg": 17014.0,
+   "custo": 2382.0
+  },
+  "SILAGEM DE MILHO": {
+   "kg": 40009.0,
+   "custo": 8784.0
+  },
+  "silagem nova": {
+   "kg": 1150.0,
+   "custo": 36.0
+  },
+  "SMARTAMINE": {
+   "kg": 55.0,
+   "custo": 4505.0
+  }
+ }
+}

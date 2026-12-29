@@ -1,0 +1,512 @@
+{
+ "2026-11-29": {
+  "Gado jovem": {
+   "ms_cab": 5.38,
+   "mn_total": 19440,
+   "custo_cab": 5.404369023031508
+  },
+  "Secas": {
+   "ms_cab": 16.68,
+   "mn_total": 9245,
+   "custo_cab": 19.168495293005154
+  },
+  "Lactação": {
+   "ms_cab": 26.85,
+   "mn_total": 96700,
+   "custo_cab": 42.4829251278708
+  }
+ },
+ "2026-11-30": {
+  "Gado jovem": {
+   "ms_cab": 3.02,
+   "mn_total": 13247,
+   "custo_cab": 2.9336069059781202
+  },
+  "Secas": {
+   "ms_cab": 21.58,
+   "mn_total": 11120,
+   "custo_cab": 24.243974367461163
+  },
+  "Lactação": {
+   "ms_cab": 25.26,
+   "mn_total": 89570,
+   "custo_cab": 40.21229427243554
+  }
+ },
+ "2026-12-01": {
+  "Gado jovem": {
+   "ms_cab": 4.07,
+   "mn_total": 16032,
+   "custo_cab": 3.6374980970480872
+  },
+  "Secas": {
+   "ms_cab": 19.45,
+   "mn_total": 10660,
+   "custo_cab": 20.825931583046554
+  },
+  "Lactação": {
+   "ms_cab": 24.26,
+   "mn_total": 90928,
+   "custo_cab": 38.56193383579405
+  }
+ },
+ "2026-12-02": {
+  "Gado jovem": {
+   "ms_cab": 1.92,
+   "mn_total": 8530,
+   "custo_cab": 4.574835657641501
+  },
+  "Secas": {
+   "ms_cab": 9.18,
+   "mn_total": 4985,
+   "custo_cab": 22.418233219433706
+  },
+  "Lactação": {
+   "ms_cab": 21.47,
+   "mn_total": 73840,
+   "custo_cab": 33.84383219079988
+  }
+ },
+ "2026-12-03": {
+  "Gado jovem": {
+   "ms_cab": 2.86,
+   "mn_total": 11185,
+   "custo_cab": 5.187376044447131
+  },
+  "Secas": {
+   "ms_cab": 17.92,
+   "mn_total": 11170,
+   "custo_cab": 20.270825152419004
+  },
+  "Lactação": {
+   "ms_cab": 25.41,
+   "mn_total": 85660,
+   "custo_cab": 40.46604483416274
+  }
+ },
+ "2026-12-04": {
+  "Gado jovem": {
+   "ms_cab": 4.51,
+   "mn_total": 17589,
+   "custo_cab": 5.088622619087603
+  },
+  "Secas": {
+   "ms_cab": 18.94,
+   "mn_total": 10785,
+   "custo_cab": 21.47516632567267
+  },
+  "Lactação": {
+   "ms_cab": 28.25,
+   "mn_total": 103648,
+   "custo_cab": 44.04484772974729
+  }
+ },
+ "2026-12-05": {
+  "Gado jovem": {
+   "ms_cab": 4.95,
+   "mn_total": 19720,
+   "custo_cab": 4.991380615853742
+  },
+  "Secas": {
+   "ms_cab": 13.36,
+   "mn_total": 9750,
+   "custo_cab": 19.447225256911054
+  },
+  "Lactação": {
+   "ms_cab": 25.58,
+   "mn_total": 93540,
+   "custo_cab": 40.021732524322346
+  }
+ },
+ "2026-12-06": {
+  "Gado jovem": {
+   "ms_cab": 4.91,
+   "mn_total": 19803,
+   "custo_cab": 4.947448359282895
+  },
+  "Secas": {
+   "ms_cab": 12.8,
+   "mn_total": 10085,
+   "custo_cab": 14.961540952840036
+  },
+  "Lactação": {
+   "ms_cab": 27.43,
+   "mn_total": 97784,
+   "custo_cab": 43.20067271889827
+  }
+ },
+ "2026-12-07": {
+  "Gado jovem": {
+   "ms_cab": 2.84,
+   "mn_total": 11865,
+   "custo_cab": 5.864976679988821
+  },
+  "Secas": {
+   "ms_cab": 10.86,
+   "mn_total": 10555,
+   "custo_cab": 11.226580093719615
+  },
+  "Lactação": {
+   "ms_cab": 28.29,
+   "mn_total": 100686,
+   "custo_cab": 44.6437564146933
+  }
+ },
+ "2026-12-08": {
+  "Gado jovem": {
+   "ms_cab": 5.19,
+   "mn_total": 20620,
+   "custo_cab": 5.20890171283367
+  },
+  "Secas": {
+   "ms_cab": 11.97,
+   "mn_total": 10470,
+   "custo_cab": 12.626827056309871
+  },
+  "Lactação": {
+   "ms_cab": 26.41,
+   "mn_total": 100150,
+   "custo_cab": 41.23858535466432
+  }
+ },
+ "2026-12-09": {
+  "Gado jovem": {
+   "ms_cab": 1.76,
+   "mn_total": 8715,
+   "custo_cab": 4.441856856741732
+  },
+  "Secas": {
+   "ms_cab": 3.37,
+   "mn_total": 2860,
+   "custo_cab": 5.0007577
+  },
+  "Lactação": {
+   "ms_cab": 28.17,
+   "mn_total": 99940,
+   "custo_cab": 44.02485002456306
+  }
+ },
+ "2026-12-10": {
+  "Gado jovem": {
+   "ms_cab": 4.97,
+   "mn_total": 20119,
+   "custo_cab": 4.987383096793064
+  },
+  "Secas": {
+   "ms_cab": 12.15,
+   "mn_total": 10825,
+   "custo_cab": 13.480543990097255
+  },
+  "Lactação": {
+   "ms_cab": 27.37,
+   "mn_total": 100900,
+   "custo_cab": 42.63780933120163
+  }
+ },
+ "2026-12-11": {
+  "Gado jovem": {
+   "ms_cab": 3.71,
+   "mn_total": 16543,
+   "custo_cab": 3.3667562929953707
+  },
+  "Secas": {
+   "ms_cab": 14.5,
+   "mn_total": 10935,
+   "custo_cab": 16.58366412437255
+  },
+  "Lactação": {
+   "ms_cab": 27.29,
+   "mn_total": 99760,
+   "custo_cab": 42.64138408121028
+  }
+ },
+ "2026-12-12": {
+  "Gado jovem": {
+   "ms_cab": 4.97,
+   "mn_total": 19935,
+   "custo_cab": 5.011258064921921
+  },
+  "Secas": {
+   "ms_cab": 13.21,
+   "mn_total": 10225,
+   "custo_cab": 14.650738062288571
+  },
+  "Lactação": {
+   "ms_cab": 28.45,
+   "mn_total": 101890,
+   "custo_cab": 44.29003060648966
+  }
+ },
+ "2026-12-13": {
+  "Gado jovem": {
+   "ms_cab": 5.02,
+   "mn_total": 20045,
+   "custo_cab": 5.1055039475917745
+  },
+  "Secas": {
+   "ms_cab": 11.56,
+   "mn_total": 10909,
+   "custo_cab": 12.653892411813406
+  },
+  "Lactação": {
+   "ms_cab": 25.28,
+   "mn_total": 101390,
+   "custo_cab": 39.3597542685216
+  }
+ },
+ "2026-12-14": {
+  "Gado jovem": {
+   "ms_cab": 1.55,
+   "mn_total": 7825,
+   "custo_cab": 3.6993064910920865
+  },
+  "Secas": {
+   "ms_cab": 10.85,
+   "mn_total": 10305,
+   "custo_cab": 11.256786493817156
+  },
+  "Lactação": {
+   "ms_cab": 26.36,
+   "mn_total": 99650,
+   "custo_cab": 41.22521715689389
+  }
+ },
+ "2026-12-15": {
+  "Gado jovem": {
+   "ms_cab": 3.88,
+   "mn_total": 16288,
+   "custo_cab": 3.6564114541454478
+  },
+  "Secas": {
+   "ms_cab": 12.56,
+   "mn_total": 10210,
+   "custo_cab": 13.615733621765278
+  },
+  "Lactação": {
+   "ms_cab": 27.59,
+   "mn_total": 99345,
+   "custo_cab": 43.01479663765092
+  }
+ },
+ "2026-12-16": {
+  "Gado jovem": {
+   "ms_cab": 2.84,
+   "mn_total": 11555,
+   "custo_cab": 5.84901329985996
+  },
+  "Secas": {
+   "ms_cab": 11.35,
+   "mn_total": 10420,
+   "custo_cab": 11.859650954161628
+  },
+  "Lactação": {
+   "ms_cab": 27.76,
+   "mn_total": 98411,
+   "custo_cab": 43.526144200738486
+  }
+ },
+ "2026-12-17": {
+  "Gado jovem": {
+   "ms_cab": 5.33,
+   "mn_total": 20439,
+   "custo_cab": 5.523354509557222
+  },
+  "Secas": {
+   "ms_cab": 13,
+   "mn_total": 10455,
+   "custo_cab": 15.117312392472149
+  },
+  "Lactação": {
+   "ms_cab": 27.15,
+   "mn_total": 98275,
+   "custo_cab": 42.600737529290924
+  }
+ },
+ "2026-12-18": {
+  "Gado jovem": {
+   "ms_cab": 5.27,
+   "mn_total": 20257,
+   "custo_cab": 5.44065504597952
+  },
+  "Secas": {
+   "ms_cab": 13.44,
+   "mn_total": 10410,
+   "custo_cab": 15.133021842520703
+  },
+  "Lactação": {
+   "ms_cab": 27.77,
+   "mn_total": 101875,
+   "custo_cab": 43.267773646649594
+  }
+ },
+ "2026-12-19": {
+  "Gado jovem": {
+   "ms_cab": 2.61,
+   "mn_total": 12167,
+   "custo_cab": 2.4993309292231833
+  },
+  "Secas": {
+   "ms_cab": 11.84,
+   "mn_total": 12215,
+   "custo_cab": 13.136424824847298
+  },
+  "Lactação": {
+   "ms_cab": 27.69,
+   "mn_total": 102960,
+   "custo_cab": 43.20094147563246
+  }
+ },
+ "2026-12-20": {
+  "Gado jovem": {
+   "ms_cab": 4.9,
+   "mn_total": 19775,
+   "custo_cab": 5.751523953986203
+  },
+  "Secas": {
+   "ms_cab": 14,
+   "mn_total": 12295,
+   "custo_cab": 16.367569678407545
+  },
+  "Lactação": {
+   "ms_cab": 31.23,
+   "mn_total": 104216,
+   "custo_cab": 44.53149450027462
+  }
+ },
+ "2026-12-21": {
+  "Gado jovem": {
+   "ms_cab": 6.12,
+   "mn_total": 23167,
+   "custo_cab": 6.306580611709887
+  },
+  "Secas": {
+   "ms_cab": 14.33,
+   "mn_total": 13350,
+   "custo_cab": 16.10752339324829
+  },
+  "Lactação": {
+   "ms_cab": 29.09,
+   "mn_total": 105353,
+   "custo_cab": 45.40507299651426
+  }
+ },
+ "2026-12-22": {
+  "Gado jovem": {
+   "ms_cab": 2.59,
+   "mn_total": 10425,
+   "custo_cab": 5.459582685026453
+  },
+  "Secas": {
+   "ms_cab": 12.58,
+   "mn_total": 12745,
+   "custo_cab": 14.257329708632852
+  },
+  "Lactação": {
+   "ms_cab": 28.09,
+   "mn_total": 99845,
+   "custo_cab": 44.12203534550997
+  }
+ },
+ "2026-12-23": {
+  "Gado jovem": {
+   "ms_cab": 4.87,
+   "mn_total": 19551,
+   "custo_cab": 5.711989660601906
+  },
+  "Secas": {
+   "ms_cab": 13.4,
+   "mn_total": 13385,
+   "custo_cab": 10.489175890065335
+  },
+  "Lactação": {
+   "ms_cab": 25.85,
+   "mn_total": 95745,
+   "custo_cab": 40.42245512157034
+  }
+ },
+ "2026-12-24": {
+  "Gado jovem": {
+   "ms_cab": 4.58,
+   "mn_total": 18750,
+   "custo_cab": 4.3801576901946975
+  },
+  "Secas": {
+   "ms_cab": 10.6,
+   "mn_total": 12215,
+   "custo_cab": 8.300712136517168
+  },
+  "Lactação": {
+   "ms_cab": 24.97,
+   "mn_total": 87614,
+   "custo_cab": 39.17000983102053
+  }
+ },
+ "2026-12-25": {
+  "Gado jovem": {
+   "ms_cab": 3.78,
+   "mn_total": 15314,
+   "custo_cab": 4.383408894852836
+  },
+  "Secas": {
+   "ms_cab": 12.47,
+   "mn_total": 12125,
+   "custo_cab": 9.76217408556897
+  },
+  "Lactação": {
+   "ms_cab": 26.38,
+   "mn_total": 93729,
+   "custo_cab": 40.97360665271495
+  }
+ },
+ "2026-12-26": {
+  "Gado jovem": {
+   "ms_cab": 2.69,
+   "mn_total": 10885,
+   "custo_cab": 5.224743074110639
+  },
+  "Secas": {
+   "ms_cab": 12.34,
+   "mn_total": 12040,
+   "custo_cab": 9.510130738860992
+  },
+  "Lactação": {
+   "ms_cab": 27.38,
+   "mn_total": 94920,
+   "custo_cab": 42.94837443533964
+  }
+ },
+ "2026-12-27": {
+  "Gado jovem": {
+   "ms_cab": 4.1,
+   "mn_total": 14435,
+   "custo_cab": 9.760045606104315
+  },
+  "Secas": {
+   "ms_cab": 11.9,
+   "mn_total": 11612,
+   "custo_cab": 8.992079944473975
+  },
+  "Lactação": {
+   "ms_cab": 26.03,
+   "mn_total": 96025,
+   "custo_cab": 40.8389517415716
+  }
+ },
+ "2026-12-28": {
+  "Gado jovem": {
+   "ms_cab": 4.15,
+   "mn_total": 14745,
+   "custo_cab": 9.800253651668728
+  },
+  "Secas": {
+   "ms_cab": 12.49,
+   "mn_total": 11705,
+   "custo_cab": 9.772492729930411
+  },
+  "Lactação": {
+   "ms_cab": 27.12,
+   "mn_total": 99055,
+   "custo_cab": 42.23053831616078
+  }
+ }
+}

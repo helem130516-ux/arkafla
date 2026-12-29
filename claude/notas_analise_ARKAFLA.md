@@ -1571,3 +1571,11 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
 - Sobras baixadas de novo: 22, 24, 25 e 26/12 seguem zeradas no OneFeed; 23 e 27/12 sem mudança.
 - Usuária (28/12): vai lançar as sobras de 22, 24, 25 e 26/12 no OneFeed; depois baixar de novo e refazer o relatório.
 - 28/12 (depois de conferir as datas): sobras de 21 a 27/12 todas lançadas. Valores novos em 21/12 (L1 1.300, L3 800, L4/L5 1.500, L6 300, L7 1.000) e 23/12 (L4 2.300, L5 2.500); 22/12 e 26/12 entraram; 24 e 25/12 mantidos. Relatório de 27/12 refeito (MS média 7 d ficou menor com as sobras).
+
+## 28/12/2026 (rotina de 29/12)
+- Lactação 1.570 (−35): 32 secagens 6→15 + 1 de 5 e 1 de 7; entraram partos de 27–28/12 e a 5978 (nova no cadastro, parto 16/12). Produção 43,1 kg (+1,2), ECM 47,3. Pesagens normais (0,97–1,04).
+- Coletas_2026-12-29_1051: 28/12 61.670 L. DairyPlan × comercializado 10 dias +1,2%.
+- Lote 10: 44 (+7; 11 entradas de 3/4/5/6/7, 3 secaram 10→15); descarte 237 kg. Gestantes 56,6% (−0,4). Vazias IA > 35 d 64. < 20 kg 87 (−26, saída das vacas secas do lote 6).
+- MS lotes 1–7 29,8 (sobras de 28/12 ainda não lançadas); lote 10 43,1 (conta junto com o lote 7). Ofegação baixa (média 47), rum. 543, saúde 96%.
+- Cargas abertas 28/12 (só leitura, fora da lactação): NP 07:13 7.760, SECAS 09:11 6.910, PRÉ 09:33 4.795, BEZ 11:45 2.651 (falta 1.049), PREMIX ALTA 15:35 9.112 e 16:42 9.307, PREMIX BAIXA 16:09 8.953 (falta 198), BOIS 17:13 3.285.
+- Somatotropina ciclo 20/12, D8: Boostin −0,8, Lactotropin −2,4 vs base. D9 amanhã → enviar PDF na rotina de 30/12.

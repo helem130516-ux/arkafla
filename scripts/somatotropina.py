@@ -30,6 +30,32 @@ import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 
 DIAS_APLIC = (10, 20, 30)
+# exceções ao calendário 10/20/30 (pedido da usuária em 29/12/2026: aplicação antecipada para 29/12 à tarde,
+# "ciclo a partir de 29"): datas extras entram como aplicação e as puladas deixam de ser
+APLIC_EXTRA = {pd.Timestamp("2026-12-29")}
+APLIC_PULADA = {pd.Timestamp("2026-12-30")}
+
+
+def calendario(ini, meses=3):
+    """Datas de aplicação a partir do mês anterior a ini (dias 10/20/30 + extras − puladas), em ordem."""
+    cands = set()
+    for m in range(-1, meses):
+        ano, mes = ini.year + (ini.month - 1 + m) // 12, (ini.month - 1 + m) % 12 + 1
+        for dd in DIAS_APLIC:
+            try:
+                cands.add(pd.Timestamp(ano, mes, dd))
+            except ValueError:  # fevereiro não tem dia 30
+                pass
+    return sorted((cands | APLIC_EXTRA) - APLIC_PULADA)
+
+
+def prox_aplic(d):
+    return min(c for c in calendario(d) if c > d)
+
+
+def kmax(D):
+    """Último dia do ciclo de D: até 10 dias, sem passar da aplicação seguinte."""
+    return min(10, (prox_aplic(D) - D).days)
 PRODUTO = {1: "Lactotropin", 2: "Lactotropin", 3: "Lactotropin", 4: "Lactotropin", 7: "Lactotropin",
            5: "Boostin", 6: "Boostin"}
 LOTE7_DESDE = pd.Timestamp("2026-11-03")
@@ -66,7 +92,7 @@ def grupos(t, d):
     return out
 
 
-aplic = [d for d in arqs if d.day in DIAS_APLIC]
+aplic = [d for d in arqs if (d.day in DIAS_APLIC or d in APLIC_EXTRA) and d not in APLIC_PULADA]
 linhas = []
 for D in aplic:
     t0, tb = dia(D), dia(D - pd.Timedelta(days=1))
@@ -74,7 +100,7 @@ for D in aplic:
         continue
     for grupo, idx in grupos(t0, D).items():
         base = tb.Leite.reindex(idx)
-        for k in range(0, 11):  # meses de 31 dias: do dia 30 ao dia 10 são 11 dias
+        for k in range(0, kmax(D) + 1):  # até 10 dias, sem passar da aplicação seguinte
             tk = dia(D + pd.Timedelta(days=k))
             if tk is None:
                 continue
@@ -110,7 +136,7 @@ for D in aplic:
         base = ms_produto(D - pd.Timedelta(days=1), prod)
         if base is None:
             continue
-        for k in range(0, 11):  # meses de 31 dias: do dia 30 ao dia 10 são 11 dias
+        for k in range(0, kmax(D) + 1):  # até 10 dias, sem passar da aplicação seguinte
             x = ms_produto(D + pd.Timedelta(days=k), prod)
             if x is not None:
                 cons.append({"Aplicação": D, "Grupo": prod, "Dia do ciclo": k, "MS véspera (kg)": base,
@@ -122,16 +148,8 @@ cons_media = (cons.groupby(["Grupo", "Dia do ciclo"]).agg(**{"Variação MS méd
 
 # ciclo atual e próxima aplicação (último relatório)
 ult = max(arqs)
-cands = []
-for m in range(0, 3):
-    ano, mes = ult.year + (ult.month - 1 + m) // 12, (ult.month - 1 + m) % 12 + 1
-    for dd in DIAS_APLIC:
-        try:
-            cands.append(pd.Timestamp(ano, mes, dd))
-        except ValueError:  # fevereiro não tem dia 30
-            pass
-prox = min(c for c in cands if c > ult)
-ult_aplic = max(c for c in [d for d in aplic] + [pd.Timestamp(ult.year, ult.month, 1) - pd.Timedelta(days=1)] if c <= ult)
+prox = prox_aplic(ult)
+ult_aplic = max(c for c in calendario(ult) if c <= ult)
 g_hoje = grupos(dia(ult), ult)
 t_ult = dia(ult)
 elegiveis = t_ult.loc[list(g_hoje["Lactotropin"]) + list(g_hoje["Boostin"]), ["Lote", "DEL", "DDP", "StatRepro", "Leite"]].copy()
@@ -197,7 +215,7 @@ with pd.ExcelWriter(SAIDA + ".xlsx") as w:
                   "Valor": [ult.strftime("%d/%m/%Y"), ult_aplic.strftime("%d/%m/%Y"), (ult - ult_aplic).days,
                             prox.strftime("%d/%m/%Y"), len(g_hoje["Lactotropin"]), len(g_hoje["Boostin"]),
                             len(g_hoje["Referência (prenhez > 210 d)"]),
-                            "dias 10, 20 e 30; DEL > 65; prenhez ≤ 210 dias", rotulo_per]}).to_excel(
+                            "dias 10, 20 e 30" + (" (exceções: " + ", ".join(f"{d:%d/%m/%Y}" for d in sorted(APLIC_EXTRA)) + " no lugar de " + ", ".join(f"{d:%d/%m/%Y}" for d in sorted(APLIC_PULADA)) + ")" if APLIC_EXTRA else "") + "; DEL > 65; prenhez ≤ 210 dias", rotulo_per]}).to_excel(
         w, sheet_name="Resumo", index=False)
     if len(res_ciclo):
         res_ciclo.assign(Aplicação=res_ciclo["Aplicação"].dt.strftime("%d/%m/%Y")).to_excel(

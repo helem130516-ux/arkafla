@@ -1587,3 +1587,4 @@ Pendentes (perguntado à usuária): falta de silagem/azevém em novilhas jovens 
   - Correlações (p < 0,05): leite total × vacas em lactação r 0,53; PREMIX-BAIXA 0,50 e silagem nova 0,56 com leite total (provável efeito de tendência – produção caiu no fim de dez.). MS/vaca sem relação com produção no período.
   - Variação: silagem de milho, fubá, premix-alta e premix alta estáveis (CV 5–6 %); farelo de soja, caroço, DDGS, canola, núcleos variam pelos dias de batida dos premixes.
 - 29/12: índice de eficiência fica só como análise separada (não entra no relatório diário), a pedido da usuária.
+- 29/12 à tarde: sobras de 28/12 lançadas (L1 1.475, L2 925, L3 530, L4/L5 1.550 iguais de novo, L6 750, L7 2.050); 28/12 refeito: MS lotes 1–7 27,2 kg, lote 7 24,3 kg (sobra 18 %). Análise de eficiência atualizada (média 1,75 kg ECM/kg MS).
